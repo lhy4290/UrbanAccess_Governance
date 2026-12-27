@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:50:59Z
+更新時間（UTC） 2026-12-27T15:58:32Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -22,24 +22,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T040 · in_review　2D 平面地圖與診所標註
 
 ## 最近異動
 
+- EVT-000160 · T040 · in_review · Supervisor　Review flat geometry, registered S004 name join, marker totals and both viewports.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082
+- EVT-000159 · T040 · in_progress · Supervisor　Replace 3D with local 2D map and stronger clinic labels in a new edition.
 - EVT-000158 · T039 · accepted · Supervisor (self-review)　Self-review. Dual mouse buttons, multi-touch, 24x limit and unchanged data passed. Mobile emulated.　EV-0076;EV-0077
 - EVT-000157 · T039 · in_review · Supervisor　Combined drag, twist, pinch and continuation tested.　EV-0076;EV-0077
 - EVT-000156 · T039 · in_progress · Supervisor　Combine navigation gestures without changing registered D05 data
-- EVT-000155 · T038 · accepted · Supervisor (self-review)　Self-review. Pan, rotation, fine zoom to 24x, panes and unchanged data verified. Mobile emulated only.　EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
-- EVT-000154 · T038 · in_review · Supervisor　Offline Edge 159 interaction tests and payload parity passed　EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0077](tools/check_gestures.py) · verified　Edge 159 offline checks for 1440 and 390 widths, same data as EV-0071
-- [EV-0076](portfolio/Explore.html) · verified　Combined mouse and touch gestures
-- [EV-0075](tools/check_atlas.py) · verified　Offline Edge 159.0.4402.78, widths 1440 and 390 passed
+- [EV-0082](tools/check_planar.py) · draft　Edge 159 offline checks, 93 positions, zoom and selection
+- [EV-0081](portfolio/Clinics-name.png) · draft　Clinic name interaction
+- [EV-0080](portfolio/Clinics-390.png) · draft　Mobile viewport
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

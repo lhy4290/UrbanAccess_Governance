@@ -157,3 +157,5 @@ EVT-000155,2026-12-27T15:46:45Z,Supervisor (self-review),task,T038,in_review,acc
 EVT-000156,2026-12-27T15:49:36Z,Supervisor,task,T039,not_started,in_progress,Combine navigation gestures without changing registered D05 data,
 EVT-000157,2026-12-27T15:50:46Z,Supervisor,task,T039,in_progress,in_review,"Combined drag, twist, pinch and continuation tested.",EV-0076;EV-0077
 EVT-000158,2026-12-27T15:50:48Z,Supervisor (self-review),task,T039,in_review,accepted,"Self-review. Dual mouse buttons, multi-touch, 24x limit and unchanged data passed. Mobile emulated.",EV-0076;EV-0077
+EVT-000159,2026-12-27T15:56:33Z,Supervisor,task,T040,not_started,in_progress,Replace 3D with local 2D map and stronger clinic labels in a new edition.,
+EVT-000160,2026-12-27T15:58:31Z,Supervisor,task,T040,in_progress,in_review,"Review flat geometry, registered S004 name join, marker totals and both viewports.",EV-0078;EV-0079;EV-0080;EV-0081;EV-0082

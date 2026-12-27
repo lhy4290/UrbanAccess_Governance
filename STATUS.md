@@ -1,10 +1,10 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T15:50:59Z
+Generated: 2026-12-27T15:58:32Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
 - Required WBS: 26/26 accepted · weighted 100.0%
-- Recommended WBS: 5/13 accepted · weighted 27.5%
+- Recommended WBS: 5/14 accepted · weighted 26.2%
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
