@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:10:25Z
+更新時間（UTC） 2026-12-27T15:16:18Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -15,7 +15,6 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 - **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
-- **T035 · in_progress · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　離線旋轉縮放與模型指標連動、示意高度揭露、手機和桌機測試、保留已驗收版
 - **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
@@ -23,24 +22,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T035 · in_progress　3D 城市導覽及中文儀表板
+- T035 · in_review　3D 城市導覽及中文儀表板
 
 ## 最近異動
 
+- EVT-000145 · T035 · in_review · Supervisor　Review offline 3D visuals, tests and CSV provenance　EV-0060;EV-0061;EV-0062
 - EVT-000144 · T035 · in_progress · Supervisor　User requested a separate local 3D city dashboard. Preserve accepted D05 and all research inputs.
 - EVT-000143 · G6 · accepted · Iris　Iris explicitly approved G6 for local portfolio readiness only. No publication or submission.　EV-0058;EV-0059
 - EVT-000142 · G6 · in_review · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
 - EVT-000141 · G6 · in_progress · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
-- EVT-000140 · T026 · accepted · Supervisor (self-review)　463 archived files verified bytewise. Extracted audit, offline map, links and CRC passed　EV-0058;EV-0059
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0059](UrbanAccess-CSL-local.zip) · verified　Internal Git tree 177953c. 463 exact files. CRC, offline Edge and numerical audit passed after extraction
-- [EV-0058](INVENTORY.md) · verified　T026 five-product inventory
-- [EV-0057](README.md) · verified　Local repository entry and delivery links
+- [EV-0062](docs/T035_city.md) · draft　Display sources and offline QA
+- [EV-0061](portfolio/City3D.png) · draft　Daan camera preview
+- [EV-0060](portfolio/City3D.html) · draft　Local D05 supplement with illustrative heights
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

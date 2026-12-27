@@ -143,3 +143,4 @@ EVT-000141,2026-12-27T14:14:22Z,Supervisor (self-review),gate,G6,not_started,in_
 EVT-000142,2026-12-27T14:14:23Z,Supervisor (self-review),gate,G6,in_progress,in_review,Iris decision required for internal portfolio readiness. No public release or submission,EV-0058;EV-0059
 EVT-000143,2026-12-27T14:14:45Z,Iris,gate,G6,in_review,accepted,Iris explicitly approved G6 for local portfolio readiness only. No publication or submission.,EV-0058;EV-0059
 EVT-000144,2026-12-27T15:10:24Z,Supervisor,task,T035,not_started,in_progress,User requested a separate local 3D city dashboard. Preserve accepted D05 and all research inputs.,
+EVT-000145,2026-12-27T15:16:17Z,Supervisor,task,T035,in_progress,in_review,"Review offline 3D visuals, tests and CSV provenance",EV-0060;EV-0061;EV-0062
