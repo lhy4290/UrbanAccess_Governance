@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T13:54:43Z
+Generated: 2026-12-27T13:55:05Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
@@ -7,7 +7,7 @@ Generated: 2026-12-27T13:54:43Z
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
-- Gates: 4/7 accepted
+- Gates: 5/7 accepted
 - Source candidates: 0; dataset snapshots: 49; runs: 33; verified evidence: 48
 
 ## Portfolio checklist
@@ -28,12 +28,15 @@ Generated: 2026-12-27T13:54:43Z
 - G1: Design freeze — accepted
 - G2: Data QA — accepted
 - G3: Model verification — accepted
-- G4: Core evidence — not_started
+- G4: Core evidence — accepted
 - G5: Reproducibility and portfolio — not_started
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- None; check gates, blockers, or validation.
+- T020: 乾淨環境或隔離環境重跑核心流程 (required)
+- T021: 整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。 (required)
+- T022: Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。 (required)
+- T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
 
 ## Blockers
 - None recorded.

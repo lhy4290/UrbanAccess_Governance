@@ -3,17 +3,20 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T13:54:43Z
+更新時間（UTC） 2026-12-27T13:55:05Z
 
-**NOT READY** · 完整性 PASS · 必要工單 19/26（加權 77.1%） · 必要作品 0/5 · 關卡 4/7
+**NOT READY** · 完整性 PASS · 必要工單 19/26（加權 77.1%） · 必要作品 0/5 · 關卡 5/7
 
 已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019
 
-已通過關卡　G0、G1、G2、G3
+已通過關卡　G0、G1、G2、G3、G4
 
 ## 接續工作
 
-目前無可直接啟動的工單。請檢查依賴、審核及阻塞。
+- **T020 · not_started · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D03**　乾淨環境或隔離環境重跑核心流程，對比報告/版本差異與 tests，實際命令結果。
+- **T021 · not_started · D02**　整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。
+- **T022 · not_started · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
+- **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 
 ## 進行中、阻塞與待處理審核
 
@@ -21,11 +24,11 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
+- EVT-000083 · G4 · accepted · Supervisor　self-review only: E2 and six E3 scenarios verified on pilot. 18 cells, zero oracle gaps. No field or external validation. E2 ties and population assumptions disclosed.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000082 · G4 · in_review · Supervisor　Review fixed-plan hashes, matched oracles and limitations.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000081 · G4 · in_progress · Supervisor　T015-T019 accepted. Verify core evidence.
 - EVT-000080 · T019 · accepted · Supervisor　self-review: E2 RUN-024 and E3 RUN-026 to 033, maps and all 18 cells verified. Ties, limitations and negative findings included.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
 - EVT-000079 · T019 · in_review · Supervisor　Resubmit with EV-0035/0036 directly tied to RUN-024 and EV-0040 through EV-0048 for E3.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
-- EVT-000078 · T019 · in_progress · Supervisor　First acceptance rejected: E2 report lacked direct experimental evidence link. Restore references to verified RUN-024, no data changes.　EV-0037;EV-0038;EV-0046;EV-0047;EV-0048;EV-0049
-- EVT-000077 · T019 · in_review · Supervisor　Review stress plot, table and claims with E2 tie caveat and E3 limits　EV-0037;EV-0038;EV-0046;EV-0047;EV-0048;EV-0049
-- EVT-000076 · T019 · in_progress · Supervisor　RQ1-3 E2/E3 D01 D04. Audit figures, claims, ties and limitations.
 
 ## 最新跑次與證據
 
@@ -42,6 +45,8 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 ## 接手備註
 
 ### 2026-12-27 · P4 交給 P5
+
+G4 已自審通過（EVT-000083），必要工單 19/26、加權 77.1%，必要作品 0/5。T019 首次驗收因缺少 E2 跑次直接連結被拒，補列 EV-0035/0036 後重新送審通過（EVT-000078–080），未改數據。後續 D04 務必同時綁定 E1、E2、E3 原始科學證據。
 
 T017 鎖定 [三套首解與六組情境](configs/E3.json)。T018 的 RUN-20261227-025 為 E0 住宅代理前處理，026–031 為 E3 求解，032 為彙整。T019 的 033 是圖表。見 [核心報告](docs/P4_E3_2026-12-27.md)、[18 格結果](results/runs/RUN-20261227-032/matrix.csv) 及 EV-0038–0049、CL-023–027。A2 與 A1 在住宅情境同分，E2 另有共同最優位置，不能把首解排序當成普遍優勢。
 
