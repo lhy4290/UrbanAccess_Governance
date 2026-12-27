@@ -1,0 +1,4 @@
+evidence_id,path,sha256,kind,data_class,status,dataset_ids,run_ids,description,reviewer,verified_at
+EV-0001,tests/T001-initial.zip,1d1536b1efbd26713b068936bc4dc574c99c11bf5539a78d8077759e7658a84d,document,documentation,verified,,,"Initial generated status, registries, baseline, config and tool snapshot",Supervisor (self-review),2026-12-27T08:56:12+00:00
+EV-0002,docs/T001_OWNER_2026-12-27.md,19c90d6b3800424d0a09851c45d7a2c3d91b38e8ba4241a304243d24dcd71579,document,documentation,verified,,,"Owner replies on roles, scope, target and hours",Supervisor (self-review),2026-12-27T08:56:12+00:00
+EV-0003,docs/T001_ROUND1_2026-12-27.md,3217e0f890831c980c7c938f78b0dc3511080f718f9b85caf0271ec40dd95d38,document,documentation,verified,,,Round 1 resource inventory and conditional plan,Supervisor (self-review),2026-12-27T08:56:12+00:00

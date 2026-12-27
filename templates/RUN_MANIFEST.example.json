@@ -1,0 +1,19 @@
+{
+  "template_only": true,
+  "run_id": "RUN-YYYYMMDD-###",
+  "experiment_id": "E2",
+  "dataset_ids": [],
+  "config_path": null,
+  "config_sha256": null,
+  "code_commit": null,
+  "scope_id": null,
+  "scenario_ids": [],
+  "plan_id": null,
+  "plan_sha256": null,
+  "solver_status": null,
+  "optimality_gap": null,
+  "started_at": null,
+  "ended_at": null,
+  "outputs": [],
+  "limitations": []
+}

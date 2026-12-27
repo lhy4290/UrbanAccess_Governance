@@ -1,0 +1,11 @@
+# Data QA — dataset [ID]
+- Sources IDs, timestamps/as-of/versions, licensing, paths & SHA:
+- Parent data IDs/transform commit/config:
+- Scope, adult groups, eligible facility rule, excluded categories:
+- Population matching numerator/denominator/%:
+- Facility valid locations numerator/denominator/%:
+- Weight allocation conservation by village and age:
+- CRS, input row count, output row count, duplicate/missing/unmatched/invalid/excluded:
+- Route/network checks (20 samples where feasible), bridges/cross-boundary/snapping/unreachable:
+- Discrepancies/thresholds, CR ID if exception:
+- QA decision & reviewer:

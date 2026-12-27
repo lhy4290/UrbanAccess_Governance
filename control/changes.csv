@@ -1,0 +1,2 @@
+change_id,date,requester,description,old_value,new_value,reason,linked_tasks,impact,validation_plan,status,approved_by,approved_at,implemented_version
+CR-001,2026-12-27T08:55:59+00:00,Iris,登錄個人作品集目標,未定,2027-01-01，官方期限 TBD,Iris 確認 EV-0002,T001,僅排程，無已驗收成果或範圍變動,對照 EV-0002 與首輪計畫，保留全套驗收,implemented,Iris,2026-12-27T08:55:59+00:00,EV-0003

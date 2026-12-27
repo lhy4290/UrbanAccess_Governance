@@ -1,0 +1,11 @@
+# Weekly Research Review — Week [N] | [YYYY-MM-DD]
+- Reviewer/owner:
+- CSL application batch/deadline (confirmed / TBD):
+- Snapshot: required weighted %, 5 mandatory D, 4 recommended D, 7 gates, validate:
+- Plan vs actual: task ID, outcome, estimates/actual hours, why variance
+- Evidence approved: EV ID, run ID, dataset ID, findings/limitations
+- Reproducibility/test summary: commands, passed/failed, logs
+- Negative/failed results and change requests (R/CR/DEC ID)
+- Blockers, responsible person, next action / deadline
+- Next week highest ready tasks and acceptance conditions
+- Owner decisions required (no assumed approval)

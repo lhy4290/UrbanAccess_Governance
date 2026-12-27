@@ -1,0 +1,6 @@
+source_id,title,url,provider,kind,license,status,checked_at,notes
+S001,臺北市各里人口數按年齡分,https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3,臺北市政府,population,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
+S002,村里界圖,https://data.gov.tw/dataset/7438,國土測繪中心,boundary,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
+S003,臺北市公私立醫療院所,https://data.taipei/dataset/detail?id=ffdd5753-30db-4c38-b65f-b77892773d60,臺北市政府,facility,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
+S004,健保特約醫事機構－診所,https://data.gov.tw/dataset/39283,中央健康保險署,facility,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
+S005,OpenStreetMap,https://www.openstreetmap.org/,OpenStreetMap contributors,network,,candidate,,基準提案候選來源，尚未下載及確認授權相容性

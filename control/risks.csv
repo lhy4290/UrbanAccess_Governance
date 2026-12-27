@@ -1,0 +1,11 @@
+risk_id,category,description,probability,impact,trigger,mitigation,owner,status,related_tasks,updated_at
+R001,schedule,CSL申請截止未確認,H,H,官方批次/期限未核對,T001 確認；優先核心 E0–E3，短版不得假稱完整,Supervisor,open,T001,
+R002,data,人口/設施資料連接失敗或過期,M,H,人口<99%或有效座標<95%,縮小範圍/調查/CR；無聲排除不可,Supervisor,open,T005;T006;T009,
+R003,license,授權、公開資料再散布限制,M,H,來源/條款無法核實,不散布；提供合法擷取指引，另尋來源,Supervisor,open,T003;T025,
+R004,model,速度假設不代表個人實際能力,H,H,無行為觀測資料,scenario 發表；不能稱真實行為或因果，敏感度,Supervisor,open,T012;T018,
+R005,compute,全市矩陣或 solver 運算超時,M,M,運算量/記憶體超過預算,pilot、稀疏矩陣、報告 gap/timeout,Supervisor,open,T011;T014;T015,
+R006,analysis,15分鐘覆蓋天花板或方案差異微小,M,M,coverage 接近100%/選址等效,保留主結果；預先定義次指標，解釋負結果,Supervisor,open,T013;T016,
+R007,novelty,與既有研究高度重疊,M,H,發現相近共同評估研究,全文矩陣、聚焦在地決策差異及可信重現，不虛構首創,Supervisor,open,T002;T004,
+R008,scope,Dashboard、E4/E5 占用核心研究時間,M,H,E0–E3延誤,先主實驗，進階 defer；如縮減提 CR,Supervisor,open,T018;T022;T029,
+R009,reproducibility,資料或配置改動使既有結果失效,M,H,hash mismatch,新 ID 及版本，申請 CR，reopen downstream，重新跑,Supervisor,open,T020;T024,
+R010,ethics,誇大城市公平改善/實際醫療效益,M,H,正文沒有證據或混入假想結果,核查 claim，明確潛在可及性與假想政策,Supervisor,open,T023;T024,

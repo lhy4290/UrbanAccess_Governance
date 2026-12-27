@@ -1,0 +1,19 @@
+{
+  "status": "draft_pending_G1_owner_approval",
+  "proposal_version": "2.0",
+  "scope": {"pilot_districts": ["大安區","萬華區"], "expansion": "Taipei City subject to QA approval"},
+  "population_groups": ["18-64","65+"],
+  "mode": "walking",
+  "service": "comparable primary western medical clinics; define eligibility before execution",
+  "primary_k": 3,
+  "sensitivity_k": [1,5,10],
+  "primary_threshold_min": 15,
+  "sensitivity_threshold_min": [5,10,20,30],
+  "models": {"A0":{"distance":"euclidean","speed_kmh":[4.8,4.8]},"A1":{"distance":"network","speed_kmh":[4.8,4.8]},"A2":{"distance":"network","speed_kmh":[4.8,3.0]}},
+  "speed_assumption_note": "Scenario hypotheses only; not measured group means.",
+  "data_qa_targets": {"population_match_ratio":0.99,"facility_geocode_ratio":0.95,"route_audit_target":20},
+  "design_scenarios": ["REF_A2"],
+  "heldout_stress_scenarios_proposed": ["SLOW_2_4","OLDER_3_6","THRESHOLD_10","THRESHOLD_20","ALT_DEMAND_ALLOCATION","CROSS_BOUNDARY"],
+  "constraints": "Freeze exact scenario definitions, source snapshot, eligibility, candidates, solver time/gap, seed, boundary and reference before G1. Heldout stress is not used to select/tune plans.",
+  "epsilon_sweep_proposed": [0,0.005,0.01,0.02,0.05]
+}

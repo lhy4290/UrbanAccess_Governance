@@ -1,0 +1,1 @@
+run_id,experiment_id,task_id,status,data_class,model_id,objective_id,scope_id,k,scenario_ids,plan_id,plan_path,plan_sha256,dataset_ids,config_path,config_sha256,code_commit,env_path,env_sha256,command,seed,started_at,ended_at,solver_status,optimality_gap,manifest_path,manifest_sha256,log_path,log_sha256,parent_run_id,notes
