@@ -79,6 +79,8 @@ def main(folder,model,demand,candidates,a0,a1,a2,pop,*files):
                 detail.append([p['id'],district,name,num,den,num/den,den-num,int(w[mask & ~np.isfinite(minutes)].sum())])
         loss=int(oracle['covered'])-total
         scores.append([p['id'],p['model'],p['role'],total,total-oracle['existing'],ratios['all','all'],ratios['all','adult'],ratios['all','older'],100*(ratios['all','adult']-ratios['all','older']),min(ratios[k,'older'] for k in set(districts)),loss,loss*100/int(w.sum())])
+    # B0 has no new sites. It is a gain baseline, not a comparable K=3 plan.
+    scores[0][-2:]=[None,None]
     save('scores.csv','plan model role covered gain ratio adult older age_gap_pp worst_district_older regret_people regret_pp',scores)
     save('groups.csv','plan district group covered denominator ratio uncovered unreachable',detail)
     geo=[]
@@ -88,6 +90,8 @@ def main(folder,model,demand,candidates,a0,a1,a2,pop,*files):
     save('distance.csv','plan1 plan2 shared jaccard matched_mean_m matched_max_m nearest_2_to_1_m nearest_1_to_2_m',geo)
     bundle=dict(id='SET-'+d.name[4:],status='optimal',gap=0,oracle=oracle['id'],reference='REF_A2',plans=[dict(id=p['id'],sites=p['sites'],role=p['role'],sha256=hashlib.sha256(Path(f).read_bytes()).hexdigest()) for p,f in zip(plans,files)])
     (d/'plan.json').write_text(json.dumps(bundle,indent=2))
+    from e2_plot import plot
+    plot(d,read(pop),plans[:3],coords,scores,ties)
     qa=dict(oracle_run=Path(files[2]).parent.name,triples=sum(hist.values()),ties=ties,scores=scores,main_geography=[geo[i] for i in (0,1,5)])
     (d/'qa.json').write_text(json.dumps(qa,indent=2))
     print(qa)
