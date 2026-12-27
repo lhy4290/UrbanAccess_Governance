@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T13:55:05Z
+更新時間（UTC） 2026-12-27T14:02:47Z
 
 **NOT READY** · 完整性 PASS · 必要工單 19/26（加權 77.1%） · 必要作品 0/5 · 關卡 5/7
 
@@ -13,22 +13,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 接續工作
 
-- **T020 · not_started · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D03**　乾淨環境或隔離環境重跑核心流程，對比報告/版本差異與 tests，實際命令結果。
-- **T021 · not_started · D02**　整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。
-- **T022 · not_started · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
+- **T020 · in_progress · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D03**　乾淨環境或隔離環境重跑核心流程，對比報告/版本差異與 tests，實際命令結果。
+- **T021 · in_progress · D02**　整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。
+- **T022 · in_progress · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T020 · in_progress　乾淨環境或隔離環境重跑核心流程
+- T021 · in_progress　整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。
+- T022 · in_progress　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
 
 ## 最近異動
 
+- EVT-000086 · T022 · in_progress · Supervisor　G4 passed. Reproduction, literature and local dashboard for P5.
+- EVT-000085 · T021 · in_progress · Supervisor　G4 passed. Reproduction, literature and local dashboard for P5.
+- EVT-000084 · T020 · in_progress · Supervisor　G4 passed. Reproduction, literature and local dashboard for P5.
 - EVT-000083 · G4 · accepted · Supervisor　self-review only: E2 and six E3 scenarios verified on pilot. 18 cells, zero oracle gaps. No field or external validation. E2 ties and population assumptions disclosed.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
 - EVT-000082 · G4 · in_review · Supervisor　Review fixed-plan hashes, matched oracles and limitations.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
-- EVT-000081 · G4 · in_progress · Supervisor　T015-T019 accepted. Verify core evidence.
-- EVT-000080 · T019 · accepted · Supervisor　self-review: E2 RUN-024 and E3 RUN-026 to 033, maps and all 18 cells verified. Ties, limitations and negative findings included.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
-- EVT-000079 · T019 · in_review · Supervisor　Resubmit with EV-0035/0036 directly tied to RUN-024 and EV-0040 through EV-0048 for E3.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
 
 ## 最新跑次與證據
 
