@@ -52,6 +52,28 @@ class ControlTests(unittest.TestCase):
         self.assertIn('Required WBS: 0/26 accepted',r)
         self.assertIn('NOT READY',r)
         self.assertTrue((self.root/'STATUS.md').is_file())
+    def test_handoff(self):
+        p=self.root/'handoff.md'
+        self.cli('report','--write')
+        with p.open('a',encoding='utf8') as f:
+            f.write('人工交接保留\n')
+        self.evidence()
+        self.accept('T001')
+        text=p.read_text(encoding='utf8')
+        self.assertIn('1/26',text)
+        self.assertIn('EV-0001',text)
+        self.transition('T001','reopened')
+        self.assertIn('0/26',p.read_text(encoding='utf8'))
+        self.transition('T001','blocked')
+        self.cli('report','--write')
+        text=p.read_text(encoding='utf8')
+        self.assertIn('T001 · blocked',text)
+        self.assertEqual(text.count('人工交接保留'),1)
+    def test_handoff_missing_markers(self):
+        p=self.root/'handoff.md'
+        p.write_text('original',encoding='utf8')
+        self.cli('report','--write',ok=False)
+        self.assertEqual(p.read_text(encoding='utf8'),'original')
     def test_dependency(self):
         self.assertIn('prerequisite',self.transition('T005','in_progress',ok=False))
         self.assertEqual(len(self.rows('events')),0)

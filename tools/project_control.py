@@ -276,7 +276,7 @@ def validate(root,tables):
                     err(n,i,'invalid provenance dependency');changed=True
     return errors,invalid,indexes
 
-def report(root,tables,errors,invalid):
+def report(root,tables,errors,invalid,*,write=False):
     def valid(n,r):return r.get('status')=='accepted' and (n,r[ID_FIELDS[n]]) not in invalid
     def stats(n,priority):
         rows=[r for r in tables[n] if r.get('priority')==priority]
@@ -304,7 +304,59 @@ def report(root,tables,errors,invalid):
     out+=['','## Blockers']+([f'- {r["task_id"]}: {r["blocker"]}' for r in tables['tasks'] if r['status']=='blocked'] or ['- None recorded.'])
     if errors:out+=['','## Integrity errors']+[f'- {e}' for e in errors]
     out+=['','Only accepted items with intact dependencies/evidence count. This status does not certify scientific validity or CSL admission.']
-    return '\n'.join(out)+'\n'
+    content='\n'.join(out)+'\n'
+    if write:
+        (root/'STATUS.md').write_text(content,encoding='utf-8',newline='\n')
+        update_handoff(root,tables,errors,invalid,out[1],rq,dp,gs,ready,nexts,accepted,gates)
+    return content
+
+START='<!-- urbanaccess:auto:start -->'
+END='<!-- urbanaccess:auto:end -->'
+
+def update_handoff(root,tables,errors,invalid,stamp,rq,dp,gs,ready,nexts,accepted,gates):
+    path=root/'handoff.md'
+    old=path.read_bytes().decode('utf-8') if path.exists() else (
+        '# UrbanAccess｜研究交接\n\n'+START+'\n'+END+'\n\n## 接手備註\n')
+    if old.count(START)!=1 or old.count(END)!=1 or old.index(START)>old.index(END):
+        raise ValueError('handoff.md markers missing or ambiguous. File preserved. Restore markers and run report --write.')
+    before,body=old.split(START)
+    after=body.split(END)[1]
+    lines=['',stamp.replace('Generated:','更新時間（UTC）'), '',
+           f'**{"READY（內部）" if ready else "NOT READY"}** · 完整性 {"FAIL" if errors else "PASS"} · 必要工單 {rq[0]}/{rq[1]}（加權 {rq[2]}%） · 必要作品 {dp[0]}/{dp[1]} · 關卡 {gs}/{len(tables["gates"])}',
+           '', '已驗收工單　'+ '、'.join(sorted(accepted)), '',
+           '已通過關卡　'+ '、'.join(sorted(gates)), '', '## 接續工作','']
+    if errors:
+        lines.append('**暫停推進。** 先依 [STATUS.md](STATUS.md) 的錯誤清單修復證據鏈並重新驗證。')
+    else:
+        for r in nexts:
+            ids=' · '.join(filter(None,[r[k] for k in ('task_id','status','rq_ids','experiment_ids','portfolio_ids')]))
+            lines.append(f'- **{ids}**　{r["acceptance_criteria"]}')
+        if not nexts:lines.append('目前無可直接啟動的工單。請檢查依賴、審核及阻塞。')
+    waiting=[]
+    for n in ENTITY.values():
+        for r in tables[n]:
+            if r['status'] in ('in_progress','in_review','blocked','reopened'):
+                waiting.append(f'- {r[ID_FIELDS[n]]} · {r["status"]}　{r["blocker"] or r.get("title") or r.get("name")}　{r.get("approval_owner","")}')
+    for r in tables['changes']:
+        if r['status'] in ('proposed','approved'):
+            waiting.append(f'- {r["change_id"]} · {r["status"]}　{r["description"]}')
+    lines+=['','## 進行中、阻塞與待處理審核','']+(waiting or ['目前無待辦狀態或待處理變更。'])
+    lines+=['','## 最近異動','']
+    for e in reversed(tables['events'][-5:]):
+        lines.append(f'- {e["event_id"]} · {e["entity_id"]} · {e["new_status"]} · {e["actor"]}　{e["reason"]}　{e["evidence_ids"]}')
+    lines+=['','## 最新跑次與證據','']
+    for r in reversed(tables['runs'][-3:]):
+        flag=' ⚠ 完整性異常' if ('runs',r['run_id']) in invalid else ''
+        lines.append(f'- {r["run_id"]} · {r["experiment_id"]} · {r["data_class"]} · {r["status"]}{flag}　{r["dataset_ids"]}')
+    for e in reversed(tables['evidence'][-3:]):
+        flag=' ⚠ 完整性異常' if ('evidence',e['evidence_id']) in invalid else ''
+        lines.append(f'- [{e["evidence_id"]}]({e["path"]}) · {e["status"]}{flag}　{e["description"]}')
+    lines+=['','[開放風險](control/risks.csv)　'+'、'.join(r['risk_id'] for r in tables['risks'] if r['status']=='open'),'']
+    tmp=path.with_suffix('.md.tmp')
+    with tmp.open('x',encoding='utf-8',newline='') as f:
+        f.write(before+START+'\n'.join(line.rstrip() for line in lines)+END+after)
+    tmp.replace(path)
+
 def transition(root,args,tables,headers):
     n=ENTITY[args.entity];idcol=ID_FIELDS[n]; row=next((r for r in tables[n] if r[idcol]==args.id),None)
     if row is None:raise ValueError('unknown ID')
@@ -324,11 +376,15 @@ def transition(root,args,tables,headers):
     e_id='EVT-'+str(len(tables['events'])+1).zfill(6)
     if any(r['event_id']==e_id for r in tables['events']):raise ValueError('event ID collision')
     tables['events'].append(dict(event_id=e_id,timestamp=t,actor=args.actor,entity_type=args.entity,entity_id=args.id,old_status=old,new_status=new,reason=args.reason,evidence_ids=row['evidence_ids']))
-    errs,_,_=validate(root,tables)
+    errs,invalid,_=validate(root,tables)
     if errs and new not in {'reopened','blocked'}:raise ValueError('transition rejected: '+ '\n'.join(errs[:10]))
     # Both tables validated in-memory; repository should be single-writer. Preserve backups in Git.
     dump(root,n,tables[n],headers[n]);dump(root,'events',tables['events'],headers['events'])
     print(f'{args.id}: {old} -> {new}; {e_id}')
+    try:
+        report(root,tables,errs,invalid,write=True)
+    except (OSError,ValueError) as exc:
+        raise ValueError(f'{e_id} already saved. Do not repeat transition. Repair snapshot and run report --write. {exc}') from exc
     if errs:print('Integrity remains unresolved; reopen impacted downstream records and re-validate.',file=sys.stderr)
 
 def main(argv=None):
@@ -346,8 +402,7 @@ def main(argv=None):
         if a.cmd=='validate':
             if e: print('\n'.join(e),file=sys.stderr);print(f'FAIL: {len(e)} validation errors');return 1
             print('PASS: all registry structural and provenance checks');return 0
-        text=report(root,t,e,inv)
-        if a.write:(root/'STATUS.md').write_text(text,encoding='utf-8')
+        text=report(root,t,e,inv,write=a.write)
         print(text);return 1 if e else 0
     except (OSError,ValueError,KeyError,TypeError) as ex:print(str(ex),file=sys.stderr);return 2
 if __name__=='__main__':sys.exit(main())

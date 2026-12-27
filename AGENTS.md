@@ -46,6 +46,8 @@
 
 ## 5. 每次迭代結束（必做）
 
+- 交接規則（依 Iris 要求）：開工閱讀根目錄 handoff.md。每次任務完成、阻塞、重開或迭代結束時更新交接，包含未設研究工單的維護工作。工具 transition 與 report --write 會刷新自動區。另在標記外補記日期、成果與版本、特殊限制及下一步，保留既有人工紀錄。收工核對 handoff.md 與 STATUS.md、control 一致，將交接檔隨本輪變更保存。
+
 - 更新實際有變動的 registries，追加 events，記錄 blocker、scope change、QA、失敗與下一步；如果無新 evidence，不提升完成度。
 - 跑 validate 和 tests；產生 STATUS.md（工具 report --write）。記錄 gate pass/hold（gate 與 task 若被 reopened，所有依賴 gate/作品集重新檢視）。
 - 回報：本輪完成／未完成、真實進度 required work weighted %、5項必要作品集 accepted 數、證據 ID、研究發現/限制、風險與下一步。不得把排定或正在執行的任務計為完成。
