@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:58:48Z
+更新時間（UTC） 2026-12-27T16:06:18Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -15,6 +15,7 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 - **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
+- **T041 · in_progress · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　雙語換頁保留狀態、離線桌機與手機模擬、數據一致
 - **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
@@ -22,24 +23,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T041 · in_progress　診所地圖繁中與 English 切換
 
 ## 最近異動
 
-- EVT-000161 · T040 · accepted · Supervisor (self-review)　Self-review. 93 linked names and markers, all 89 village hits, 2D-only geometry and unchanged analytical tables checked. Mobile emulation only.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082
-- EVT-000160 · T040 · in_review · Supervisor　Review flat geometry, registered S004 name join, marker totals and both viewports.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082
-- EVT-000159 · T040 · in_progress · Supervisor　Replace 3D with local 2D map and stronger clinic labels in a new edition.
-- EVT-000158 · T039 · accepted · Supervisor (self-review)　Self-review. Dual mouse buttons, multi-touch, 24x limit and unchanged data passed. Mobile emulated.　EV-0076;EV-0077
-- EVT-000157 · T039 · in_review · Supervisor　Combined drag, twist, pinch and continuation tested.　EV-0076;EV-0077
+- EVT-000166 · T041 · in_progress · Supervisor　Add offline English and Traditional Chinese toggles retaining UI state.
+- EVT-000165 · T040 · accepted · Supervisor (self-review)　Self-review. EV-0078 unchanged SHA, EV-0083 two copy removals, prior screenshots historical. 93 positions and metrics unchanged.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082;EV-0083
+- EVT-000164 · T040 · in_review · Supervisor　Archived original byte-identical. Local two text removals checked. Both offline layouts pass.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082;EV-0083
+- EVT-000163 · T040 · in_progress · Supervisor　EV-0078 original SHA retained at Clinics-T040.html. Verify current local copy.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082
+- EVT-000162 · T040 · reopened · Supervisor　EV-0078 drift: two UI edits before this session. Retain edits, archive original bytes and recheck. No dependent gates or deliverables.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- [EV-0083](portfolio/Clinics.html) · verified　Local copy without redundant gesture prompt and model codes. EV-0078 relocated byte-for-byte.
 - [EV-0082](tools/check_planar.py) · verified　Edge 159 offline checks, 93 positions, zoom and selection
 - [EV-0081](portfolio/Clinics-name.png) · verified　Clinic name interaction
-- [EV-0080](portfolio/Clinics-390.png) · verified　Mobile viewport
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
