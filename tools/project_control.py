@@ -204,6 +204,15 @@ def validate(root,tables):
     hist=defaultdict(lambda:'not_started')
     for e,r in indexes['events'].items():
         typ=r.get('entity_type');id=r.get('entity_id'); n=ENTITY.get(typ)
+        if typ=='run':
+            run=indexes['runs'].get(id)
+            req('events',e,r,'timestamp','actor','reason','entity_id','new_status','evidence_ids')
+            if not is_time(r.get('timestamp','')):err('events',e,'invalid timestamp')
+            if not run or r['old_status'] or (typ,id) in hist or (
+                    r['new_status'],r['evidence_ids'])!=(run['status'],run['manifest_path']):
+                err('events',e,'invalid terminal run record or manifest')
+            hist[(typ,id)]=r['new_status']
+            continue
         if not n or id not in indexes[n]:err('events',e,'unknown entity');continue
         if not is_time(r.get('timestamp','')):err('events',e,'invalid timestamp')
         req('events',e,r,'timestamp','actor','reason')

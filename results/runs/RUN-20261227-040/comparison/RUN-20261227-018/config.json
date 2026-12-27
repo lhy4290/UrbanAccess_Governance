@@ -1,0 +1,80 @@
+{
+  "status": "approved",
+  "base": "configs/research_baseline.json",
+  "base_sha256": "427bb893bd18dba9dbf8e9e4287cf89c22723ddb777a7029a22e5db58c628f50",
+  "scope": "大安區+萬華區 pooled",
+  "epsg": 3826,
+  "buffer_m": 3000,
+  "grid_m": 250,
+  "snap_max_m": 100,
+  "primary_k": 3,
+  "threshold_min": 15,
+  "speeds_kmh": {
+    "A0": [
+      4.8,
+      4.8
+    ],
+    "A1": [
+      4.8,
+      4.8
+    ],
+    "A2": [
+      4.8,
+      3
+    ]
+  },
+  "objective": "B3",
+  "solver": {
+    "name": "HiGHS",
+    "version": "1.12.0",
+    "interface": "scipy.optimize.milp",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "python": "3.12.10",
+    "threads": 1,
+    "random_seed": 42,
+    "time_limit": 300,
+    "mip_rel_gap": 0,
+    "mip_abs_gap": 0
+  },
+  "reference": "REF_A2",
+  "heldout": {
+    "SLOW_2_4": {
+      "older_kmh": 2.4
+    },
+    "OLDER_3_6": {
+      "older_kmh": 3.6
+    },
+    "THRESHOLD_10": {
+      "minutes": 10
+    },
+    "THRESHOLD_20": {
+      "minutes": 20
+    },
+    "ALT_DEMAND_ALLOCATION": {
+      "allocation": "residential_footprint_area"
+    },
+    "CROSS_BOUNDARY": {
+      "existing_sites": "pilot_only"
+    }
+  },
+  "snapshot_ids": [],
+  "approval": "EVT-000021",
+  "changes": [
+    "CR-002",
+    "CR-003"
+  ],
+  "design_decisions": [
+    "DEC-002",
+    "DEC-003"
+  ],
+  "protocol": "docs/T004_review.md",
+  "version_manifest": "configs/G1_versions.json",
+  "version_sha256": "f43318f5c8363cec7c0b7e377f052f8238ab7c3f520a2effe08030c8226beb7f",
+  "protocol_sha256": "cf1d5fc9692c1870f7ec6e80cd2377df4e84efa53acea45abbac3cfe9daa0401",
+  "population_month": "2025-06",
+  "mixed_dates": true,
+  "cross_border": "available coordinates within 3000m, disclose missing outside Taipei, pilot-only stress",
+  "snapshot_policy": "E0 only after G1. Stop on version drift. SHA256 each acquired file.",
+  "rc1_sha256": "282fad3ff528b1fc7c73955817e4e3fb2432d628d9c4ea9f1d4206f0e49dc31c"
+}

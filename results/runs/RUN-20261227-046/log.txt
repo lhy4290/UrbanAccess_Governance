@@ -1,0 +1,4 @@
+{'status': 0, 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'seconds': 0.010407599853351712, 'gap': 0.0, 'bound': 363463.0, 'warnings': ["Unrecognized options detected: {'random_seed', 'threads', 'mip_abs_gap'}. These will be passed to HiGHS verbatim."], 'selected': [206, 230, 232], 'covered': [True, False, False, False, False, False, False, True, True, False, False, True, True, True, False, True, True, False, True], 'value': 363463.0}
+SLOW_2_4 [('B0', 347075.0, ''), ('A0', 349002.0, np.float64(3.730629029303793)), ('A1', 359037.0, np.float64(1.1418134350113123)), ('A2', 362400.0, np.float64(0.2742312881647142)), ('oracle', 363463.0, np.float64(0.0))]
+identical groups.csv
+identical scores.csv

@@ -1,0 +1,33 @@
+{
+  "run_id": "RUN-20261227-038",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+    "DS-20261227-025": "c01b82d88ca8cf6a3c2a2eb56a90fdc48b7babcb83a39c26a85dea4cbe4b92a5",
+    "DS-20261227-026": "2fb55d9a9dbec5aebf483e956a273c29c0f378666bf6bbf079e31eec62632095",
+    "DS-20261227-027": "cee2cc197f14aea9c9668f990caf752718f5609791263bee4427978377a82e33"
+  },
+  "plans": {},
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-038/comparison/RUN-20261227-015/config.json",
+      "sha256": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8"
+    },
+    {
+      "path": "results/runs/RUN-20261227-038/comparison/RUN-20261227-015/coverage.csv",
+      "sha256": "a60c2ac800e3dfb844d31da1c52adec19ca96a1396db4d8807b255c6058befa6"
+    },
+    {
+      "path": "results/runs/RUN-20261227-038/comparison/RUN-20261227-015/difference.png",
+      "sha256": "32f53f5de289c2446b91a20323306de1865594d4976cdb7419902fcea1d4376f"
+    },
+    {
+      "path": "results/runs/RUN-20261227-038/comparison/RUN-20261227-015/qa.json",
+      "sha256": "05a6dc4f621b001a76d82dde4b30fdb61706fca609f7b0ceeb5e8aa9bfa1dc22"
+    },
+    {
+      "path": "results/runs/RUN-20261227-038/comparison/RUN-20261227-015/villages.csv",
+      "sha256": "0e752be2cb69beaa40a8fbaa0c5cb08dc22435e935f3b83558240f63d18bb9c3"
+    }
+  ]
+}

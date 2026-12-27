@@ -1,0 +1,4 @@
+{'status': 0, 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'seconds': 0.008547200122848153, 'gap': 0.0, 'bound': 371943.0, 'warnings': ["Unrecognized options detected: {'mip_abs_gap', 'threads', 'random_seed'}. These will be passed to HiGHS verbatim."], 'selected': [230, 232, 257], 'covered': [True, False, False, True, True, True, True, True, True, True, False], 'value': 371943.0}
+OLDER_3_6 [('B0', 356242.0, ''), ('A0', 358169.0, np.float64(3.5533977076018566)), ('A1', 367231.0, np.float64(1.2155953243952335)), ('A2', 371943.0, np.float64(0.0)), ('oracle', 371943.0, np.float64(0.0))]
+identical groups.csv
+identical scores.csv

@@ -1,0 +1,18 @@
+{
+  "id": "PLAN-20261227-018",
+  "model": "A1",
+  "role": "first",
+  "sites": [
+    "12757872376",
+    "12757879964",
+    "13395625083"
+  ],
+  "status": "optimal",
+  "gap": 0.0,
+  "bound": 373870.0,
+  "covered": 373870.0,
+  "existing": 362881,
+  "population": 387629,
+  "config_sha256": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+  "excluded": null
+}

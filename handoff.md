@@ -3,43 +3,41 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T14:02:47Z
+更新時間（UTC） 2026-12-27T14:07:02Z
 
-**NOT READY** · 完整性 PASS · 必要工單 19/26（加權 77.1%） · 必要作品 0/5 · 關卡 5/7
+**NOT READY** · 完整性 PASS · 必要工單 21/26（加權 82.9%） · 必要作品 1/5 · 關卡 5/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021
 
 已通過關卡　G0、G1、G2、G3、G4
 
 ## 接續工作
 
-- **T020 · in_progress · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D03**　乾淨環境或隔離環境重跑核心流程，對比報告/版本差異與 tests，實際命令結果。
-- **T021 · in_progress · D02**　整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。
 - **T022 · in_progress · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
+- **T023 · in_progress · RQ1;RQ2;RQ3 · D01**　2–3頁英文 Research Brief，核心問、方法、實證、圖表限制、claim links。
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 
 ## 進行中、阻塞與待處理審核
 
-- T020 · in_progress　乾淨環境或隔離環境重跑核心流程
-- T021 · in_progress　整理申請版文獻比較矩陣與暫定 novelty（含未查全文/重疊與限制）。
 - T022 · in_progress　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
+- T023 · in_progress　2–3頁英文 Research Brief
 
 ## 最近異動
 
-- EVT-000086 · T022 · in_progress · Supervisor　G4 passed. Reproduction, literature and local dashboard for P5.
-- EVT-000085 · T021 · in_progress · Supervisor　G4 passed. Reproduction, literature and local dashboard for P5.
-- EVT-000084 · T020 · in_progress · Supervisor　G4 passed. Reproduction, literature and local dashboard for P5.
-- EVT-000083 · G4 · accepted · Supervisor　self-review only: E2 and six E3 scenarios verified on pilot. 18 cells, zero oracle gaps. No field or external validation. E2 ties and population assumptions disclosed.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
-- EVT-000082 · G4 · in_review · Supervisor　Review fixed-plan hashes, matched oracles and limitations.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000112 · T023 · in_progress · Supervisor (self-review)　Draft English brief with traceable charts and owner review　EV-0050
+- EVT-000111 · D02 · accepted · Supervisor (self-review)　Queries DOI screening and overlap checked against documented excerpts　EV-0050;EV-0004
+- EVT-000110 · D02 · in_review · Supervisor (self-review)　Queries DOI screening and overlap checked against documented excerpts　EV-0050;EV-0004
+- EVT-000109 · D02 · in_progress · Supervisor (self-review)　Queries DOI screening and overlap checked against documented excerpts　EV-0050;EV-0004
+- EVT-000108 · T021 · accepted · Supervisor (self-review)　Six abstracts and excerpt crosschecked. Full texts and priority unresolved　EV-0050;EV-0004
 
 ## 最新跑次與證據
 
-- RUN-20261227-033 · E3 · real_modeled · succeeded　DS-20261227-036;DS-20261227-037;DS-20261227-038;DS-20261227-039;DS-20261227-040;DS-20261227-041;DS-20261227-042;DS-20261227-043;DS-20261227-044;DS-20261227-045;DS-20261227-046;DS-20261227-047;DS-20261227-006;DS-20261227-022;DS-20261227-030;DS-20261227-032;DS-20261227-048
-- RUN-20261227-032 · E3 · real_modeled · succeeded　DS-20261227-036;DS-20261227-037;DS-20261227-038;DS-20261227-039;DS-20261227-040;DS-20261227-041;DS-20261227-042;DS-20261227-043;DS-20261227-044;DS-20261227-045;DS-20261227-046;DS-20261227-047
-- RUN-20261227-031 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
+- RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
+- RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- [EV-0051](docs/T020_replay.md) · verified　D03 verification RUN-20261227-034 through 051
+- [EV-0050](docs/T021_matrix.md) · verified　D02 targeted matrix
 - [EV-0049](docs/P4_E3_2026-12-27.md) · verified　E2/E3 synthesis, traceability and limitations
-- [EV-0048](results/runs/RUN-20261227-033/stress.svg) · verified　E3 frozen locations, coverage regret and older coverage
-- [EV-0047](results/runs/RUN-20261227-033/stress.png) · verified　E3 frozen locations, coverage regret and older coverage
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

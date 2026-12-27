@@ -1,0 +1,4 @@
+{'status': 0, 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'seconds': 0.006325900088995695, 'gap': 0.0, 'bound': 367478.0, 'warnings': ["Unrecognized options detected: {'random_seed', 'mip_abs_gap', 'threads'}. These will be passed to HiGHS verbatim."], 'selected': [230, 232, 257], 'covered': [True, False, True, False, True, False, True, False, True, True, True, False, False, True, True, False], 'value': 367478.0}
+CROSS_BOUNDARY [('B0', 350954.0, ''), ('A0', 352881.0, np.float64(3.765714123556287)), ('A1', 362916.0, np.float64(1.1768985292638063)), ('A2', 367478.0, np.float64(0.0)), ('oracle', 367478.0, np.float64(0.0))]
+identical groups.csv
+identical scores.csv

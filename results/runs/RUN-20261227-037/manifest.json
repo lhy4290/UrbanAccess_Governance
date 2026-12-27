@@ -1,0 +1,24 @@
+{
+  "run_id": "RUN-20261227-037",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-026": "2fb55d9a9dbec5aebf483e956a273c29c0f378666bf6bbf079e31eec62632095"
+  },
+  "plans": {},
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-037/comparison/RUN-20261227-014/config.json",
+      "sha256": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8"
+    },
+    {
+      "path": "results/runs/RUN-20261227-037/comparison/RUN-20261227-014/qa.json",
+      "sha256": "df055d98484620074a587754fd1552e224df4eae1c1b316effc949626242f8fa"
+    },
+    {
+      "path": "results/runs/RUN-20261227-037/comparison/RUN-20261227-014/times.csv",
+      "sha256": "cee2cc197f14aea9c9668f990caf752718f5609791263bee4427978377a82e33"
+    }
+  ]
+}

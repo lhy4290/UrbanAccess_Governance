@@ -1,0 +1,4 @@
+{'status': 0, 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'seconds': 0.007278800010681152, 'gap': 0.0, 'bound': 376597.0, 'warnings': ["Unrecognized options detected: {'random_seed', 'threads', 'mip_abs_gap'}. These will be passed to HiGHS verbatim."], 'selected': [177, 234, 257], 'covered': [True, False, True, True, True, True, True, True], 'value': 376597.0}
+THRESHOLD_20 [('B0', 364786.0, ''), ('A0', 364786.0, np.float64(3.046985648648579)), ('A1', 373443.0, np.float64(0.8136646122968095)), ('A2', 376597.0, np.float64(0.0)), ('oracle', 376597.0, np.float64(0.0))]
+identical groups.csv
+identical scores.csv
