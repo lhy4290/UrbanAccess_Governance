@@ -1,0 +1,10 @@
+T037 · Edge headless offline, 1440 x 940. python tools/check_motion.py index Map Map index index Map
+Each page sampled 60 requestAnimationFrame intervals after warm-up. Synthetic pointer events, drag only. Not display FPS or device latency. Simplified buildings during motion, detailed geometry on idle.
+python tools/check_map.py --capture passed 1440 and emulated 390 widths. Checked identical payload, 89 representative-point hits per view, New Dragon (新龍里) selection, mouse drag and touch pinch respectively, tab persistence, clear and reset. No physical phone or independent user test.
+159.0.4402.78
+index {'mean_ms': 18.38, 'p95_ms': 24.2, 'angle': 0.64}
+Map {'mean_ms': 6.06, 'p95_ms': 6.1, 'angle': 0.64}
+Map {'mean_ms': 6.06, 'p95_ms': 6.2, 'angle': 0.64}
+index {'mean_ms': 18.78, 'p95_ms': 18.3, 'angle': 0.64}
+index {'mean_ms': 20.9, 'p95_ms': 18.3, 'angle': 0.64}
+Map {'mean_ms': 6.06, 'p95_ms': 6.1, 'angle': 0.64}

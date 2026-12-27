@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:29:35Z
+更新時間（UTC） 2026-12-27T15:39:28Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -22,24 +22,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T037 · in_review　3D 拖曳與選里辨識
 
 ## 最近異動
 
+- EVT-000151 · T037 · in_review · Supervisor　Compare cached navigation with reader version and review both selections.　EV-0067;EV-0068;EV-0069;EV-0070
+- EVT-000150 · T037 · in_progress · Supervisor　Optimize navigation and village selection in a local D05 supplement
 - EVT-000149 · T036 · accepted · Supervisor (self-review)　Self-review. Both layouts and 69 outcomes each checked. No independent user test or publication.　EV-0063;EV-0064;EV-0065;EV-0066
 - EVT-000148 · T036 · in_review · Supervisor　Edge 159 desktop and emulated mobile offline checks. Source payload identical to EV-0060　EV-0063;EV-0064;EV-0065;EV-0066
 - EVT-000147 · T036 · in_progress · Supervisor　Reader-facing local redesign. Preserve accepted research and earlier pages.
-- EVT-000146 · T035 · accepted · Supervisor (self-review)　Self-review only. Offline desktop and emulated touch checks passed with linked E1-E3 results and illustrative height disclosures.　EV-0060;EV-0061;EV-0062
-- EVT-000145 · T035 · in_review · Supervisor　Review offline 3D visuals, tests and CSV provenance　EV-0060;EV-0061;EV-0062
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0066](tools/check_reader.py) · verified　Offline reader QA and parity assertions
-- [EV-0065](portfolio/reader-390.png) · verified　Mobile layout
-- [EV-0064](portfolio/reader-1440.png) · verified　Desktop overview
+- [EV-0070](docs/T037_motion.txt) · draft　Local synthetic drag timing and QA
+- [EV-0069](portfolio/Map-390.png) · draft　Mobile emulation selection
+- [EV-0068](portfolio/Map-1440.png) · draft　Desktop selection
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
