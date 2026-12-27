@@ -11,3 +11,6 @@ EVT-000009,2026-12-27T09:06:11Z,Supervisor,task,T002,in_progress,in_review,Revie
 EVT-000010,2026-12-27T09:06:11Z,Supervisor,task,T003,in_progress,in_review,Review literature screening CL-001 to CL-007 and catalog audit S001 to S005. No dataset acceptance.,EV-0005
 EVT-000011,2026-12-27T09:06:20Z,Supervisor,task,T002,in_review,accepted,"self-review: six DOI abstracts, queries, exclusions, direct regret precedent and provisional gap checked. Full-text review outstanding, claims draft.",EV-0004
 EVT-000012,2026-12-27T09:06:21Z,Supervisor,task,T003,in_review,accepted,"self-review: checked five catalogs, fields, dates, access and license labels. R002 temporal mismatch, G2 held. No real data tested.",EV-0005
+EVT-000013,2026-12-27T09:06:26Z,Supervisor,task,T004,not_started,in_progress,Draft freeze proposal using EV-0004 and EV-0005. No formal runs.,
+EVT-000014,2026-12-27T09:07:23Z,Supervisor,task,T004,in_progress,in_review,Submit CR-002 for Iris review. Baseline hash and stress IDs checked.,EV-0006;EV-0007
+EVT-000015,2026-12-27T09:07:23Z,Supervisor,task,T004,in_review,blocked,"Iris: review CR-002, especially mixed dates and cross-border gaps. Supervisor: confirm source versions and solver build before freeze. G1 HOLD.",EV-0006;EV-0007

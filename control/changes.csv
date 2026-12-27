@@ -1,2 +1,3 @@
 change_id,date,requester,description,old_value,new_value,reason,linked_tasks,impact,validation_plan,status,approved_by,approved_at,implemented_version
 CR-001,2026-12-27T08:55:59+00:00,Iris,登錄個人作品集目標,未定,2027-01-01，官方期限 TBD,Iris 確認 EV-0002,T001,僅排程，無已驗收成果或範圍變動,對照 EV-0002 與首輪計畫，保留全套驗收,implemented,Iris,2026-12-27T08:55:59+00:00,EV-0003
+CR-002,2026-12-27T09:06:38+00:00,Supervisor,T004 設計提案，RQ1–3 E0–3 D03/D04，RQ4 延後,v2.0 未指定細節,EV-0006 草案，混合時點僅待審,EV-0005 診所版本不一致，需預先固定規則,T004;T005;T006;T007;T008;T009;T014;T015;T018,可能低估新診所與跨界覆蓋，無已接受跑次,Iris 審核，確認來源版本與 solver 後再凍結，G2 抽查與守恆,proposed,,,

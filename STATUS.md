@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T08:56:28Z
+Generated: 2026-12-27T09:07:26Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
-- Required WBS: 1/26 accepted · weighted 1.9%
+- Required WBS: 3/26 accepted · weighted 9.5%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 1/7 accepted
-- Source candidates: 5; dataset snapshots: 0; runs: 0; verified evidence: 3
+- Source candidates: 0; dataset snapshots: 0; runs: 0; verified evidence: 5
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -33,10 +33,9 @@ Generated: 2026-12-27T08:56:28Z
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- T002: 文獻搜尋、全文/摘要標示、至少基準最接近六篇、搜尋記錄及研究重疊/暫定缺口。 (required)
-- T003: 核對五個資料來源、欄位/時間/授權/取得方式；資料可行性 gate 建議。 (required)
+- None; check gates, blockers, or validation.
 
 ## Blockers
-- None recorded.
+- T004: Iris: review CR-002, especially mixed dates and cross-border gaps. Supervisor: confirm source versions and solver build before freeze. G1 HOLD.
 
 Only accepted items with intact dependencies/evidence count. This status does not certify scientific validity or CSL admission.

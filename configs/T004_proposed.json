@@ -1,0 +1,59 @@
+{
+  "status": "proposed_not_frozen",
+  "change": "CR-002",
+  "base": "configs/research_baseline.json",
+  "base_sha256": "427bb893bd18dba9dbf8e9e4287cf89c22723ddb777a7029a22e5db58c628f50",
+  "scope": "大安區+萬華區 pooled",
+  "epsg": 3826,
+  "buffer_m": 3000,
+  "grid_m": 250,
+  "snap_max_m": 100,
+  "primary_k": 3,
+  "threshold_min": 15,
+  "speeds_kmh": {
+    "A0": [
+      4.8,
+      4.8
+    ],
+    "A1": [
+      4.8,
+      4.8
+    ],
+    "A2": [
+      4.8,
+      3
+    ]
+  },
+  "objective": "B3",
+  "solver": {
+    "name": "OR-Tools CP-SAT",
+    "version": null,
+    "workers": 1,
+    "seed": 42,
+    "seconds": 300,
+    "relative_gap": 0
+  },
+  "reference": "REF_A2",
+  "heldout": {
+    "SLOW_2_4": {
+      "older_kmh": 2.4
+    },
+    "OLDER_3_6": {
+      "older_kmh": 3.6
+    },
+    "THRESHOLD_10": {
+      "minutes": 10
+    },
+    "THRESHOLD_20": {
+      "minutes": 20
+    },
+    "ALT_DEMAND_ALLOCATION": {
+      "allocation": "residential_footprint_area"
+    },
+    "CROSS_BOUNDARY": {
+      "existing_sites": "pilot_only"
+    }
+  },
+  "snapshot_ids": null,
+  "approval": null
+}
