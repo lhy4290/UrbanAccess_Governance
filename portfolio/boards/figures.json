@@ -1,0 +1,290 @@
+[
+  {
+    "figure_id": "FIG-01",
+    "rq": "RQ1;RQ2",
+    "experiments": "E0",
+    "render_run": "RUN-20261228-002",
+    "datasets": {
+      "DS-20261228-001": "7aab6723fdaddcfcbb480294ecc92dd49a60ae5cb451020366d252357b419c0f",
+      "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+      "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+      "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11",
+      "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+      "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+      "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be"
+    },
+    "source_runs": {
+      "RUN-20261227-001": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-005": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-008": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-009": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261228-001": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366"
+    },
+    "evidence": [
+      "EV-0011",
+      "EV-0015",
+      "EV-0018",
+      "EV-0019",
+      "EV-0090"
+    ],
+    "claims": [
+      "CL-008",
+      "CL-013",
+      "CL-014"
+    ],
+    "config": "UA-GIS-1.0",
+    "config_sha256": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366",
+    "commit": "dd5e56b70c67bf9b4d1998a23d8cfe2dda758aa2",
+    "generated_utc": "2026-12-27T17:29:02.437261+00:00",
+    "files": [
+      {
+        "path": "portfolio/boards/FIG-01-preview.png",
+        "sha256": "1eb770487ca893f37bb6320d1be259bd6075e58b56eaa4a22841f203e3a3c9ff",
+        "evidence_id": "EV-0092"
+      },
+      {
+        "path": "portfolio/boards/FIG-01.pdf",
+        "sha256": "05c1b9c669867dc4715b5f123b9547f283e89735d89b6e6ab19fa9cce30cddfa",
+        "evidence_id": "EV-0093"
+      },
+      {
+        "path": "portfolio/boards/FIG-01.png",
+        "sha256": "56fd2656b2adb30a1fc9f108e2aae5dc14046f3e679324b801ec6c6af2d74d0a",
+        "evidence_id": "EV-0094"
+      },
+      {
+        "path": "portfolio/boards/FIG-01.svg",
+        "sha256": "a310fb01e825891e101a033ed811b8abc721d813ad722ed84cd02d0b4d8abd65",
+        "evidence_id": "EV-0095"
+      }
+    ]
+  },
+  {
+    "figure_id": "FIG-02",
+    "rq": "RQ1;RQ2",
+    "experiments": "E1",
+    "render_run": "RUN-20261228-002",
+    "datasets": {
+      "DS-20261228-001": "7aab6723fdaddcfcbb480294ecc92dd49a60ae5cb451020366d252357b419c0f",
+      "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+      "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+      "DS-20261227-028": "a60c2ac800e3dfb844d31da1c52adec19ca96a1396db4d8807b255c6058befa6",
+      "DS-20261227-029": "0e752be2cb69beaa40a8fbaa0c5cb08dc22435e935f3b83558240f63d18bb9c3"
+    },
+    "source_runs": {
+      "RUN-20261227-001": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-009": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-012": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-013": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-014": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-015": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261228-001": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366"
+    },
+    "evidence": [
+      "EV-0011",
+      "EV-0019",
+      "EV-0024",
+      "EV-0026",
+      "EV-0090"
+    ],
+    "claims": [
+      "CL-008",
+      "CL-016",
+      "CL-017",
+      "CL-018"
+    ],
+    "config": "UA-GIS-1.0",
+    "config_sha256": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366",
+    "commit": "dd5e56b70c67bf9b4d1998a23d8cfe2dda758aa2",
+    "generated_utc": "2026-12-27T17:29:06.245464+00:00",
+    "files": [
+      {
+        "path": "portfolio/boards/FIG-02-preview.png",
+        "sha256": "32482b4507452764f207c1f86d0362b49ca2d1997006636e8ff1568601b27b62",
+        "evidence_id": "EV-0096"
+      },
+      {
+        "path": "portfolio/boards/FIG-02.pdf",
+        "sha256": "8e96659a87e011c21eed4049340219b110b9a25abc89eb7c2f57d424c61e7b6a",
+        "evidence_id": "EV-0097"
+      },
+      {
+        "path": "portfolio/boards/FIG-02.png",
+        "sha256": "272c52960d2b51dd41999f76ad1d6d97edae68a8eb6582fbad03ebfae39f470c",
+        "evidence_id": "EV-0098"
+      },
+      {
+        "path": "portfolio/boards/FIG-02.svg",
+        "sha256": "5b372616c79014ca2e496039fc375802ededb16fe25dfb4160b098765b5889fe",
+        "evidence_id": "EV-0099"
+      }
+    ]
+  },
+  {
+    "figure_id": "FIG-03",
+    "rq": "RQ1;RQ2;RQ3",
+    "experiments": "E1;E2;E3",
+    "render_run": "RUN-20261228-002",
+    "datasets": {
+      "DS-20261227-028": "a60c2ac800e3dfb844d31da1c52adec19ca96a1396db4d8807b255c6058befa6",
+      "DS-20261227-030": "8cdfc68cf11e54f3b4594b15169c123eff4969fe1b3594920d2b91899f0205d9",
+      "DS-20261227-034": "799fd4456fbb7c15b2355ed93a52fbecfb395469b6c9e7825c15e8f7b45ab3fd",
+      "DS-20261227-048": "c8044be04bedc1a23d0675062838c401b98ef42835954339e35d12e0e1847394",
+      "DS-20261227-049": "aefbb7969901868848e2a1abd0f222f8a3e011714d68ccc15bfbea0fb03dc549"
+    },
+    "source_runs": {
+      "RUN-20261227-015": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-017": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-018": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-019": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-024": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-026": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-027": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-028": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-029": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-030": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-031": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-032": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f"
+    },
+    "evidence": [
+      "EV-0026",
+      "EV-0029",
+      "EV-0030",
+      "EV-0031",
+      "EV-0035",
+      "EV-0040",
+      "EV-0041",
+      "EV-0042",
+      "EV-0043",
+      "EV-0044",
+      "EV-0045",
+      "EV-0046"
+    ],
+    "claims": [
+      "CL-017",
+      "CL-018",
+      "CL-019",
+      "CL-020",
+      "CL-022",
+      "CL-024",
+      "CL-025",
+      "CL-026"
+    ],
+    "config": "UA-GIS-1.0",
+    "config_sha256": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366",
+    "commit": "dd5e56b70c67bf9b4d1998a23d8cfe2dda758aa2",
+    "generated_utc": "2026-12-27T17:29:07.639766+00:00",
+    "files": [
+      {
+        "path": "portfolio/boards/FIG-03-preview.png",
+        "sha256": "4e4f7f474d8d0c9dda86eec9fe6f09465ab6bfdb6ebd4e8b4c1fd4e0754c50d1",
+        "evidence_id": "EV-0100"
+      },
+      {
+        "path": "portfolio/boards/FIG-03.pdf",
+        "sha256": "ba10e7ed13058102fc59c470d1479c9729fd7be323bf43bc963d1232d3f88572",
+        "evidence_id": "EV-0101"
+      },
+      {
+        "path": "portfolio/boards/FIG-03.png",
+        "sha256": "a27eb020815b9b5ec6a732606ec537d7ecc38524a0f90f7be5fd7cd9152eecf0",
+        "evidence_id": "EV-0102"
+      },
+      {
+        "path": "portfolio/boards/FIG-03.svg",
+        "sha256": "2897c1b9b8c7f82c5b51d690e38c088afd5d9a73eb76241d5723118fd67e9e8c",
+        "evidence_id": "EV-0103"
+      }
+    ]
+  },
+  {
+    "figure_id": "FIG-04",
+    "rq": "RQ1;RQ2;RQ3",
+    "experiments": "E2;E3",
+    "render_run": "RUN-20261228-002",
+    "datasets": {
+      "DS-20261228-001": "7aab6723fdaddcfcbb480294ecc92dd49a60ae5cb451020366d252357b419c0f",
+      "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+      "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+      "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11",
+      "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+      "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+      "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+      "DS-20261227-030": "8cdfc68cf11e54f3b4594b15169c123eff4969fe1b3594920d2b91899f0205d9",
+      "DS-20261227-032": "58b21d40dca4eea092680de8e67ee3acc86c39e3119beab2ca34c559cdd79879",
+      "DS-20261227-034": "799fd4456fbb7c15b2355ed93a52fbecfb395469b6c9e7825c15e8f7b45ab3fd",
+      "DS-20261227-048": "c8044be04bedc1a23d0675062838c401b98ef42835954339e35d12e0e1847394",
+      "DS-20261227-049": "aefbb7969901868848e2a1abd0f222f8a3e011714d68ccc15bfbea0fb03dc549"
+    },
+    "source_runs": {
+      "RUN-20261227-001": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-005": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-009": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-017": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-018": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-019": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-024": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+      "RUN-20261227-026": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-027": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-028": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-029": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-030": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-031": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261227-032": "a53e6674388106363144557e7ea6d413ff4d33848b4fe42f183ea8e5ccfd7a2f",
+      "RUN-20261228-001": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366"
+    },
+    "evidence": [
+      "EV-0011",
+      "EV-0015",
+      "EV-0019",
+      "EV-0029",
+      "EV-0030",
+      "EV-0031",
+      "EV-0035",
+      "EV-0040",
+      "EV-0041",
+      "EV-0042",
+      "EV-0043",
+      "EV-0044",
+      "EV-0045",
+      "EV-0046",
+      "EV-0090"
+    ],
+    "claims": [
+      "CL-008",
+      "CL-014",
+      "CL-019",
+      "CL-020",
+      "CL-021",
+      "CL-022",
+      "CL-024",
+      "CL-027"
+    ],
+    "config": "UA-GIS-1.0",
+    "config_sha256": "95436059e9120b313dc83f9518d414c024ee3f0c10b2135885dd5430c78a7366",
+    "commit": "dd5e56b70c67bf9b4d1998a23d8cfe2dda758aa2",
+    "generated_utc": "2026-12-27T17:28:55.370287+00:00",
+    "files": [
+      {
+        "path": "portfolio/boards/FIG-04-preview.png",
+        "sha256": "1d20085459a4a7b135b05b7e8297d5ae6720645fcf8341d1ac525db0207b0482",
+        "evidence_id": "EV-0104"
+      },
+      {
+        "path": "portfolio/boards/FIG-04.pdf",
+        "sha256": "5e78a24c18af4a73f0c46724990b7b1b87af2a72dc4bd731bcf0cecfc6bef675",
+        "evidence_id": "EV-0105"
+      },
+      {
+        "path": "portfolio/boards/FIG-04.png",
+        "sha256": "05a65ac9c51c670976de2e2e575082cc77545d9ba6ef1de6b445d5595e9eab9d",
+        "evidence_id": "EV-0106"
+      },
+      {
+        "path": "portfolio/boards/FIG-04.svg",
+        "sha256": "df33c654aa2387ab651596d305f8040749054ae6444c7e560000f4174522bb0a",
+        "evidence_id": "EV-0107"
+      }
+    ]
+  }
+]

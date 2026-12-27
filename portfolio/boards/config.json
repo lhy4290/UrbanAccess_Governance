@@ -1,0 +1,46 @@
+{
+  "version": "UA-GIS-1.0",
+  "paper": "#F7F6F2",
+  "ink": "#23343D",
+  "muted": "#506271",
+  "edge": "#334155",
+  "primary": "#A45D68",
+  "secondary": "#C9C3BF",
+  "walk": "#DCD9D2",
+  "water": "#BDD5DF",
+  "clinic": "#244A68",
+  "models": [
+    "#C38C46",
+    "#527C91",
+    "#9F4655"
+  ],
+  "ramp": [
+    "#e1eee6",
+    "#a4d0be",
+    "#58a89d",
+    "#276c76",
+    "#16364b"
+  ],
+  "diverging": [
+    "#24587b",
+    "#80b9ce",
+    "#eeeae0",
+    "#e6a27a",
+    "#993949"
+  ],
+  "extent": [
+    298350,
+    307650,
+    2766400,
+    2771800
+  ],
+  "crs": 3826,
+  "analysis": "2026-12-27",
+  "area": "Da’an + Wanhua",
+  "waterways": [
+    "river",
+    "canal",
+    "stream"
+  ],
+  "dpi": 300
+}

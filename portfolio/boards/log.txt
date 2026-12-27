@@ -1,0 +1,1 @@
+PASS. Four analytical boards. Deterministic postprocessing only. No optimization or random sampling.

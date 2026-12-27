@@ -180,3 +180,7 @@ EVT-000178,2026-12-27T17:24:53Z,Supervisor (self-review),task,T044,in_review,acc
 EVT-000179,2026-12-27T17:24:56Z,Supervisor (self-review),task,T045,not_started,in_progress,Check original CSV metrics and lock frozen comparisons,
 EVT-000180,2026-12-27T17:25:30Z,Supervisor (self-review),task,T045,in_progress,in_review,E1-3 projections and independent table checks passed,EV-0091
 EVT-000181,2026-12-27T17:25:32Z,Supervisor (self-review),task,T045,in_review,accepted,E1-3 projections and independent table checks passed / self-review only,EV-0091
+EVT-000182,2026-12-27T17:25:34Z,Supervisor (self-review),task,T046,not_started,in_progress,Render four layouts and traceable exports,
+EVT-000183,2026-12-27T17:29:07.670128+00:00,Supervisor,run,RUN-20261228-002,,succeeded,T046 export checks,portfolio/boards/manifest.json
+EVT-000184,2026-12-27T17:30:04Z,Supervisor (self-review),task,T046,in_progress,in_review,"All 16 outputs and figure index checked for size, hashes and source links",EV-0108;EV-0092;EV-0093;EV-0094;EV-0095;EV-0096;EV-0097;EV-0098;EV-0099;EV-0100;EV-0101;EV-0102;EV-0103;EV-0104;EV-0105;EV-0106;EV-0107
+EVT-000185,2026-12-27T17:30:07Z,Supervisor (self-review),task,T046,in_review,accepted,"All 16 outputs and figure index checked for size, hashes and source links / self-review only",EV-0108;EV-0092;EV-0093;EV-0094;EV-0095;EV-0096;EV-0097;EV-0098;EV-0099;EV-0100;EV-0101;EV-0102;EV-0103;EV-0104;EV-0105;EV-0106;EV-0107
