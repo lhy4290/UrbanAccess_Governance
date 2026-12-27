@@ -8,10 +8,20 @@ def table(p,enc):
     return [x for x in csv.reader(open(p,encoding=enc,newline='')) if x]
 def norm(s):
     return re.sub(r'\s+','',unicodedata.normalize('NFKC',s).replace('台','臺').replace('–','-').replace('之','-'))
+def address(s):
+    s=norm(s)
+    def digits(m):
+        a=m[1].translate(str.maketrans('〇零一二三四五六七八九','00123456789'))
+        if '十' in a:
+            b,c=a.split('十',1)
+            a=(b or '1')+(c or '0')
+        return a
+    s=re.sub(r'([〇零一二三四五六七八九十]+)(?=段|巷|弄|號|樓|F)',digits,s)
+    return re.sub(r'(?<=號)\(?1(?:樓|F)\)?$','',s)
 c=table(city,'cp950')
 n=table(nhi,'utf-8-sig')
 index=collections.defaultdict(list)
-for j,x in enumerate(c[1:],1):index[norm(x[2]),norm(x[4])].append((j,x))
+for j,x in enumerate(c[1:],1):index[norm(x[2]),address(x[4])].append((j,x))
 parts=collections.defaultdict(list)
 for rec in shapefile.Reader(z+'/VILLAGE_NLSC_1151126.shp').iterShapeRecords():
     if rec.record[1]=='臺北市':parts[rec.record[2]].append(shape(rec.shape.__geo_interface__))
@@ -20,7 +30,7 @@ seen=collections.Counter(x[0] for x in n[1:])
 out=[]
 used=set()
 for x in n[1:]:
-    addr=norm(x[4])
+    addr=address(x[4])
     if not addr.startswith(('臺北市','新北市')):continue
     district=next((k for k in areas if addr.startswith('臺北市'+k)),'')
     scope='pilot' if district in ['大安區','萬華區'] else ('other_taipei' if district else 'outside_or_unknown')
@@ -49,7 +59,7 @@ with (Path(d)/'clinic_audit.csv').open('w',encoding='utf8',newline='') as f:
     w.writerow(['id','scope','district','status','lon','lat'])
     w.writerows(out)
 qa=dict(fields=[c[0],n[0]],source_rows=[len(c)-1,len(n)-1],city_unused_by_eligible=sorted(set(range(1,len(c)))-used),city_without_nhi_key=[],counts={k:collections.Counter(x[3] for x in out if x[1]==k) for k in ['pilot','other_taipei','outside_or_unknown']})
-keys={(norm(x[1]),norm(x[4])) for x in n[1:]}
+keys={(norm(x[1]),address(x[4])) for x in n[1:]}
 qa['city_without_nhi_key']=sorted(j for k,v in index.items() if k not in keys for j,y in v)
 (Path(d)/'qa.json').write_text(json.dumps(qa,ensure_ascii=False,indent=2),encoding='utf8')
 print(qa['counts'])
