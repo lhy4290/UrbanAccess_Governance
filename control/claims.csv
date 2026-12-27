@@ -11,3 +11,4 @@ CL-009,試點初次名稱地址匹配 48/95,quantitative,EV-0012,RUN-20261227-00
 CL-010,正規化後試點 62/95,quantitative,EV-0013,RUN-20261227-003,非服務可用性,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
 CL-011,路網 156913 節點、191334 邊、406 弱連通分量，柳鄉里代表點最近節點 142.13 m,quantitative,EV-0015,RUN-20261227-005,OSM 代理，未作路徑抽查,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
 CL-012,補核試點 90/95 有區內座標，兩筆分歧約 2210 m 及 482 m,quantitative,EV-0017,RUN-20261227-007,區內位置覆蓋上限，未通過 QA,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
+CL-013,試點 93/95 筆有區內門牌或院所座標,quantitative,EV-0018,RUN-20261227-008,未實勘，跨區資料不完整,verified,Supervisor (self-review),2026-12-27T09:28:50+00:00

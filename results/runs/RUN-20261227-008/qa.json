@@ -1,0 +1,121 @@
+{
+  "denominator": 95,
+  "matched": 93,
+  "ratio": 0.9789473684210527,
+  "missing": [
+    "3501195690",
+    "4001020028"
+  ],
+  "review": {
+    "3501022496": {
+      "source": "S013",
+      "url": "https://www.ch.com.tw/index.aspx?chapter=EA000A040",
+      "door": "臺北市大安區和平東路二段175巷34號",
+      "note": "啟新醫療網站及健保門牌一致",
+      "old": [
+        "304780.47184994887",
+        "2768392.724149642"
+      ],
+      "hits": 1,
+      "selected": [
+        304673.5672250042,
+        2768863.0633962536
+      ]
+    },
+    "3501029922": {
+      "source": "S012",
+      "url": "https://page.line.me/sla9355t",
+      "door": "臺北市大安區和平東路二段299號",
+      "note": "院方列北教大對面，與健保門牌一致",
+      "old": [
+        "302777.81588143",
+        "2768843.4092679066"
+      ],
+      "hits": 1,
+      "selected": [
+        304979.3613427584,
+        2768650.9884403837
+      ]
+    },
+    "350102G636": {
+      "source": "S007",
+      "url": "https://www.ayun.com.tw/",
+      "door": "臺北市大安區復興南路二段150號",
+      "note": "大安掛號，218 號另列望隱",
+      "old": [
+        "",
+        ""
+      ],
+      "hits": 1,
+      "selected": [
+        304825.8723601091,
+        2769004.716661467
+      ]
+    },
+    "350102I934": {
+      "source": "S008",
+      "url": "https://www.zhanyanclinic.com/contact-us/",
+      "door": "臺北市大安區忠孝東路四段71之1號",
+      "note": "明列入口，科別仍依健保登記",
+      "old": [
+        "",
+        ""
+      ],
+      "hits": 1,
+      "selected": [
+        305181.515,
+        2770525.9469000003
+      ]
+    },
+    "350102J726": {
+      "source": "S009",
+      "url": "https://www.cathay-hcm.com.tw/tw/front/hospital?id=402880cc55e7aad30155e7ea153",
+      "door": "臺北市大安區敦化南路二段333號",
+      "note": "敦南中心交通地址",
+      "old": [
+        "",
+        ""
+      ],
+      "hits": 1,
+      "selected": [
+        305418.9705815513,
+        2768333.857799136
+      ]
+    },
+    "3501195690": {
+      "source": "S010",
+      "url": "https://www.kingnet.com.tw/guide/clinic?clinicId=11585",
+      "door": null,
+      "note": "二手資料列250及252，未解",
+      "old": [
+        "",
+        ""
+      ],
+      "hits": 0
+    },
+    "4001020028": {
+      "source": "S011",
+      "url": "https://webreg.shutien.org.tw/",
+      "door": null,
+      "note": "276至278，未解",
+      "old": [
+        "",
+        ""
+      ],
+      "hits": 0
+    }
+  },
+  "source_dates": "mixed, address proxies only",
+  "outside_disagreements": [
+    {
+      "clinic": "3501174593",
+      "scope": "other_taipei",
+      "offset_m": "968.9039379282501"
+    },
+    {
+      "clinic": "3401171107",
+      "scope": "other_taipei",
+      "offset_m": "278.58936003601696"
+    }
+  ]
+}
