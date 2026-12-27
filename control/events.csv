@@ -41,3 +41,6 @@ EVT-000039,2026-12-27T09:29:31Z,Supervisor,task,T008,in_review,accepted,"self-re
 EVT-000040,2026-12-27T09:29:32Z,Supervisor,task,T009,not_started,in_progress,Prerequisites accepted. E0 audit under G1.,
 EVT-000041,2026-12-27T09:31:23Z,Supervisor,task,T009,in_progress,in_review,"Review P1 QA, route checks and separate synthetic verification.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
 EVT-000042,2026-12-27T09:31:42Z,Supervisor,task,T009,in_review,accepted,"self-review: 89 villages, 93/95 position proxies, population conserved, 20 pair audits and 4 synthetic checks. Limitations in EV-0022. No field walk.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
+EVT-000043,2026-12-27T09:31:43Z,Supervisor,gate,G2,not_started,in_progress,T005-T009 accepted. Pilot only.,
+EVT-000044,2026-12-27T09:31:43Z,Supervisor,gate,G2,in_progress,in_review,"Review location threshold, topology, weights, source lineage and exceptions.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
+EVT-000045,2026-12-27T09:31:44Z,Supervisor,gate,G2,in_review,accepted,"self-review only. Pilot meets registered QA thresholds. No field validation, no city expansion. Cross-border missing sites and external coordinate conflicts remain disclosed.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022

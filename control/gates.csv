@@ -1,7 +1,7 @@
 gate_id,title,required_tasks,required_deliverables,depends_on,approval_owner,acceptance_criteria,status,evidence_ids,reviewer,reviewed_at,review_notes,blocker,updated_at
 G0,Project initialized,T001,,,,啟動/owner/期限或 TBD/基準鎖定,accepted,EV-0001;EV-0002;EV-0003,Supervisor,2026-12-27T08:56:13Z,"self-review only. T001 accepted, archived v2.0 matches, Iris confirmed roles and official TBD. G1 remains on hold.",,2026-12-27T08:56:13Z
 G1,Design freeze,T002;T003;T004,,G0,Iris,研究協定與參考/壓力情境預先凍結，Iris 批准,accepted,EV-0004;EV-0005;EV-0006;EV-0008;EV-0009;EV-0010,Iris,2026-12-27T09:14:46Z,Iris explicitly approved G1 RC1 and authorized P1 T005-T009 E0 in this conversation. RC1 EV-0009 and versions EV-0008.,,2026-12-27T09:14:46Z
-G2,Data QA,T005;T006;T007;T008;T009,,G1,,資料版本/腳本/QA/人口與地理閘門,not_started,,,,,,
+G2,Data QA,T005;T006;T007;T008;T009,,G1,,資料版本/腳本/QA/人口與地理閘門,accepted,EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022,Supervisor,2026-12-27T09:31:44Z,"self-review only. Pilot meets registered QA thresholds. No field validation, no city expansion. Cross-border missing sites and external coordinate conflicts remain disclosed.",,2026-12-27T09:31:44Z
 G3,Model verification,T010;T011;T012;T013;T014,,G2,,A0/A1/A2 E1及 MCLP 小例驗證,not_started,,,,,,
 G4,Core evidence,T015;T016;T017;T018;T019,,G3,,E2/E3 共同評估、凍結計畫、真實 run 及結果限制,not_started,,,,,,
 G5,Reproducibility and portfolio,T020;T021;T022;T023;T024;T025,D01;D02;D03;D04;D05,G4,,必要作品、重現、claim audit,not_started,,,,,,
