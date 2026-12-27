@@ -167,3 +167,6 @@ EVT-000165,2026-12-27T16:06:15Z,Supervisor (self-review),task,T040,in_review,acc
 EVT-000166,2026-12-27T16:06:17Z,Supervisor,task,T041,not_started,in_progress,Add offline English and Traditional Chinese toggles retaining UI state.,
 EVT-000167,2026-12-27T16:08:30Z,Supervisor,task,T041,in_progress,in_review,"Three tabs, preference and view state, English village names, data parity tested.",EV-0084;EV-0085;EV-0086;EV-0087
 EVT-000168,2026-12-27T16:08:34Z,Supervisor (self-review),task,T041,in_review,accepted,"Self-review only. Offline Edge 159 two widths passed, identical data, bilingual state retained. Chinese institution names preserved.",EV-0084;EV-0085;EV-0086;EV-0087
+EVT-000169,2026-12-27T17:21:47Z,Supervisor (self-review),task,T042,not_started,in_progress,"Audit G6 evidence, missing layers and plan",
+EVT-000170,2026-12-27T17:22:09Z,Supervisor (self-review),task,T042,in_progress,in_review,Reviewed available core and missing extensions,EV-0088
+EVT-000171,2026-12-27T17:22:12Z,Supervisor (self-review),task,T042,in_review,accepted,Reviewed available core and missing extensions / self-review only,EV-0088
