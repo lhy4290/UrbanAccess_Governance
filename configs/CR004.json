@@ -1,0 +1,26 @@
+{
+  "approval": "DEC-005",
+  "base_sha256": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+  "source": {
+    "url": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=ce76ca0c-7f94-4935-ab47-1d2a41ca2abb",
+    "source_sha256": "d9f15cd5e77e19bd21dea5e87876fc140a48248b68c987ce565806effce42beb",
+    "source_rows": 1159286,
+    "fields": [
+      "\u7701\u5e02\u7e23\u5e02\u4ee3\u78bc",
+      "\u9109\u93ae\u5e02\u5340\u4ee3\u78bc",
+      "\u6751\u91cc",
+      "\u9130",
+      "\u8857\u8def\u6bb5",
+      "\u5730\u5340",
+      "\u5df7",
+      "\u5f04",
+      "\u865f",
+      "\u6a6b\u5ea7\u6a19",
+      "\u7e31\u5ea7\u6a19"
+    ],
+    "retained": 331,
+    "acquired": "2026-12-27T09:23:06.563294+00:00"
+  },
+  "projection": "EPSG:3826 assumed, compare S003",
+  "policy": "unique clinic door only, retain denominator and conflicts"
+}

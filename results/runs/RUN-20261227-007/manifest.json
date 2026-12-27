@@ -1,0 +1,22 @@
+{
+  "run_id": "RUN-20261227-007",
+  "inputs": {
+    "DS-20261227-008": "9b1c8c6ab29b4bbc7abb054a80f51763eb975e301ce071dffadc6f01e53de97f",
+    "DS-20261227-013": "bcaaa908ebe2165233880b0e92bb0341bb661ecf7df6e9a2e4cf0e13cbca6f04",
+    "DS-20261227-002": "7bc55401f57c4e942639b97bfcae4dbfa356de43437c71b30454f773d4ae98cb"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-007/facilities.csv",
+      "sha256": "a97227f5769ccca034cbd019fb302844585bf58b085420f74bf6e83b807adac7"
+    },
+    {
+      "path": "results/runs/RUN-20261227-007/offsets.csv",
+      "sha256": "ec3b74ed86e95061af33effa5d40c0522cb45cd795103064d3c258c1e6345aa1"
+    },
+    {
+      "path": "results/runs/RUN-20261227-007/qa.json",
+      "sha256": "8d14f34ecfa33627223f3e758b8db4e3705689b2760697f28b78735b9c6848f9"
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T09:12:38Z
+Generated: 2026-12-27T09:25:14Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
-- Required WBS: 4/26 accepted · weighted 13.3%
+- Required WBS: 6/26 accepted · weighted 22.9%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
-- Gates: 1/7 accepted
-- Source candidates: 0; dataset snapshots: 0; runs: 0; verified evidence: 9
+- Gates: 2/7 accepted
+- Source candidates: 0; dataset snapshots: 16; runs: 7; verified evidence: 16
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -25,7 +25,7 @@ Generated: 2026-12-27T09:12:38Z
 
 ## Gates
 - G0: Project initialized — accepted
-- G1: Design freeze — in_review
+- G1: Design freeze — accepted
 - G2: Data QA — not_started
 - G3: Model verification — not_started
 - G4: Core evidence — not_started
@@ -36,6 +36,6 @@ Generated: 2026-12-27T09:12:38Z
 - None; check gates, blockers, or validation.
 
 ## Blockers
-- None recorded.
+- T006: R002 CR-005: Iris review entrance adjudication. Supervisor verify 5 unresolved and 2 divergent coordinates. At most 90/95 in pilot. No threshold waiver.
 
 Only accepted items with intact dependencies/evidence count. This status does not certify scientific validity or CSL admission.
