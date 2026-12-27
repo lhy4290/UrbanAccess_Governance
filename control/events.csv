@@ -71,3 +71,4 @@ EVT-000069,2026-12-27T09:48:02Z,Supervisor,task,T016,in_review,accepted,"self-re
 EVT-000070,2026-12-27T09:49:49Z,Supervisor,task,T017,not_started,in_progress,RQ3 E3 D04 preflight: lock three original plans and six held-out scenarios.,
 EVT-000071,2026-12-27T09:50:10Z,Supervisor,task,T017,in_progress,in_review,Check G1 heldouts and E2 first-plan hashes.,EV-0038
 EVT-000072,2026-12-27T09:50:12Z,Supervisor,task,T017,in_review,accepted,"self-review: three unchanged primary plan hashes, 282 common candidates, six RC1 scenarios, common weights and no retuning.",EV-0038
+EVT-000073,2026-12-27T09:50:12Z,Supervisor,task,T018,not_started,in_progress,RQ3 D04 E3. Prepare residential inputs with E0 QA before scoring. Same solver budget and fixed plans.,
