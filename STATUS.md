@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T08:53:44Z
+Generated: 2026-12-27T08:56:28Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
-- Required WBS: 0/26 accepted · weighted 0.0%
+- Required WBS: 1/26 accepted · weighted 1.9%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
-- Gates: 0/7 accepted
-- Source candidates: 5; dataset snapshots: 0; runs: 0; verified evidence: 0
+- Gates: 1/7 accepted
+- Source candidates: 5; dataset snapshots: 0; runs: 0; verified evidence: 3
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -24,7 +24,7 @@ Generated: 2026-12-27T08:53:44Z
 | D09 | Future Research Proposal | recommended | not_started | — |
 
 ## Gates
-- G0: Project initialized — not_started
+- G0: Project initialized — accepted
 - G1: Design freeze — not_started
 - G2: Data QA — not_started
 - G3: Model verification — not_started
@@ -33,7 +33,8 @@ Generated: 2026-12-27T08:53:44Z
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- T001: 啟動 (required)
+- T002: 文獻搜尋、全文/摘要標示、至少基準最接近六篇、搜尋記錄及研究重疊/暫定缺口。 (required)
+- T003: 核對五個資料來源、欄位/時間/授權/取得方式；資料可行性 gate 建議。 (required)
 
 ## Blockers
 - None recorded.

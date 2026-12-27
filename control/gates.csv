@@ -1,5 +1,5 @@
 gate_id,title,required_tasks,required_deliverables,depends_on,approval_owner,acceptance_criteria,status,evidence_ids,reviewer,reviewed_at,review_notes,blocker,updated_at
-G0,Project initialized,T001,,,,啟動/owner/期限或 TBD/基準鎖定,not_started,,,,,,
+G0,Project initialized,T001,,,,啟動/owner/期限或 TBD/基準鎖定,accepted,EV-0001;EV-0002;EV-0003,Supervisor,2026-12-27T08:56:13Z,"self-review only. T001 accepted, archived v2.0 matches, Iris confirmed roles and official TBD. G1 remains on hold.",,2026-12-27T08:56:13Z
 G1,Design freeze,T002;T003;T004,,G0,Iris,研究協定與參考/壓力情境預先凍結，Iris 批准,not_started,,,,,,
 G2,Data QA,T005;T006;T007;T008;T009,,G1,,資料版本/腳本/QA/人口與地理閘門,not_started,,,,,,
 G3,Model verification,T010;T011;T012;T013;T014,,G2,,A0/A1/A2 E1及 MCLP 小例驗證,not_started,,,,,,

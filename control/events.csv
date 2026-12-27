@@ -2,3 +2,6 @@ event_id,timestamp,actor,entity_type,entity_id,old_status,new_status,reason,evid
 EVT-000001,2026-12-27T08:54:20Z,Supervisor,task,T001,not_started,in_progress,"Initial validation PASS. Archive v2.0 and review resources, deadline and approvals.",
 EVT-000002,2026-12-27T08:56:12Z,Supervisor,task,T001,in_progress,in_review,"DEC-001 and CR-001 recorded with owner replies, archive and resource plan.",EV-0001;EV-0002;EV-0003
 EVT-000003,2026-12-27T08:56:12Z,Supervisor,task,T001,in_review,accepted,"self-review only. Verified archive, v2.0, isolated local Git, roles, official TBD and 10h planning budget against owner replies.",EV-0001;EV-0002;EV-0003
+EVT-000004,2026-12-27T08:56:12Z,Supervisor,gate,G0,not_started,in_progress,Check T001 and owner confirmation,
+EVT-000005,2026-12-27T08:56:12Z,Supervisor,gate,G0,in_progress,in_review,Review v2.0 snapshot and owner record against G0,EV-0001;EV-0002;EV-0003
+EVT-000006,2026-12-27T08:56:13Z,Supervisor,gate,G0,in_review,accepted,"self-review only. T001 accepted, archived v2.0 matches, Iris confirmed roles and official TBD. G1 remains on hold.",EV-0001;EV-0002;EV-0003
