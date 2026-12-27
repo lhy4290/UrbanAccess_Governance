@@ -1,0 +1,12 @@
+{
+  "run_id": "RUN-20261228-001",
+  "inputs": {
+    "DS-20261227-005": "068a5486f92d8ddd89cbd2ccfcaa9825451f0170bd0b893fd06d38c5197e1e45"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261228-001/water.csv",
+      "sha256": "7aab6723fdaddcfcbb480294ecc92dd49a60ae5cb451020366d252357b419c0f"
+    }
+  ]
+}
