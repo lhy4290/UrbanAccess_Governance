@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T16:08:31Z
+更新時間（UTC） 2026-12-27T16:08:47Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -22,29 +22,33 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T041 · in_review　診所地圖繁中與 English 切換
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
+- EVT-000168 · T041 · accepted · Supervisor (self-review)　Self-review only. Offline Edge 159 two widths passed, identical data, bilingual state retained. Chinese institution names preserved.　EV-0084;EV-0085;EV-0086;EV-0087
 - EVT-000167 · T041 · in_review · Supervisor　Three tabs, preference and view state, English village names, data parity tested.　EV-0084;EV-0085;EV-0086;EV-0087
 - EVT-000166 · T041 · in_progress · Supervisor　Add offline English and Traditional Chinese toggles retaining UI state.
 - EVT-000165 · T040 · accepted · Supervisor (self-review)　Self-review. EV-0078 unchanged SHA, EV-0083 two copy removals, prior screenshots historical. 93 positions and metrics unchanged.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082;EV-0083
 - EVT-000164 · T040 · in_review · Supervisor　Archived original byte-identical. Local two text removals checked. Both offline layouts pass.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082;EV-0083
-- EVT-000163 · T040 · in_progress · Supervisor　EV-0078 original SHA retained at Clinics-T040.html. Verify current local copy.　EV-0078;EV-0079;EV-0080;EV-0081;EV-0082
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0087](tools/check_language.py) · draft　Offline language regression and state checks
-- [EV-0086](portfolio/Bilingual-mobile.png) · draft　English mobile viewport
-- [EV-0085](portfolio/Bilingual-en.png) · draft　English desktop
+- [EV-0087](tools/check_language.py) · verified　Offline language regression and state checks
+- [EV-0086](portfolio/Bilingual-mobile.png) · verified　English mobile viewport
+- [EV-0085](portfolio/Bilingual-en.png) · verified　English desktop
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-28 · T041 雙語版
+最新入口 [Bilingual.html](portfolio/Bilingual.html)。CR-013、EV-0084–0087。右上角繁中 / English，89 里英文取自 DS-20261227-002 的 VILLENG，93 間診所保留中文原名。python tools/check_language.py 已測 Edge 159 離線桌機及手機模擬、三頁切換與偏好。英文待本人對外發布前審閱，僅本地。
+T040 本次啟動前有兩處文案修改。EV-0078 原始位元組保存在 Clinics-T040.html，原雜湊不變。保留使用者的 Clinics.html（EV-0083，原有未提交修改），T040 已重開及重新自審，未影響核心關卡。
 
 ### 2026-12-27 · T040 2D 診所地圖
 最新入口 [Clinics.html](portfolio/Clinics.html)。CR-012、EV-0078–0082。移除 3D 幾何與旋轉。用 DS-20261227-004 的機構碼核對 DS-20261227-020 兩區 93 間定位診所，只嵌入公開名稱。藍色數字為視窗聚合間數，不代表里別統計。python tools/check_planar.py 在 Edge 159 離線雙寬度通過。手機為模擬，未公開，歷史版及原 ZIP 保留。
