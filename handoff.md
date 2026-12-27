@@ -13,19 +13,19 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 接續工作
 
-- **T016 · not_started · RQ1;RQ2 · E2 · D04**　共同參考情境逐方案比較：Jaccard、地理替代、群體覆蓋、同情境 oracle 及 coverage regret。
+- **T016 · in_progress · RQ1;RQ2 · E2 · D04**　共同參考情境逐方案比較：Jaccard、地理替代、群體覆蓋、同情境 oracle 及 coverage regret。
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T016 · in_progress　共同參考情境逐方案比較
 
 ## 最近異動
 
+- EVT-000067 · T016 · in_progress · Supervisor　RQ1 RQ2 E2 D04. Score frozen plans on REF_A2 and enumerate all nominal optima without changing first plans.
 - EVT-000066 · T015 · accepted · Supervisor　self-review: recomputed exact unions for all six B3 results. Different selections tie in each nominal model. First plans locked.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
 - EVT-000065 · T015 · in_review · Supervisor　Check six immutable E2 plan files, input equivalence, bounds and ties.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
 - EVT-000064 · T015 · in_progress · Supervisor　E2 RQ1/2: freeze first HiGHS optimum per model, audit alternate optima without substitution.
 - EVT-000063 · G3 · accepted · Supervisor　self-review: EPSG:3826 distances, time conversions, 20 network checks, 135 E1 cells and synthetic B3 verification. Pilot only. A0 ceiling, no field validation.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
-- EVT-000062 · G3 · in_review · Supervisor　Model verification for two-district pilot only.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
 
 ## 最新跑次與證據
 

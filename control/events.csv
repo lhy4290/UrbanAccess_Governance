@@ -65,3 +65,4 @@ EVT-000063,2026-12-27T09:42:14Z,Supervisor,gate,G3,in_review,accepted,"self-revi
 EVT-000064,2026-12-27T09:44:10Z,Supervisor,task,T015,not_started,in_progress,"E2 RQ1/2: freeze first HiGHS optimum per model, audit alternate optima without substitution.",
 EVT-000065,2026-12-27T09:45:18Z,Supervisor,task,T015,in_progress,in_review,"Check six immutable E2 plan files, input equivalence, bounds and ties.",EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
 EVT-000066,2026-12-27T09:45:20Z,Supervisor,task,T015,in_review,accepted,self-review: recomputed exact unions for all six B3 results. Different selections tie in each nominal model. First plans locked.,EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
+EVT-000067,2026-12-27T09:45:21Z,Supervisor,task,T016,not_started,in_progress,RQ1 RQ2 E2 D04. Score frozen plans on REF_A2 and enumerate all nominal optima without changing first plans.,
