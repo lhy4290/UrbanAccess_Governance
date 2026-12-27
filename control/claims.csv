@@ -26,3 +26,7 @@ CL-024,六情境平均遺憾百分點 A0 3.514、A1 1.572、A2 0.317。最差分
 CL-025,10 分鐘下 A2 高齡覆蓋 78.60%，兩齡差 13.62 百分點。,quantitative,EV-0042,RUN-20261227-028,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
 CL-026,住宅情境 A1 與 A2 皆覆蓋約 98.43%，遺憾 1.065 百分點。,quantitative,EV-0045,RUN-20261227-031,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
 CL-027,六情境中 A2 凍結首解總覆蓋五次高於 A1，一次相同。,quantitative,EV-0046;EV-0047,RUN-20261227-032;RUN-20261227-033,同分解可能改變排序，無機率推論,verified,Supervisor (self-review),2026-12-27T09:56:21+00:00
+CL-028,初選 A0/A1 與 A0/A2 各無共同點，A1/A2 共一點，九個名額共八個不同位置。,quantitative,EV-0105,RUN-20261227-024,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-029,15 分鐘兩齡差距（18–64 減 65+，百分點）依 A0、A1、A2 為 0、−0.35、8.27。,quantitative,EV-0101,RUN-20261227-015,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-030,10 分鐘下三個固定方案年齡差距依次為 11.80、10.90、13.62 百分點。,quantitative,EV-0101,RUN-20261227-028,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-031,首解在 A2 參考的遺憾依次為 3.766、1.177、0 百分點。,quantitative,EV-0105,RUN-20261227-024,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
