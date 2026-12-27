@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "nodes": 25806684,
+    "ways": 1913681,
+    "relations": 46566
+  },
+  "edges": 192996,
+  "nodes": 157865,
+  "weak_components": 396,
+  "largest": 154440,
+  "max_snap_m": 142.12755351731928,
+  "over100": [
+    "63000070019"
+  ],
+  "directions_pending": 10,
+  "audit": "Preliminary topology only. Barriers, implicit permissions, turns and 20 route checks pending."
+}

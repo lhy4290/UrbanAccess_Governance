@@ -1,0 +1,1 @@
+{'counts': Counter({'nodes': 25806684, 'ways': 1913681, 'relations': 46566}), 'edges': 191334, 'nodes': 156913, 'weak_components': 406, 'largest': 153432, 'max_snap_m': 142.12755351731928, 'over100': ['63000070019'], 'directions_pending': 0, 'audit': 'OSM way-based pedestrian proxy. Node barriers, implicit permissions and turns not modeled. Route audit pending.'}

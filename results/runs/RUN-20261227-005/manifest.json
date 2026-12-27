@@ -1,0 +1,21 @@
+{
+  "run_id": "RUN-20261227-005",
+  "inputs": {
+    "DS-20261227-005": "068a5486f92d8ddd89cbd2ccfcaa9825451f0170bd0b893fd06d38c5197e1e45",
+    "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-005/edges.csv",
+      "sha256": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11"
+    },
+    {
+      "path": "results/runs/RUN-20261227-005/nodes.csv",
+      "sha256": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888"
+    },
+    {
+      "path": "results/runs/RUN-20261227-005/qa.json",
+      "sha256": "1f584e60f3858a1724e8a43d0ccd3e9072f077a8b87e9a477e18fea5cd485be7"
+    }
+  ]
+}
