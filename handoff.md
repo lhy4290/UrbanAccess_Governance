@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:39:28Z
+更新時間（UTC） 2026-12-27T15:39:47Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -22,29 +22,32 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T037 · in_review　3D 拖曳與選里辨識
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
+- EVT-000152 · T037 · accepted · Supervisor (self-review)　Self-review only. 89 representative points, selection persistence, local synthetic timings and unchanged payload checked.　EV-0067;EV-0068;EV-0069;EV-0070
 - EVT-000151 · T037 · in_review · Supervisor　Compare cached navigation with reader version and review both selections.　EV-0067;EV-0068;EV-0069;EV-0070
 - EVT-000150 · T037 · in_progress · Supervisor　Optimize navigation and village selection in a local D05 supplement
 - EVT-000149 · T036 · accepted · Supervisor (self-review)　Self-review. Both layouts and 69 outcomes each checked. No independent user test or publication.　EV-0063;EV-0064;EV-0065;EV-0066
 - EVT-000148 · T036 · in_review · Supervisor　Edge 159 desktop and emulated mobile offline checks. Source payload identical to EV-0060　EV-0063;EV-0064;EV-0065;EV-0066
-- EVT-000147 · T036 · in_progress · Supervisor　Reader-facing local redesign. Preserve accepted research and earlier pages.
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0070](docs/T037_motion.txt) · draft　Local synthetic drag timing and QA
-- [EV-0069](portfolio/Map-390.png) · draft　Mobile emulation selection
-- [EV-0068](portfolio/Map-1440.png) · draft　Desktop selection
+- [EV-0070](docs/T037_motion.txt) · verified　Local synthetic drag timing and QA
+- [EV-0069](portfolio/Map-390.png) · verified　Mobile emulation selection
+- [EV-0068](portfolio/Map-1440.png) · verified　Desktop selection
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · T037 互動地圖
+最新入口 [Map.html](portfolio/Map.html)。CR-009、EV-0067–0070。T036 的 index.html 與 G6 封存檔保持原樣。拖動採簡化建物，停止後恢復細節。選里後自動放大、外圍壓暗、最上層描邊及標名。重測用 python tools/check_map.py 與 python tools/check_motion.py。離線模擬結果見 docs/T037_motion.txt，實機體驗仍待確認。
 
 ### 2026-12-27 · T036 外部讀者版
 首選入口 [步行就醫地圖](portfolio/index.html)。CR-008、EV-0063–0066。保留 EV-0060 及原 ZIP。三頁皆用生活情境和可點選比較圖，技術定義集中於「怎麼算的？」。tools/reader.py 從 EV-0060 取用相同資料和繪圖邏輯，切勿覆寫已驗收頁面。python -X utf8 tools/check_reader.py 在 Edge 159 離線驗證 1440 與 390 像素，每版 45+6+18 組。僅自審與瀏覽器模擬，尚未進行真人可用性測試或公開部署。
