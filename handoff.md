@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:46:55Z
+更新時間（UTC） 2026-12-27T15:50:46Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -22,24 +22,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T039 · in_review　整合地圖平移旋轉手勢
 
 ## 最近異動
 
+- EVT-000157 · T039 · in_review · Supervisor　Combined drag, twist, pinch and continuation tested.　EV-0076;EV-0077
+- EVT-000156 · T039 · in_progress · Supervisor　Combine navigation gestures without changing registered D05 data
 - EVT-000155 · T038 · accepted · Supervisor (self-review)　Self-review. Pan, rotation, fine zoom to 24x, panes and unchanged data verified. Mobile emulated only.　EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
 - EVT-000154 · T038 · in_review · Supervisor　Offline Edge 159 interaction tests and payload parity passed　EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
 - EVT-000153 · T038 · in_progress · Supervisor　Map-first local interface, preserve earlier editions
-- EVT-000152 · T037 · accepted · Supervisor (self-review)　Self-review only. 89 representative points, selection persistence, local synthetic timings and unchanged payload checked.　EV-0067;EV-0068;EV-0069;EV-0070
-- EVT-000151 · T037 · in_review · Supervisor　Compare cached navigation with reader version and review both selections.　EV-0067;EV-0068;EV-0069;EV-0070
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- [EV-0077](tools/check_gestures.py) · draft　Edge 159 offline checks for 1440 and 390 widths, same data as EV-0071
+- [EV-0076](portfolio/Explore.html) · draft　Combined mouse and touch gestures
 - [EV-0075](tools/check_atlas.py) · verified　Offline Edge 159.0.4402.78, widths 1440 and 390 passed
-- [EV-0074](portfolio/Atlas-mobile.png) · verified　Touch viewport
-- [EV-0073](portfolio/Atlas-detail.png) · verified　Selected village and data pane
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

@@ -154,3 +154,5 @@ EVT-000152,2026-12-27T15:39:36Z,Supervisor (self-review),task,T037,in_review,acc
 EVT-000153,2026-12-27T15:44:03Z,Supervisor,task,T038,not_started,in_progress,"Map-first local interface, preserve earlier editions",
 EVT-000154,2026-12-27T15:46:43Z,Supervisor,task,T038,in_progress,in_review,Offline Edge 159 interaction tests and payload parity passed,EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
 EVT-000155,2026-12-27T15:46:45Z,Supervisor (self-review),task,T038,in_review,accepted,"Self-review. Pan, rotation, fine zoom to 24x, panes and unchanged data verified. Mobile emulated only.",EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
+EVT-000156,2026-12-27T15:49:36Z,Supervisor,task,T039,not_started,in_progress,Combine navigation gestures without changing registered D05 data,
+EVT-000157,2026-12-27T15:50:46Z,Supervisor,task,T039,in_progress,in_review,"Combined drag, twist, pinch and continuation tested.",EV-0076;EV-0077
