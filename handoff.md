@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T17:32:01Z
+更新時間（UTC） 2026-12-27T17:32:28Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -45,6 +45,9 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-28 · Research Visualization Pipeline
+T042–T047 已自審，CR-014、EV-0088–0112、CL-028–031。從 [四圖導讀](portfolio/boards/index.html) 或 [核心決策圖](portfolio/boards/FIG-04.pdf) 開始。RUN-20261228-001 提取背景水系，002 匯出圖集，DS-20261228-001 僅供製圖。重建至新目錄 python -X utf8 -m visualization --out review-copy，再執行 python -X utf8 -m visualization.verify review-copy。不要覆寫已登錄檔案。16 檔同機重建均位元一致。限制與數字核對見 docs/T047_visual_QA.md。未收到四張參考圖，設計依附件文字。原有 Clinics.html 未提交修改保留。圖集僅本地，未替換原封存或驗收 D07。E4/E5 未啟動。
 
 ### 2026-12-28 · T041 雙語版
 最新入口 [Bilingual.html](portfolio/Bilingual.html)。CR-013、EV-0084–0087。右上角繁中 / English，89 里英文取自 DS-20261227-002 的 VILLENG，93 間診所保留中文原名。python tools/check_language.py 已測 Edge 159 離線桌機及手機模擬、三頁切換與偏好。英文待本人對外發布前審閱，僅本地。
