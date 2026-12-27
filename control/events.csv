@@ -35,3 +35,4 @@ EVT-000033,2026-12-27T09:24:43Z,Supervisor,task,T006,in_review,blocked,R002 CR-0
 EVT-000034,2026-12-27T09:26:57Z,Supervisor,task,T006,blocked,in_progress,"DEC-006 CR-005 approved. Verify public clinic locations, retain denominator and threshold.",EV-0012;EV-0013;EV-0016;EV-0017
 EVT-000035,2026-12-27T09:28:28Z,Supervisor,task,T006,in_progress,in_review,"CR005 93/95 location proxies, two multi-address unresolved",EV-0018
 EVT-000036,2026-12-27T09:28:51Z,Supervisor,task,T006,in_review,accepted,"self-review: 93/95 pilot geocodes, two unresolved retained. S006 fixes verified. Not field entrances. Cross-border incomplete.",EV-0018
+EVT-000037,2026-12-27T09:28:52Z,Supervisor,task,T008,not_started,in_progress,Prerequisites accepted. E0 audit under G1.,
