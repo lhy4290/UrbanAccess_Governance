@@ -177,3 +177,6 @@ EVT-000175,2026-12-27T17:22:40Z,Supervisor (self-review),task,T044,not_started,i
 EVT-000176,2026-12-27T17:23:42.739189+00:00,Supervisor,run,RUN-20261228-001,,succeeded,T044 OSM water context extraction,results/runs/RUN-20261228-001/manifest.json
 EVT-000177,2026-12-27T17:24:51Z,Supervisor (self-review),task,T044,in_progress,in_review,Water geometry and shared map functions checked,EV-0090
 EVT-000178,2026-12-27T17:24:53Z,Supervisor (self-review),task,T044,in_review,accepted,Water geometry and shared map functions checked / self-review only,EV-0090
+EVT-000179,2026-12-27T17:24:56Z,Supervisor (self-review),task,T045,not_started,in_progress,Check original CSV metrics and lock frozen comparisons,
+EVT-000180,2026-12-27T17:25:30Z,Supervisor (self-review),task,T045,in_progress,in_review,E1-3 projections and independent table checks passed,EV-0091
+EVT-000181,2026-12-27T17:25:32Z,Supervisor (self-review),task,T045,in_review,accepted,E1-3 projections and independent table checks passed / self-review only,EV-0091

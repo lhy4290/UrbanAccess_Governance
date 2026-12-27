@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T17:24:54Z
+Generated: 2026-12-27T17:25:33Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
 - Required WBS: 26/26 accepted · weighted 100.0%
-- Recommended WBS: 10/21 accepted · weighted 33.3%
+- Recommended WBS: 11/21 accepted · weighted 37.0%
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 50; runs: 52; verified evidence: 89
+- Source candidates: 0; dataset snapshots: 50; runs: 52; verified evidence: 90
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -35,7 +35,7 @@ Generated: 2026-12-27T17:24:54Z
 ## Next eligible tasks
 - T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
 - T030: 英文 8–12 頁 technical report (recommended)
-- T045: V3 凍結實驗數據綁定 (recommended)
+- T046: V4 A3 與寬屏四板輸出 (recommended)
 - T031: 一頁英文海報、真實圖表、清晰引用和方法/限制；review。 (recommended)
 - T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
 - T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
