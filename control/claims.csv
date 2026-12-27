@@ -21,3 +21,7 @@ CL-019,三模型首解與排除首解後的替代解均為零 gap，各模型內
 CL-020,REF_A2 首解覆蓋為 354792、364827、369389，A1 差 4562 人均屬 65+。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
 CL-021,A0、A1、A2 各有 3697960、39249、8 組名義最優解，8 組共通。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
 CL-022,A1/A2 首解 Jaccard 0.2，匹配平均 927 m。A1 替代解總覆蓋增加 359 人但萬華 65+ 降至 76.31%。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
+CL-023,住宅代理 8117 個里內片段，89 里兩組總數守恆，無回退。,quantitative,EV-0039,RUN-20261227-025,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-024,六情境平均遺憾百分點 A0 3.514、A1 1.572、A2 0.317。最差分別 5.442、4.018、1.065。,quantitative,EV-0046,RUN-20261227-032,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-025,10 分鐘下 A2 高齡覆蓋 78.60%，兩齡差 13.62 百分點。,quantitative,EV-0042,RUN-20261227-028,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-026,住宅情境 A1 與 A2 皆覆蓋約 98.43%，遺憾 1.065 百分點。,quantitative,EV-0045,RUN-20261227-031,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
