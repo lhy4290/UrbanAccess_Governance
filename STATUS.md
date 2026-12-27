@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T16:06:18Z
+Generated: 2026-12-27T16:08:31Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -35,7 +35,6 @@ Generated: 2026-12-27T16:06:18Z
 ## Next eligible tasks
 - T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
 - T030: 英文 8–12 頁 technical report (recommended)
-- T041: 診所地圖繁中與 English 切換 (recommended)
 - T031: 一頁英文海報、真實圖表、清晰引用和方法/限制；review。 (recommended)
 - T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
 - T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
