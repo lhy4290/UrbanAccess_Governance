@@ -1,3 +1,4 @@
 change_id,date,requester,description,old_value,new_value,reason,linked_tasks,impact,validation_plan,status,approved_by,approved_at,implemented_version
 CR-001,2026-12-27T08:55:59+00:00,Iris,登錄個人作品集目標,未定,2027-01-01，官方期限 TBD,Iris 確認 EV-0002,T001,僅排程，無已驗收成果或範圍變動,對照 EV-0002 與首輪計畫，保留全套驗收,implemented,Iris,2026-12-27T08:55:59+00:00,EV-0003
-CR-002,2026-12-27T09:06:38+00:00,Supervisor,T004 設計提案，RQ1–3 E0–3 D03/D04，RQ4 延後,v2.0 未指定細節,EV-0006 草案，混合時點僅待審,EV-0005 診所版本不一致，需預先固定規則,T004;T005;T006;T007;T008;T009;T014;T015;T018,可能低估新診所與跨界覆蓋，無已接受跑次,Iris 審核，確認來源版本與 solver 後再凍結，G2 抽查與守恆,proposed,,,
+CR-002,2026-12-27T09:06:38+00:00,Supervisor,T004 設計提案，RQ1–3 E0–3 D03/D04，RQ4 延後,v2.0 未指定細節,EV-0006/0007 設計方向，核對版本後送 G1，尚未正式凍結,EV-0005 診所版本不一致，需預先固定規則,T004;T005;T006;T007;T008;T009;T014;T015;T018,可能低估新診所與跨界覆蓋，無已接受跑次,Iris 審核，確認來源版本與 solver 後再凍結，G2 抽查與守恆,approved,Iris,2026-12-27T09:11:07+00:00,
+CR-003,2026-12-27T09:11:07+00:00,Supervisor,T004 求解器變更 RQ1–3 E0/E2/E3 D03/D04,OR-Tools CP-SAT 9.15.6755,SciPy 1.18.1 HiGHS 1.12.0,Windows Code Integrity 4551,T004;T014;T015;T016;T018,平手選址及求解界可能不同，無既有跑次,設定回讀，E0 手算與枚舉，E2/3 同預算查 gap 和平手,approved,Iris,2026-12-27T09:11:44+00:00,

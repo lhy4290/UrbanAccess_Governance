@@ -1,2 +1,4 @@
 decision_id,date,actor,subject,decision,rationale,alternatives,linked_tasks,source_evidence_ids,status
 DEC-001,2026-12-27T08:55:59+00:00,Iris,啟動安排,Iris owner，Supervisor 執行兼自審，v2.0 大安萬華，本地 Git,依 Iris 明確回覆,延後確認,T001,EV-0002,approved
+DEC-002,2026-12-27T09:11:07+00:00,Iris,CR-002,同意 CR-002 設計方向，完成版本核對後提交 G1 審核。,本輪使用者原文，採登錄時間，未批准 G1,延後設計,T004,EV-0006;EV-0007,approved
+DEC-003,2026-12-27T09:11:44+00:00,Iris,CR-003,批准 CR-003，改用 HiGHS,本輪回覆，採登錄時間。預算不變，G1 另審,保留 CP-SAT 等待合規環境,T004,EV-0008,approved
