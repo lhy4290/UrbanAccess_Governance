@@ -3,41 +3,44 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T14:07:02Z
+更新時間（UTC） 2026-12-27T14:11:58Z
 
-**NOT READY** · 完整性 PASS · 必要工單 21/26（加權 82.9%） · 必要作品 1/5 · 關卡 5/7
+**NOT READY** · 完整性 PASS · 必要工單 24/26（加權 95.2%） · 必要作品 3/5 · 關卡 5/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024
 
 已通過關卡　G0、G1、G2、G3、G4
 
 ## 接續工作
 
-- **T022 · in_progress · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
-- **T023 · in_progress · RQ1;RQ2;RQ3 · D01**　2–3頁英文 Research Brief，核心問、方法、實證、圖表限制、claim links。
+- **T025 · in_progress · D03**　本地 repo/GitHub-ready：README、環境、資料擷取/測試/命令、版本與授權；公開需 owner approval。
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
+- **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
+- **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
+- **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
+- **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
 
 ## 進行中、阻塞與待處理審核
 
-- T022 · in_progress　Dashboard 四核心 lab、真實/預計算結果、操作測試、來源與限制、圖表與數據對得上。
-- T023 · in_progress　2–3頁英文 Research Brief
+- T025 · in_progress　本地 repo/GitHub-ready
+- D01 · in_review　English Research Brief
 
 ## 最近異動
 
-- EVT-000112 · T023 · in_progress · Supervisor (self-review)　Draft English brief with traceable charts and owner review　EV-0050
-- EVT-000111 · D02 · accepted · Supervisor (self-review)　Queries DOI screening and overlap checked against documented excerpts　EV-0050;EV-0004
-- EVT-000110 · D02 · in_review · Supervisor (self-review)　Queries DOI screening and overlap checked against documented excerpts　EV-0050;EV-0004
-- EVT-000109 · D02 · in_progress · Supervisor (self-review)　Queries DOI screening and overlap checked against documented excerpts　EV-0050;EV-0004
-- EVT-000108 · T021 · accepted · Supervisor (self-review)　Six abstracts and excerpt crosschecked. Full texts and priority unresolved　EV-0050;EV-0004
+- EVT-000128 · T025 · in_progress · Supervisor (self-review)　Prepare local reproduction entry point and review build　EV-0051;EV-0055
+- EVT-000127 · D01 · in_review · Supervisor (self-review)　Two pages checked. Await Iris owner review　EV-0052;EV-0055
+- EVT-000126 · D01 · in_progress · Supervisor (self-review)　Two pages checked. Await Iris owner review　EV-0052;EV-0055
+- EVT-000125 · D05 · accepted · Supervisor (self-review)　Browser and embedded results checked　EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
+- EVT-000124 · D05 · in_review · Supervisor (self-review)　Browser and embedded results checked　EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0051](docs/T020_replay.md) · verified　D03 verification RUN-20261227-034 through 051
-- [EV-0050](docs/T021_matrix.md) · verified　D02 targeted matrix
-- [EV-0049](docs/P4_E3_2026-12-27.md) · verified　E2/E3 synthesis, traceability and limitations
+- [EV-0055](docs/T024_audit.md) · verified　D04 experimental trace and cross-product review
+- [EV-0054](docs/T022_demo.md) · verified　D05 demo and Edge QA
+- [EV-0053](portfolio/Dashboard.html) · verified　D05 interactive precomputed pilot
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

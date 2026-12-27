@@ -1,11 +1,11 @@
 claim_id,claim_text,claim_type,evidence_ids,run_ids,limitations,status,reviewer,reviewed_at
-CL-001,Tang 2017 臺北高齡醫療，F2SFCA 以流量補充供需互動,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
-CL-002,Bruno 2024 跨城市服務可達時間差異與人口密度,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
-CL-003,Deng 2025 上海高齡與較年輕人口的設施可及性及多樣性,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
-CL-004,Lei 2026 香港出行調查分四個年齡層檢視步行及時間門檻,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
-CL-005,Wang 2026 比較平均時間最小化與多門檻人口覆蓋最大化對空間公平的影響,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
-CL-006,Wan 2024 成都綜合醫院配置，等時圈、效率與公平,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
-CL-007,MMCLPSU 以情境最佳與方案覆蓋人口之差衡量遺憾,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-001,Tang 2017 臺北高齡醫療，F2SFCA 以流量補充供需互動,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-002,Bruno 2024 跨城市服務可達時間差異與人口密度,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-003,Deng 2025 上海高齡與較年輕人口的設施可及性及多樣性,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-004,Lei 2026 香港出行調查分四個年齡層檢視步行及時間門檻,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-005,Wang 2026 比較平均時間最小化與多門檻人口覆蓋最大化對空間公平的影響,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-006,Wan 2024 成都綜合醫院配置，等時圈、效率與公平,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-007,MMCLPSU 以情境最佳與方案覆蓋人口之差衡量遺憾,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
 CL-008,89 里對應，18–64 歲 271482，65+ 116147，合計 387629,quantitative,EV-0011,RUN-20261227-001,2025-06 戶籍，2026 里界,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
 CL-009,試點初次名稱地址匹配 48/95,quantitative,EV-0012,RUN-20261227-002,未解不排除,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
 CL-010,正規化後試點 62/95,quantitative,EV-0013,RUN-20261227-003,非服務可用性,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00

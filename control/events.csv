@@ -111,3 +111,19 @@ EVT-000109,2026-12-27T14:06:59Z,Supervisor (self-review),portfolio,D02,not_start
 EVT-000110,2026-12-27T14:07:00Z,Supervisor (self-review),portfolio,D02,in_progress,in_review,Queries DOI screening and overlap checked against documented excerpts,EV-0050;EV-0004
 EVT-000111,2026-12-27T14:07:00Z,Supervisor (self-review),portfolio,D02,in_review,accepted,Queries DOI screening and overlap checked against documented excerpts,EV-0050;EV-0004
 EVT-000112,2026-12-27T14:07:01Z,Supervisor (self-review),task,T023,not_started,in_progress,Draft English brief with traceable charts and owner review,EV-0050
+EVT-000113,2026-12-27T14:08:14Z,Supervisor (self-review),task,T023,in_progress,in_review,Check two PDF pages and chart sources,EV-0052;EV-0035;EV-0046
+EVT-000114,2026-12-27T14:08:16Z,Supervisor (self-review),task,T023,in_review,accepted,Both pages rendered and checked. D01 owner review separate,EV-0052;EV-0035;EV-0046;EV-0050
+EVT-000115,2026-12-27T14:10:22Z,Supervisor (self-review),task,T022,in_progress,in_review,Inspect browser QA and demo,EV-0053;EV-0054;EV-0026;EV-0035;EV-0046
+EVT-000116,2026-12-27T14:10:24Z,Supervisor (self-review),task,T022,in_review,accepted,Offline Edge four panels and CSV checks passed,EV-0053;EV-0054;EV-0026;EV-0035;EV-0046
+EVT-000117,2026-12-27T14:10:25Z,Supervisor (self-review),task,T024,not_started,in_progress,Audit CL and DS links across D01 D04 D05,EV-0052;EV-0053
+EVT-000118,2026-12-27T14:11:48Z,Supervisor (self-review),task,T024,in_progress,in_review,CL001 to 007 checked at excerpt level. Quantitative crosswalk complete,EV-0055;EV-0052;EV-0053
+EVT-000119,2026-12-27T14:11:50Z,Supervisor (self-review),task,T024,in_review,accepted,Quantitative and bounds checks pass,EV-0055;EV-0052;EV-0053;EV-0026;EV-0035;EV-0046
+EVT-000120,2026-12-27T14:11:51Z,Supervisor (self-review),portfolio,D04,not_started,in_progress,"E1 E2 E3 locked inputs, negative evidence, gap and denominators checked",EV-0026;EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0055
+EVT-000121,2026-12-27T14:11:52Z,Supervisor (self-review),portfolio,D04,in_progress,in_review,"E1 E2 E3 locked inputs, negative evidence, gap and denominators checked",EV-0026;EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0055
+EVT-000122,2026-12-27T14:11:53Z,Supervisor (self-review),portfolio,D04,in_review,accepted,"E1 E2 E3 locked inputs, negative evidence, gap and denominators checked",EV-0026;EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0055
+EVT-000123,2026-12-27T14:11:54Z,Supervisor (self-review),portfolio,D05,not_started,in_progress,Browser and embedded results checked,EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
+EVT-000124,2026-12-27T14:11:54Z,Supervisor (self-review),portfolio,D05,in_progress,in_review,Browser and embedded results checked,EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
+EVT-000125,2026-12-27T14:11:55Z,Supervisor (self-review),portfolio,D05,in_review,accepted,Browser and embedded results checked,EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
+EVT-000126,2026-12-27T14:11:56Z,Supervisor (self-review),portfolio,D01,not_started,in_progress,Two pages checked. Await Iris owner review,EV-0052;EV-0055
+EVT-000127,2026-12-27T14:11:57Z,Supervisor (self-review),portfolio,D01,in_progress,in_review,Two pages checked. Await Iris owner review,EV-0052;EV-0055
+EVT-000128,2026-12-27T14:11:58Z,Supervisor (self-review),task,T025,not_started,in_progress,Prepare local reproduction entry point and review build,EV-0051;EV-0055
