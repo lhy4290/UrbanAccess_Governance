@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T09:39:29Z
+Generated: 2026-12-27T09:39:34Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
-- Required WBS: 11/26 accepted · weighted 42.9%
+- Required WBS: 12/26 accepted · weighted 46.7%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 3/7 accepted
-- Source candidates: 0; dataset snapshots: 26; runs: 13; verified evidence: 23
+- Source candidates: 0; dataset snapshots: 27; runs: 14; verified evidence: 24
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -33,7 +33,8 @@ Generated: 2026-12-27T09:39:29Z
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- T012: A2 同路網 4.8/3.0 scenario (required)
+- T013: E1 真實資料比較 (required)
+- T014: MCLP 實作、小型手算/單元測試、union/預算/既有覆蓋/zero K、solver log。 (required)
 
 ## Blockers
 - None recorded.
