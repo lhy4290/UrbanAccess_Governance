@@ -147,3 +147,4 @@ EVT-000145,2026-12-27T15:16:17Z,Supervisor,task,T035,in_progress,in_review,"Revi
 EVT-000146,2026-12-27T15:16:30Z,Supervisor (self-review),task,T035,in_review,accepted,Self-review only. Offline desktop and emulated touch checks passed with linked E1-E3 results and illustrative height disclosures.,EV-0060;EV-0061;EV-0062
 EVT-000147,2026-12-27T15:25:47Z,Supervisor,task,T036,not_started,in_progress,Reader-facing local redesign. Preserve accepted research and earlier pages.,
 EVT-000148,2026-12-27T15:29:16Z,Supervisor,task,T036,in_progress,in_review,Edge 159 desktop and emulated mobile offline checks. Source payload identical to EV-0060,EV-0063;EV-0064;EV-0065;EV-0066
+EVT-000149,2026-12-27T15:29:24Z,Supervisor (self-review),task,T036,in_review,accepted,Self-review. Both layouts and 69 outcomes each checked. No independent user test or publication.,EV-0063;EV-0064;EV-0065;EV-0066

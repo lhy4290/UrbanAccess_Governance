@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T15:29:17Z
+Generated: 2026-12-27T15:29:35Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
 - Required WBS: 26/26 accepted · weighted 100.0%
-- Recommended WBS: 1/10 accepted · weighted 8.6%
+- Recommended WBS: 2/10 accepted · weighted 17.1%
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 49; runs: 51; verified evidence: 61
+- Source candidates: 0; dataset snapshots: 49; runs: 51; verified evidence: 65
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
