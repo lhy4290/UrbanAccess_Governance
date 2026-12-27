@@ -1,0 +1,17 @@
+{
+  "run_id": "RUN-20261227-021",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-026": "2fb55d9a9dbec5aebf483e956a273c29c0f378666bf6bbf079e31eec62632095"
+  },
+  "plans": {
+    "RUN-20261227-018": "f7b095ae1a02c02a04dcecbd33fb302001685b527a08d167f2c4a3ab28b4e266"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-021/plan.json",
+      "sha256": "0191eaa8ee883606ec7735fd54ff2186c9fdc16d0f1f26dd9b061c1a3cfe44b7"
+    }
+  ]
+}

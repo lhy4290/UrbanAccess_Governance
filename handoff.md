@@ -3,38 +3,38 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:44:11Z
+更新時間（UTC） 2026-12-27T09:45:21Z
 
-**NOT READY** · 完整性 PASS · 必要工單 14/26（加權 55.2%） · 必要作品 0/5 · 關卡 4/7
+**NOT READY** · 完整性 PASS · 必要工單 15/26（加權 60.0%） · 必要作品 0/5 · 關卡 4/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015
 
 已通過關卡　G0、G1、G2、G3
 
 ## 接續工作
 
-- **T015 · in_progress · RQ1;RQ2 · E2 · D04**　同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。
+- **T016 · not_started · RQ1;RQ2 · E2 · D04**　共同參考情境逐方案比較：Jaccard、地理替代、群體覆蓋、同情境 oracle 及 coverage regret。
 
 ## 進行中、阻塞與待處理審核
 
-- T015 · in_progress　同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
+- EVT-000066 · T015 · accepted · Supervisor　self-review: recomputed exact unions for all six B3 results. Different selections tie in each nominal model. First plans locked.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
+- EVT-000065 · T015 · in_review · Supervisor　Check six immutable E2 plan files, input equivalence, bounds and ties.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
 - EVT-000064 · T015 · in_progress · Supervisor　E2 RQ1/2: freeze first HiGHS optimum per model, audit alternate optima without substitution.
 - EVT-000063 · G3 · accepted · Supervisor　self-review: EPSG:3826 distances, time conversions, 20 network checks, 135 E1 cells and synthetic B3 verification. Pilot only. A0 ceiling, no field validation.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
 - EVT-000062 · G3 · in_review · Supervisor　Model verification for two-district pilot only.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
-- EVT-000061 · G3 · in_progress · Supervisor　T010 to T014 accepted. Check E1 report and synthetic tests.
-- EVT-000060 · T014 · accepted · Supervisor　self-review: 12 synthetic B3 cases vs enumeration plus alternate solution, zero K and invalid budget tests. Not E2.　EV-0027
 
 ## 最新跑次與證據
 
-- RUN-20261227-016 · E0 · synthetic · succeeded
-- RUN-20261227-015 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-006;DS-20261227-025;DS-20261227-026;DS-20261227-027
-- RUN-20261227-014 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-026
-- [EV-0028](docs/P2_E1_2026-12-27.md) · verified　P2 E1 measurement, limitations and G3 review
-- [EV-0027](results/runs/RUN-20261227-016/qa.json) · verified　P2 B3 QA and manifest outputs
-- [EV-0026](results/runs/RUN-20261227-015/qa.json) · verified　P2 A0;A1;A2 QA and manifest outputs
+- RUN-20261227-022 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027
+- RUN-20261227-021 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-026
+- RUN-20261227-020 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025
+- [EV-0034](results/runs/RUN-20261227-022/plan.json) · verified　E2 B3 A2 alternate frozen plan
+- [EV-0033](results/runs/RUN-20261227-021/plan.json) · verified　E2 B3 A1 alternate frozen plan
+- [EV-0032](results/runs/RUN-20261227-020/plan.json) · verified　E2 B3 A0 alternate frozen plan
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
