@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T14:15:06Z
+更新時間（UTC） 2026-12-27T15:10:25Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -15,6 +15,7 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 - **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
+- **T035 · in_progress · RQ1;RQ2;RQ3 · E1;E2;E3 · D05**　離線旋轉縮放與模型指標連動、示意高度揭露、手機和桌機測試、保留已驗收版
 - **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
@@ -22,15 +23,15 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T035 · in_progress　3D 城市導覽及中文儀表板
 
 ## 最近異動
 
+- EVT-000144 · T035 · in_progress · Supervisor　User requested a separate local 3D city dashboard. Preserve accepted D05 and all research inputs.
 - EVT-000143 · G6 · accepted · Iris　Iris explicitly approved G6 for local portfolio readiness only. No publication or submission.　EV-0058;EV-0059
 - EVT-000142 · G6 · in_review · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
 - EVT-000141 · G6 · in_progress · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
 - EVT-000140 · T026 · accepted · Supervisor (self-review)　463 archived files verified bytewise. Extracted audit, offline map, links and CRC passed　EV-0058;EV-0059
-- EVT-000139 · T026 · in_review · Supervisor (self-review)　All five accepted. Review archive and inventory　EV-0058;EV-0059
 
 ## 最新跑次與證據
 
