@@ -1,0 +1,147 @@
+{
+  "status": "approved",
+  "base": "configs/research_baseline.json",
+  "base_sha256": "427bb893bd18dba9dbf8e9e4287cf89c22723ddb777a7029a22e5db58c628f50",
+  "scope": "大安區+萬華區 pooled",
+  "epsg": 3826,
+  "buffer_m": 3000,
+  "grid_m": 250,
+  "snap_max_m": 100,
+  "primary_k": 3,
+  "threshold_min": 15,
+  "speeds_kmh": {
+    "A0": [
+      4.8,
+      4.8
+    ],
+    "A1": [
+      4.8,
+      4.8
+    ],
+    "A2": [
+      4.8,
+      3
+    ]
+  },
+  "objective": "B3",
+  "solver": {
+    "name": "HiGHS",
+    "version": "1.12.0",
+    "interface": "scipy.optimize.milp",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "python": "3.12.10",
+    "threads": 1,
+    "random_seed": 42,
+    "time_limit": 300,
+    "mip_rel_gap": 0,
+    "mip_abs_gap": 0
+  },
+  "reference": "REF_A2",
+  "heldout": {
+    "SLOW_2_4": {
+      "older_kmh": 2.4
+    },
+    "OLDER_3_6": {
+      "older_kmh": 3.6
+    },
+    "THRESHOLD_10": {
+      "minutes": 10
+    },
+    "THRESHOLD_20": {
+      "minutes": 20
+    },
+    "ALT_DEMAND_ALLOCATION": {
+      "allocation": "residential_footprint_area"
+    },
+    "CROSS_BOUNDARY": {
+      "existing_sites": "pilot_only"
+    }
+  },
+  "snapshot_ids": [],
+  "approval": "EVT-000021",
+  "changes": [
+    "CR-002",
+    "CR-003"
+  ],
+  "design_decisions": [
+    "DEC-002",
+    "DEC-003"
+  ],
+  "protocol": "docs/T004_review.md",
+  "version_manifest": "configs/G1_versions.json",
+  "version_sha256": "f43318f5c8363cec7c0b7e377f052f8238ab7c3f520a2effe08030c8226beb7f",
+  "protocol_sha256": "cf1d5fc9692c1870f7ec6e80cd2377df4e84efa53acea45abbac3cfe9daa0401",
+  "population_month": "2025-06",
+  "mixed_dates": true,
+  "cross_border": "available coordinates within 3000m, disclose missing outside Taipei, pilot-only stress",
+  "snapshot_policy": "E0 only after G1. Stop on version drift. SHA256 each acquired file.",
+  "rc1_sha256": "282fad3ff528b1fc7c73955817e4e3fb2432d628d9c4ea9f1d4206f0e49dc31c",
+  "base_config_sha": "b2fd2b4f3c70063591f1645d0e475db0be31ef8285cbc7a83a3c7ebafb14e5f8",
+  "fixed": [
+    {
+      "run": "RUN-20261227-017",
+      "path": "results/runs/RUN-20261227-017/plan.json",
+      "sha256": "5b054fcfd9cf72f9d7226246171c99e272aa1b0b3f7baf43c2ffb297b32807b9",
+      "id": "PLAN-20261227-017",
+      "sites": [
+        "14166590510",
+        "14350408890",
+        "14357951998"
+      ],
+      "model": "A0"
+    },
+    {
+      "run": "RUN-20261227-018",
+      "path": "results/runs/RUN-20261227-018/plan.json",
+      "sha256": "f7b095ae1a02c02a04dcecbd33fb302001685b527a08d167f2c4a3ab28b4e266",
+      "id": "PLAN-20261227-018",
+      "sites": [
+        "12757872376",
+        "12757879964",
+        "13395625083"
+      ],
+      "model": "A1"
+    },
+    {
+      "run": "RUN-20261227-019",
+      "path": "results/runs/RUN-20261227-019/plan.json",
+      "sha256": "14390fed8a74670639833715d408c2b27568393c76ec353bfdaa75337613cc57",
+      "id": "PLAN-20261227-019",
+      "sites": [
+        "11515228061",
+        "11521819972",
+        "12757879964"
+      ],
+      "model": "A2"
+    }
+  ],
+  "data": {
+    "DS-20261227-005": "068a5486f92d8ddd89cbd2ccfcaa9825451f0170bd0b893fd06d38c5197e1e45",
+    "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11",
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-027": "cee2cc197f14aea9c9668f990caf752718f5609791263bee4427978377a82e33"
+  },
+  "no_retuning": true,
+  "aggregation": "Unweighted over six stresses, REF excluded",
+  "proxy": {
+    "tags": [
+      "apartments",
+      "residential",
+      "house",
+      "detached",
+      "semidetached_house",
+      "terrace",
+      "dormitory",
+      "bungalow"
+    ],
+    "rule": "valid closed OSM ways only, clip by village, interior point weighted by area, fallback original point, no generic building=yes or relation geometry",
+    "scale": 10000,
+    "rounding": "largest remainder per village and group, stable way ID order"
+  },
+  "metrics": "coverage and pp regret vs matched oracle, age gap, worst district older, unreachable, reachable weighted median and p90"
+}
