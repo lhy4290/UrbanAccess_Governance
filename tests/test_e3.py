@@ -7,6 +7,29 @@ def read(i,name):
     with (folder(i)/name).open(encoding='utf8') as f:return list(csv.DictReader(f))
 
 class StressTests(unittest.TestCase):
+    def test_proxy_independent_multisource(self):
+        import networkx as nx
+        g=nx.Graph()
+        for x in read(5,'edges.csv'):
+            g.add_edge(x['u'],x['v'],weight=float(x['m']))
+        facilities=read(9,'existing.csv')
+        for x in facilities:
+            if x['status']=='included':
+                v=x['node']
+                link=min(float(x['distance_m']),g.get_edge_data('source',v,{'weight':float('inf')})['weight'])
+                g.add_edge('source',v,weight=link)
+        proxy=read(25,'proxy.csv')
+        p=json.loads((folder(31)/'plan.json').read_text())
+        sites=read(9,'candidates.csv')
+        plans={x['model']:x['sites'] for x in p['fixed']}
+        plans['oracle']=[sites[i]['id'] for i in p['oracle']['selected']]
+        plans['B0']=[]
+        for name,chosen in plans.items():
+            dist=nx.multi_source_dijkstra_path_length(g,['source',*chosen],cutoff=1200)
+            for group,limit in [('adult',1200),('older',750)]:
+                units=sum(int(x[group+'_units']) for x in proxy if dist.get(x['node'],float('inf'))+float(x['distance_m'])<=limit)
+                row=next(x for x in read(31,'groups.csv') if x['plan']==name and x['group']==group and x['area']=='all')
+                self.assertAlmostEqual(units/10000,float(row['covered']))
     def test_weights(self):
         weights=Counter()
         for x in read(25,'proxy.csv'):

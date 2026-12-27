@@ -1,0 +1,13 @@
+{
+  "mode": "charts",
+  "rows": 18,
+  "rule": "six equally weighted heldouts only, reference excluded",
+  "sources": [
+    "SET-20261227-026",
+    "SET-20261227-027",
+    "SET-20261227-028",
+    "SET-20261227-029",
+    "SET-20261227-030",
+    "SET-20261227-031"
+  ]
+}

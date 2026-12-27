@@ -3,17 +3,17 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:54:07Z
+更新時間（UTC） 2026-12-27T13:54:43Z
 
-**NOT READY** · 完整性 PASS · 必要工單 18/26（加權 72.4%） · 必要作品 0/5 · 關卡 4/7
+**NOT READY** · 完整性 PASS · 必要工單 19/26（加權 77.1%） · 必要作品 0/5 · 關卡 4/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019
 
 已通過關卡　G0、G1、G2、G3
 
 ## 接續工作
 
-- **T019 · not_started · RQ1;RQ2;RQ3 · E2;E3 · D01;D04**　產出核查核心表、地圖、情境矩陣與 claims/limitations；正負結果並存，所有數值可追溯。
+目前無可直接啟動的工單。請檢查依賴、審核及阻塞。
 
 ## 進行中、阻塞與待處理審核
 
@@ -21,25 +21,31 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
-- EVT-000075 · T018 · accepted · Supervisor　self-review: 18 fixed cells, 6 matching optimal comparators; weights by village and group, full denominators and summary verified. CSV test reader initially rejected decimal denominator; repaired without data edits.　EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046
-- EVT-000074 · T018 · in_review · Supervisor　Review 18 cells, 6 matched optimal bounds, population and unweighted extrema.　EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046
-- EVT-000073 · T018 · in_progress · Supervisor　RQ3 D04 E3. Prepare residential inputs with E0 QA before scoring. Same solver budget and fixed plans.
-- EVT-000072 · T017 · accepted · Supervisor　self-review: three unchanged primary plan hashes, 282 common candidates, six RC1 scenarios, common weights and no retuning.　EV-0038
-- EVT-000071 · T017 · in_review · Supervisor　Check G1 heldouts and E2 first-plan hashes.　EV-0038
+- EVT-000080 · T019 · accepted · Supervisor　self-review: E2 RUN-024 and E3 RUN-026 to 033, maps and all 18 cells verified. Ties, limitations and negative findings included.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000079 · T019 · in_review · Supervisor　Resubmit with EV-0035/0036 directly tied to RUN-024 and EV-0040 through EV-0048 for E3.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0037;EV-0038;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000078 · T019 · in_progress · Supervisor　First acceptance rejected: E2 report lacked direct experimental evidence link. Restore references to verified RUN-024, no data changes.　EV-0037;EV-0038;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000077 · T019 · in_review · Supervisor　Review stress plot, table and claims with E2 tie caveat and E3 limits　EV-0037;EV-0038;EV-0046;EV-0047;EV-0048;EV-0049
+- EVT-000076 · T019 · in_progress · Supervisor　RQ1-3 E2/E3 D01 D04. Audit figures, claims, ties and limitations.
 
 ## 最新跑次與證據
 
+- RUN-20261227-033 · E3 · real_modeled · succeeded　DS-20261227-036;DS-20261227-037;DS-20261227-038;DS-20261227-039;DS-20261227-040;DS-20261227-041;DS-20261227-042;DS-20261227-043;DS-20261227-044;DS-20261227-045;DS-20261227-046;DS-20261227-047;DS-20261227-006;DS-20261227-022;DS-20261227-030;DS-20261227-032;DS-20261227-048
 - RUN-20261227-032 · E3 · real_modeled · succeeded　DS-20261227-036;DS-20261227-037;DS-20261227-038;DS-20261227-039;DS-20261227-040;DS-20261227-041;DS-20261227-042;DS-20261227-043;DS-20261227-044;DS-20261227-045;DS-20261227-046;DS-20261227-047
 - RUN-20261227-031 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
-- RUN-20261227-030 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0046](results/runs/RUN-20261227-032/qa.json) · verified　E3 stress aggregation; see matrix and summary in manifest
-- [EV-0045](results/runs/RUN-20261227-031/qa.json) · verified　E3 ALT_DEMAND_ALLOCATION fixed plans and oracle
-- [EV-0044](results/runs/RUN-20261227-030/qa.json) · verified　E3 CROSS_BOUNDARY fixed plans and oracle
+- [EV-0049](docs/P4_E3_2026-12-27.md) · verified　E2/E3 synthesis, traceability and limitations
+- [EV-0048](results/runs/RUN-20261227-033/stress.svg) · verified　E3 frozen locations, coverage regret and older coverage
+- [EV-0047](results/runs/RUN-20261227-033/stress.png) · verified　E3 frozen locations, coverage regret and older coverage
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · P4 交給 P5
+
+T017 鎖定 [三套首解與六組情境](configs/E3.json)。T018 的 RUN-20261227-025 為 E0 住宅代理前處理，026–031 為 E3 求解，032 為彙整。T019 的 033 是圖表。見 [核心報告](docs/P4_E3_2026-12-27.md)、[18 格結果](results/runs/RUN-20261227-032/matrix.csv) 及 EV-0038–0049、CL-023–027。A2 與 A1 在住宅情境同分，E2 另有共同最優位置，不能把首解排序當成普遍優勢。
+
+下一輪先處理 T020 隔離重現，另有 T021 文獻與 T022 儀表板。重跑須新 ID，留意現有腳本內固定的舊路徑與測試對照 ID，保留原始資料與凍結證據。P4 首次測試因整數讀取小數格式失敗，修正後 20 項皆過。未經外部審查或實地驗證。優先 D01–D05，暫不啟動延伸模型。
 
 ### 2026-12-27 · P3 交給 P4
 
