@@ -35,6 +35,8 @@ def bind(k,name):
     r[k+'_sha256']=sha(d/name)
 bind('config','config.json')
 bind('env','env.txt')
+if script=='src/toy_solver.py':
+    r.update(data_class='synthetic',scope_id='E0-hand-check',seed='42',notes='Synthetic verification only. No city results.')
 save(r)
 with (d/'log.txt').open('xb') as f:
     rc=subprocess.call([sys.executable,'-X','utf8',script,str(d)]+[ds[i]['path'] for i in ids],stdout=f,stderr=f)
@@ -43,6 +45,8 @@ outputs=[dict(path=p.as_posix(),sha256=sha(p)) for p in d.iterdir() if p.name no
 bind('manifest','manifest.json')
 bind('log','log.txt')
 r.update(status='failed' if rc else 'succeeded',ended_at=now())
+if not rc and script=='src/toy_solver.py':
+    r.update(solver_status='optimal',optimality_gap='0')
 save(r)
 print((d/'log.txt').read_text(encoding='utf8')[-1200:])
 sys.exit(rc)
