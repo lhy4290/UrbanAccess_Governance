@@ -1,0 +1,18 @@
+{
+  "run_id": "RUN-20261227-003",
+  "inputs": {
+    "DS-20261227-002": "7bc55401f57c4e942639b97bfcae4dbfa356de43437c71b30454f773d4ae98cb",
+    "DS-20261227-003": "69af7702fc84cd70041df332b5f9025383bde3afea86e53144789aaa2673f02a",
+    "DS-20261227-004": "37aa61d314830b041bb0296074ad1e05f70a4f83d4926bca9284e8007986702d"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-003/clinic_audit.csv",
+      "sha256": "9b1c8c6ab29b4bbc7abb054a80f51763eb975e301ce071dffadc6f01e53de97f"
+    },
+    {
+      "path": "results/runs/RUN-20261227-003/qa.json",
+      "sha256": "c6bbbc9c6954b3f7b7d656f7c6396d505715b8fdf7d84d05f817a8192d4425de"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+C:\Users\USER\Desktop\UrbanAccess_Governance\src\population.py:29: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  bounds[v]=transform(project,shape(rec.shape.__geo_interface__))
+{'month': '2025-06', 'district_age_and_sex_balance': True, 'villages': 89, 'boundaries': 89, 'missing': [], 'extra': [], 'invalid': [], 'p18_64': 271482, 'p65plus': 116147, 'matched': 387629}

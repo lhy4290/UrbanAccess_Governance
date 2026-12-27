@@ -23,3 +23,7 @@ EVT-000021,2026-12-27T09:14:46Z,Iris,gate,G1,in_review,accepted,Iris explicitly 
 EVT-000022,2026-12-27T09:14:57Z,Supervisor,task,T005,not_started,in_progress,G1 approved. Register immutable inputs and verify E0.,
 EVT-000023,2026-12-27T09:14:57Z,Supervisor,task,T006,not_started,in_progress,G1 approved. Register immutable inputs and verify E0.,
 EVT-000024,2026-12-27T09:14:57Z,Supervisor,task,T007,not_started,in_progress,G1 approved. Register immutable inputs and verify E0.,
+EVT-000025,2026-12-27T09:18:52Z,Supervisor,task,T005,in_progress,in_review,Check 89 village joins and age/sex totals in EPSG:3826,EV-0011
+EVT-000026,2026-12-27T09:18:52Z,Supervisor,task,T006,in_progress,in_review,"Compare two audited exact matching variants, keep unmatched denominator.",EV-0012;EV-0013
+EVT-000027,2026-12-27T09:19:06Z,Supervisor,task,T005,in_review,accepted,"self-review: 2025-06 CP950 totals reconcile by age, sex and district. All 89 villages matched valid TWD97 boundaries projected to EPSG:3826. Adult weights conserved. No independent review.",EV-0011
+EVT-000028,2026-12-27T09:19:06Z,Supervisor,task,T006,in_review,blocked,"R002: pilot 62/95 below 95%, 33 unresolved. Supervisor investigate additional official coordinates via CR and Iris approval. Cross-border missing.",EV-0012;EV-0013

@@ -1,0 +1,17 @@
+{
+  "run_id": "RUN-20261227-001",
+  "inputs": {
+    "DS-20261227-001": "7026545e1682fdc14d5f03b7da2f4804744bec600e8837a541a177cbf3bd0474",
+    "DS-20261227-002": "7bc55401f57c4e942639b97bfcae4dbfa356de43437c71b30454f773d4ae98cb"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-001/population.csv",
+      "sha256": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600"
+    },
+    {
+      "path": "results/runs/RUN-20261227-001/qa.json",
+      "sha256": "e680e320cd4ed15bbba3462db287c740e8587fa728c2a89321f858401d7ad1f5"
+    }
+  ]
+}

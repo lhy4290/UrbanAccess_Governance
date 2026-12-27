@@ -1,0 +1,1 @@
+{'pilot': Counter({'type': 568, 'other_specialty': 221, 'pass': 62, 'ended': 61, 'unmatched': 33}), 'other_taipei': Counter({'type': 1629, 'other_specialty': 656, 'pass': 201, 'ended': 192, 'unmatched': 83, 'missing_specialty': 1}), 'outside_or_unknown': Counter({'type': 2053, 'other_specialty': 1101, 'outside_or_unknown': 635, 'ended': 295, 'missing_specialty': 2})}
