@@ -151,3 +151,5 @@ EVT-000149,2026-12-27T15:29:24Z,Supervisor (self-review),task,T036,in_review,acc
 EVT-000150,2026-12-27T15:36:05Z,Supervisor,task,T037,not_started,in_progress,Optimize navigation and village selection in a local D05 supplement,
 EVT-000151,2026-12-27T15:39:27Z,Supervisor,task,T037,in_progress,in_review,Compare cached navigation with reader version and review both selections.,EV-0067;EV-0068;EV-0069;EV-0070
 EVT-000152,2026-12-27T15:39:36Z,Supervisor (self-review),task,T037,in_review,accepted,"Self-review only. 89 representative points, selection persistence, local synthetic timings and unchanged payload checked.",EV-0067;EV-0068;EV-0069;EV-0070
+EVT-000153,2026-12-27T15:44:03Z,Supervisor,task,T038,not_started,in_progress,"Map-first local interface, preserve earlier editions",
+EVT-000154,2026-12-27T15:46:43Z,Supervisor,task,T038,in_progress,in_review,Offline Edge 159 interaction tests and payload parity passed,EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
