@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T09:37:54Z
+Generated: 2026-12-27T09:39:16Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
-- Required WBS: 9/26 accepted · weighted 36.2%
+- Required WBS: 10/26 accepted · weighted 39.0%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 3/7 accepted
-- Source candidates: 0; dataset snapshots: 24; runs: 11; verified evidence: 21
+- Source candidates: 0; dataset snapshots: 25; runs: 13; verified evidence: 22
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -33,7 +33,6 @@ Generated: 2026-12-27T09:37:54Z
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- T010: A0 直線距離矩陣 (required)
 - T011: A1 步行路網矩陣 (required)
 
 ## Blockers

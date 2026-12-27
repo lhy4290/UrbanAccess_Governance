@@ -1,0 +1,1 @@
+{'model': 'A0', 'speeds_m_min': [80.0, 80.0], 'origins': 89, 'existing': 261, 'candidates': 282, 'pairs': 48327, 'unreachable': 0, 'population': [271482, 116147]}

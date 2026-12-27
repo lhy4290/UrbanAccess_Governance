@@ -3,40 +3,38 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:37:54Z
+更新時間（UTC） 2026-12-27T09:39:16Z
 
-**NOT READY** · 完整性 PASS · 必要工單 9/26（加權 36.2%） · 必要作品 0/5 · 關卡 3/7
+**NOT READY** · 完整性 PASS · 必要工單 10/26（加權 39.0%） · 必要作品 0/5 · 關卡 3/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010
 
 已通過關卡　G0、G1、G2
 
 ## 接續工作
 
-- **T010 · in_progress · RQ1 · E1 · D04**　A0 直線距離矩陣，單位/邊界/15min、toy test，保留配置。
 - **T011 · in_progress · RQ1 · E1 · D04**　A1 步行路網矩陣，4.8km/h、最短路徑/不可達處理、同 origin/POI。
 
 ## 進行中、阻塞與待處理審核
 
-- T010 · in_progress　A0 直線距離矩陣
 - T011 · in_progress　A1 步行路網矩陣
 
 ## 最近異動
 
+- EVT-000049 · T010 · accepted · Supervisor　self-review: EPSG3826 original points, direct distances checked, 1200 m inclusive and 1201 m excluded.　EV-0023
+- EVT-000048 · T010 · in_review · Supervisor　P2 review RUN-20261227-012　EV-0023
 - EVT-000047 · T011 · in_progress · Supervisor　G2 accepted. Build common E1 travel matrices under RC1.
 - EVT-000046 · T010 · in_progress · Supervisor　G2 accepted. Build common E1 travel matrices under RC1.
 - EVT-000045 · G2 · accepted · Supervisor　self-review only. Pilot meets registered QA thresholds. No field validation, no city expansion. Cross-border missing sites and external coordinate conflicts remain disclosed.　EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
-- EVT-000044 · G2 · in_review · Supervisor　Review location threshold, topology, weights, source lineage and exceptions.　EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
-- EVT-000043 · G2 · in_progress · Supervisor　T005-T009 accepted. Pilot only.
 
 ## 最新跑次與證據
 
+- RUN-20261227-013 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-011;DS-20261227-012
+- RUN-20261227-012 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022
 - RUN-20261227-011 · E0 · real · succeeded　DS-20261227-011;DS-20261227-012;DS-20261227-019;DS-20261227-020
-- RUN-20261227-010 · E0 · synthetic · succeeded
-- RUN-20261227-009 · E0 · real · succeeded　DS-20261227-006;DS-20261227-018;DS-20261227-011
+- [EV-0023](results/runs/RUN-20261227-012/qa.json) · verified　P2 A0 QA and manifest outputs
 - [EV-0022](docs/P1_G2_2026-12-27.md) · verified　T009 G2 pilot QA and limitations
 - [EV-0021](results/runs/RUN-20261227-011/qa.json) · verified　E0 QA only, see associated manifest
-- [EV-0020](results/runs/RUN-20261227-010/qa.json) · verified　Synthetic enumeration and solver option readback only
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

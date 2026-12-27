@@ -46,3 +46,5 @@ EVT-000044,2026-12-27T09:31:43Z,Supervisor,gate,G2,in_progress,in_review,"Review
 EVT-000045,2026-12-27T09:31:44Z,Supervisor,gate,G2,in_review,accepted,"self-review only. Pilot meets registered QA thresholds. No field validation, no city expansion. Cross-border missing sites and external coordinate conflicts remain disclosed.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
 EVT-000046,2026-12-27T09:37:53Z,Supervisor,task,T010,not_started,in_progress,G2 accepted. Build common E1 travel matrices under RC1.,
 EVT-000047,2026-12-27T09:37:53Z,Supervisor,task,T011,not_started,in_progress,G2 accepted. Build common E1 travel matrices under RC1.,
+EVT-000048,2026-12-27T09:39:13Z,Supervisor,task,T010,in_progress,in_review,P2 review RUN-20261227-012,EV-0023
+EVT-000049,2026-12-27T09:39:15Z,Supervisor,task,T010,in_review,accepted,"self-review: EPSG3826 original points, direct distances checked, 1200 m inclusive and 1201 m excluded.",EV-0023

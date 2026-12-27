@@ -1,0 +1,18 @@
+{
+  "run_id": "RUN-20261227-012",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-012/qa.json",
+      "sha256": "7df9d5cb934e1e871a5af9c6a229cde944a79b939b44a136a14779641cce201c"
+    },
+    {
+      "path": "results/runs/RUN-20261227-012/times.csv",
+      "sha256": "c01b82d88ca8cf6a3c2a2eb56a90fdc48b7babcb83a39c26a85dea4cbe4b92a5"
+    }
+  ]
+}
