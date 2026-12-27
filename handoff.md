@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T17:22:41Z
+更新時間（UTC） 2026-12-27T17:24:54Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -15,7 +15,7 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 - **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
-- **T044 · in_progress · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D04;D07**　水系與共用製圖，核對真實輸入、版本及限制
+- **T045 · not_started · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D04;D07**　凍結實驗數據綁定，核對真實輸入、版本及限制
 - **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
@@ -23,25 +23,24 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T044 · in_progress　V2 水系與共用製圖
 - CR-014 · approved　四幅本地學術製圖
 
 ## 最近異動
 
+- EVT-000178 · T044 · accepted · Supervisor (self-review)　Water geometry and shared map functions checked / self-review only　EV-0090
+- EVT-000177 · T044 · in_review · Supervisor (self-review)　Water geometry and shared map functions checked　EV-0090
+- EVT-000176 · RUN-20261228-001 · succeeded · Supervisor　T044 OSM water context extraction　results/runs/RUN-20261228-001/manifest.json
 - EVT-000175 · T044 · in_progress · Supervisor (self-review)　Extract S005 water and build common map renderer
 - EVT-000174 · T043 · accepted · Supervisor (self-review)　Four wireframes and style UA-GIS-1.0 / self-review only　EV-0089
-- EVT-000173 · T043 · in_review · Supervisor (self-review)　Four wireframes and style UA-GIS-1.0　EV-0089
-- EVT-000172 · T043 · in_progress · Supervisor (self-review)　Design shared style and four wireframes
-- EVT-000171 · T042 · accepted · Supervisor (self-review)　Reviewed available core and missing extensions / self-review only　EV-0088
 
 ## 最新跑次與證據
 
+- RUN-20261228-001 · E0 · real · succeeded　DS-20261227-005
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- [EV-0090](results/runs/RUN-20261228-001/water.csv) · verified　293 water pieces within projected bounds, valid geometry. Context only.
 - [EV-0089](visualization/PLAN.md) · verified　Four wireframes and style UA-GIS-1.0
 - [EV-0088](docs/T042_V0.md) · verified　Reviewed available core and missing extensions
-- [EV-0087](tools/check_language.py) · verified　Offline language regression and state checks
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

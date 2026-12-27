@@ -175,3 +175,5 @@ EVT-000173,2026-12-27T17:22:35Z,Supervisor (self-review),task,T043,in_progress,i
 EVT-000174,2026-12-27T17:22:38Z,Supervisor (self-review),task,T043,in_review,accepted,Four wireframes and style UA-GIS-1.0 / self-review only,EV-0089
 EVT-000175,2026-12-27T17:22:40Z,Supervisor (self-review),task,T044,not_started,in_progress,Extract S005 water and build common map renderer,
 EVT-000176,2026-12-27T17:23:42.739189+00:00,Supervisor,run,RUN-20261228-001,,succeeded,T044 OSM water context extraction,results/runs/RUN-20261228-001/manifest.json
+EVT-000177,2026-12-27T17:24:51Z,Supervisor (self-review),task,T044,in_progress,in_review,Water geometry and shared map functions checked,EV-0090
+EVT-000178,2026-12-27T17:24:53Z,Supervisor (self-review),task,T044,in_review,accepted,Water geometry and shared map functions checked / self-review only,EV-0090
