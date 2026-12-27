@@ -3,17 +3,17 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T14:12:51Z
+更新時間（UTC） 2026-12-27T14:13:32Z
 
-**NOT READY** · 完整性 PASS · 必要工單 24/26（加權 95.2%） · 必要作品 4/5 · 關卡 5/7
+**NOT READY** · 完整性 PASS · 必要工單 25/26（加權 98.1%） · 必要作品 5/5 · 關卡 6/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025
 
-已通過關卡　G0、G1、G2、G3、G4
+已通過關卡　G0、G1、G2、G3、G4、G5
 
 ## 接續工作
 
-- **T025 · in_progress · D03**　本地 repo/GitHub-ready：README、環境、資料擷取/測試/命令、版本與授權；公開需 owner approval。
+- **T026 · in_progress · D01;D02;D03;D04;D05**　完成 final portfolio inventory、五項必要交付均 accepted、最終 QA/zip/提交準備；不代送。
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 - **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
 - **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
@@ -22,29 +22,35 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T025 · in_progress　本地 repo/GitHub-ready
+- T026 · in_progress　完成 final portfolio inventory、五項必要交付均 accepted、最終 QA/zip/提交準備；不代送。
 
 ## 最近異動
 
-- EVT-000129 · D01 · accepted · Supervisor (self-review)　Iris confirmed she read and accepted this D01 version on Dec 27. PDF hash verified. G6 separate　EV-0052;EV-0055
-- EVT-000128 · T025 · in_progress · Supervisor (self-review)　Prepare local reproduction entry point and review build　EV-0051;EV-0055
-- EVT-000127 · D01 · in_review · Supervisor (self-review)　Two pages checked. Await Iris owner review　EV-0052;EV-0055
-- EVT-000126 · D01 · in_progress · Supervisor (self-review)　Two pages checked. Await Iris owner review　EV-0052;EV-0055
-- EVT-000125 · D05 · accepted · Supervisor (self-review)　Browser and embedded results checked　EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
+- EVT-000138 · T026 · in_progress · Supervisor (self-review)　Inventory and local ZIP verification only　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+- EVT-000137 · G5 · accepted · Supervisor (self-review)　All five accepted including Iris D01 review. Clean clone and integrity pass　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+- EVT-000136 · G5 · in_review · Supervisor (self-review)　Check five products, owner review D01, replay and claim audit　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+- EVT-000135 · G5 · in_progress · Supervisor (self-review)　Check five products, owner review D01, replay and claim audit　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+- EVT-000134 · D03 · accepted · Supervisor (self-review)　Local repo and isolated QA checked. No public release　EV-0051;EV-0056;EV-0057
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- [EV-0057](README.md) · verified　Local repository entry and delivery links
+- [EV-0056](docs/T025_repository.md) · verified　D03 build guide. Local clone f385462 passed isolated audit and 20 tests
 - [EV-0055](docs/T024_audit.md) · verified　D04 experimental trace and cross-product review
-- [EV-0054](docs/T022_demo.md) · verified　D05 demo and Edge QA
-- [EV-0053](portfolio/Dashboard.html) · verified　D05 interactive precomputed pilot
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · G5 已驗收，T026 封存
+
+- 入口 [INVENTORY.md](INVENTORY.md)。T020–025、D01–05 已驗收。Iris 已審 D01，G6 另審，僅本地。T020 另登 RUN-20261227-034–051，重跑結果作核對用。原始資料須另按 T025 指引還原。
+- EV-0050–0057 對應矩陣、重現、英文 PDF、離線 Dashboard、展示、校勘及本地庫。驗證器新增終態跑次事件核查，保留原事件。先跑 validate、audit.py、unittest，再 report --write。禁止直接覆寫已驗收輸出。
+- 個人目標 2027-01-01，官方期限 TBD。四分鐘排練依 docs/T022_demo.md。八組共同最優、住宅情境同分和年齡差是解說重點。作品集採自審，無外部審查。
 
 ### 2026-12-27 · P4 交給 P5
 

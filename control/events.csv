@@ -128,3 +128,12 @@ EVT-000126,2026-12-27T14:11:56Z,Supervisor (self-review),portfolio,D01,not_start
 EVT-000127,2026-12-27T14:11:57Z,Supervisor (self-review),portfolio,D01,in_progress,in_review,Two pages checked. Await Iris owner review,EV-0052;EV-0055
 EVT-000128,2026-12-27T14:11:58Z,Supervisor (self-review),task,T025,not_started,in_progress,Prepare local reproduction entry point and review build,EV-0051;EV-0055
 EVT-000129,2026-12-27T14:12:50Z,Supervisor (self-review),portfolio,D01,in_review,accepted,Iris confirmed she read and accepted this D01 version on Dec 27. PDF hash verified. G6 separate,EV-0052;EV-0055
+EVT-000130,2026-12-27T14:13:18Z,Supervisor (self-review),task,T025,in_progress,in_review,Check local clone f385462,EV-0051;EV-0056;EV-0057
+EVT-000131,2026-12-27T14:13:20Z,Supervisor (self-review),task,T025,in_review,accepted,Local clone audit and 20 tests passed. Raw restore and use restrictions documented,EV-0051;EV-0056;EV-0057
+EVT-000132,2026-12-27T14:13:21Z,Supervisor (self-review),portfolio,D03,not_started,in_progress,Local repo and isolated QA checked. No public release,EV-0051;EV-0056;EV-0057
+EVT-000133,2026-12-27T14:13:21Z,Supervisor (self-review),portfolio,D03,in_progress,in_review,Local repo and isolated QA checked. No public release,EV-0051;EV-0056;EV-0057
+EVT-000134,2026-12-27T14:13:22Z,Supervisor (self-review),portfolio,D03,in_review,accepted,Local repo and isolated QA checked. No public release,EV-0051;EV-0056;EV-0057
+EVT-000135,2026-12-27T14:13:23Z,Supervisor (self-review),gate,G5,not_started,in_progress,"Check five products, owner review D01, replay and claim audit",EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+EVT-000136,2026-12-27T14:13:24Z,Supervisor (self-review),gate,G5,in_progress,in_review,"Check five products, owner review D01, replay and claim audit",EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+EVT-000137,2026-12-27T14:13:31Z,Supervisor (self-review),gate,G5,in_review,accepted,All five accepted including Iris D01 review. Clean clone and integrity pass,EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+EVT-000138,2026-12-27T14:13:32Z,Supervisor (self-review),task,T026,not_started,in_progress,Inventory and local ZIP verification only,EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
