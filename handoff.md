@@ -3,17 +3,17 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:41:23Z
+更新時間（UTC） 2026-12-27T09:42:20Z
 
-**NOT READY** · 完整性 PASS · 必要工單 14/26（加權 55.2%） · 必要作品 0/5 · 關卡 3/7
+**NOT READY** · 完整性 PASS · 必要工單 14/26（加權 55.2%） · 必要作品 0/5 · 關卡 4/7
 
 已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014
 
-已通過關卡　G0、G1、G2
+已通過關卡　G0、G1、G2、G3
 
 ## 接續工作
 
-目前無可直接啟動的工單。請檢查依賴、審核及阻塞。
+- **T015 · not_started · RQ1;RQ2 · E2 · D04**　同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。
 
 ## 進行中、阻塞與待處理審核
 
@@ -21,25 +21,31 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
+- EVT-000063 · G3 · accepted · Supervisor　self-review: EPSG:3826 distances, time conversions, 20 network checks, 135 E1 cells and synthetic B3 verification. Pilot only. A0 ceiling, no field validation.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
+- EVT-000062 · G3 · in_review · Supervisor　Model verification for two-district pilot only.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
+- EVT-000061 · G3 · in_progress · Supervisor　T010 to T014 accepted. Check E1 report and synthetic tests.
 - EVT-000060 · T014 · accepted · Supervisor　self-review: 12 synthetic B3 cases vs enumeration plus alternate solution, zero K and invalid budget tests. Not E2.　EV-0027
 - EVT-000059 · T014 · in_review · Supervisor　P2 review RUN-20261227-016　EV-0027
-- EVT-000058 · T013 · accepted · Supervisor　self-review: Recomputed all 135 coverage cells and inspected map. A0 ceiling, two disconnected origins retained.　EV-0026
-- EVT-000057 · T013 · in_review · Supervisor　P2 review RUN-20261227-015　EV-0026
-- EVT-000056 · T014 · in_progress · Supervisor　G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.
 
 ## 最新跑次與證據
 
 - RUN-20261227-016 · E0 · synthetic · succeeded
 - RUN-20261227-015 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-006;DS-20261227-025;DS-20261227-026;DS-20261227-027
 - RUN-20261227-014 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-026
+- [EV-0028](docs/P2_E1_2026-12-27.md) · verified　P2 E1 measurement, limitations and G3 review
 - [EV-0027](results/runs/RUN-20261227-016/qa.json) · verified　P2 B3 QA and manifest outputs
 - [EV-0026](results/runs/RUN-20261227-015/qa.json) · verified　P2 A0;A1;A2 QA and manifest outputs
-- [EV-0025](results/runs/RUN-20261227-014/qa.json) · verified　P2 A2 QA and manifest outputs
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · P2 交給 P3
+
+先讀 [E1 結果及限制](docs/P2_E1_2026-12-27.md)。T010–T012 共同矩陣為 DS-20261227-025 至 027，T013 現況統計及逐里資料為 028、029。T014 的 [B3](src/mclp.py) 只通過合成測試。P2 執行前曾因路網資料狀態未同步停止，處置見 DEC-007。無新增參數批准。
+
+T015 需另建 E2 跑次登錄，保留計畫 ID、檔案、SHA-256、求解界與 gap。tools/p2_run.py 僅支援 P2。保持 282 個候選按數字 ID 排序、同 K=3、15 分鐘、同預算。A0 現況已滿覆蓋，位置差異須附同分替代及地理距離。群英里及柳鄉里保留分母。參考 A2 不是實測真值，壓力情境不得用於挑選方案。
 
 ### 2026-12-27 · 交接流程維護
 

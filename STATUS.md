@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T09:41:23Z
+Generated: 2026-12-27T09:42:20Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
@@ -7,8 +7,8 @@ Generated: 2026-12-27T09:41:23Z
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
-- Gates: 3/7 accepted
-- Source candidates: 0; dataset snapshots: 29; runs: 16; verified evidence: 26
+- Gates: 4/7 accepted
+- Source candidates: 0; dataset snapshots: 29; runs: 16; verified evidence: 27
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -27,13 +27,13 @@ Generated: 2026-12-27T09:41:23Z
 - G0: Project initialized — accepted
 - G1: Design freeze — accepted
 - G2: Data QA — accepted
-- G3: Model verification — not_started
+- G3: Model verification — accepted
 - G4: Core evidence — not_started
 - G5: Reproducibility and portfolio — not_started
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- None; check gates, blockers, or validation.
+- T015: 同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。 (required)
 
 ## Blockers
 - None recorded.
