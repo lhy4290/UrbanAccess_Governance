@@ -1,4 +1,10 @@
-# UrbanAccess Governance Package v2.0
+# UrbanAccess · Taipei pilot v2.0
+
+**Would different walking assumptions change where three hypothetical services go?** Start with the [two-page brief](portfolio/Brief.pdf), open the [offline dashboard](portfolio/Dashboard.html) in a browser and try the tied A1 selection. Follow the [demo](docs/T022_demo.md), [literature comparison](docs/T021_matrix.md), [evidence audit](docs/T024_audit.md) and [reproduction guide](docs/T025_repository.md).
+
+This local research snapshot covers Da’an and Wanhua only. All estimates describe modeled potential access. Check [STATUS.md](STATUS.md) for current acceptance and [handoff.md](handoff.md) for continuity. No public release or redistribution permission is implied.
+
+## Original governance package · initial state before research
 **使用目的：** 交給 UrbanAccess 負責人 AGENT 監督研究、資料來源、實驗、驗收和 CSL Portfolio Checklist。此為新治理套件，不含已執行實證、已下載城市資料或完整研究引擎，不修改 HGP 或先前提案。
 
 ## 啟動

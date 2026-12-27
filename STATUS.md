@@ -1,11 +1,11 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T14:11:58Z
+Generated: 2026-12-27T14:12:51Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
 - Required WBS: 24/26 accepted · weighted 95.2%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
-- Mandatory deliverables: 3/5 accepted
+- Mandatory deliverables: 4/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 5/7 accepted
 - Source candidates: 0; dataset snapshots: 49; runs: 51; verified evidence: 54
@@ -13,7 +13,7 @@ Generated: 2026-12-27T14:11:58Z
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
 |---|---|---|---|---|
-| D01 | English Research Brief | required | in_review | EV-0052;EV-0055 |
+| D01 | English Research Brief | required | accepted | EV-0052;EV-0055 |
 | D02 | Literature Comparison Matrix | required | accepted | EV-0050;EV-0004 |
 | D03 | Reproducible GitHub Repository | required | not_started | — |
 | D04 | Experimental Evidence | required | accepted | EV-0026;EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0055 |

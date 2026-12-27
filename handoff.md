@@ -3,9 +3,9 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T14:11:58Z
+更新時間（UTC） 2026-12-27T14:12:51Z
 
-**NOT READY** · 完整性 PASS · 必要工單 24/26（加權 95.2%） · 必要作品 3/5 · 關卡 5/7
+**NOT READY** · 完整性 PASS · 必要工單 24/26（加權 95.2%） · 必要作品 4/5 · 關卡 5/7
 
 已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024
 
@@ -23,15 +23,14 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 ## 進行中、阻塞與待處理審核
 
 - T025 · in_progress　本地 repo/GitHub-ready
-- D01 · in_review　English Research Brief
 
 ## 最近異動
 
+- EVT-000129 · D01 · accepted · Supervisor (self-review)　Iris confirmed she read and accepted this D01 version on Dec 27. PDF hash verified. G6 separate　EV-0052;EV-0055
 - EVT-000128 · T025 · in_progress · Supervisor (self-review)　Prepare local reproduction entry point and review build　EV-0051;EV-0055
 - EVT-000127 · D01 · in_review · Supervisor (self-review)　Two pages checked. Await Iris owner review　EV-0052;EV-0055
 - EVT-000126 · D01 · in_progress · Supervisor (self-review)　Two pages checked. Await Iris owner review　EV-0052;EV-0055
 - EVT-000125 · D05 · accepted · Supervisor (self-review)　Browser and embedded results checked　EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
-- EVT-000124 · D05 · in_review · Supervisor (self-review)　Browser and embedded results checked　EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046
 
 ## 最新跑次與證據
 

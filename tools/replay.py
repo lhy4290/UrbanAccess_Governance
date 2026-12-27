@@ -10,7 +10,8 @@ def read(name):
 def append(name,row):
     with open('control/'+name+'.csv','a',encoding='utf8',newline='') as f:
         csv.writer(f).writerow(row)
-def rid(n): return 'RUN-20261227-%03d'%n
+day=datetime.date.today().strftime('%Y%m%d')
+def rid(n): return 'RUN-%s-%03d'%('20261227' if n<=33 else day,n)
 def folder(n): return P('results/runs')/rid(n)
 runs={r['run_id']:r for r in read('runs')}
 ds={r['dataset_id']:r for r in read('datasets')}
@@ -18,7 +19,7 @@ commit=sp.check_output(['git','rev-parse','HEAD'],text=True).strip()
 env=sys.version+'\n'+sp.check_output([sys.executable,'-m','pip','freeze'],text=True)
 start=int(sys.argv[1])
 assert not sp.call(['git','diff','--quiet','HEAD','--','src','tools/replay.py'])
-assert datetime.date.today()==datetime.date(2026,12,27) or start>=51
+assert start>33 and all(rid(i) not in runs and not folder(i).exists() for i in range(start,start+18))
 for num,n in enumerate([11,12,13,14,15,*range(17,23),24,*range(26,32)],start):
     r=runs[rid(n)].copy()
     out=folder(num)

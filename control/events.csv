@@ -127,3 +127,4 @@ EVT-000125,2026-12-27T14:11:55Z,Supervisor (self-review),portfolio,D05,in_review
 EVT-000126,2026-12-27T14:11:56Z,Supervisor (self-review),portfolio,D01,not_started,in_progress,Two pages checked. Await Iris owner review,EV-0052;EV-0055
 EVT-000127,2026-12-27T14:11:57Z,Supervisor (self-review),portfolio,D01,in_progress,in_review,Two pages checked. Await Iris owner review,EV-0052;EV-0055
 EVT-000128,2026-12-27T14:11:58Z,Supervisor (self-review),task,T025,not_started,in_progress,Prepare local reproduction entry point and review build,EV-0051;EV-0055
+EVT-000129,2026-12-27T14:12:50Z,Supervisor (self-review),portfolio,D01,in_review,accepted,Iris confirmed she read and accepted this D01 version on Dec 27. PDF hash verified. G6 separate,EV-0052;EV-0055

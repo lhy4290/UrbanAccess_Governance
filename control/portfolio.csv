@@ -1,5 +1,5 @@
 deliverable_id,name,priority,required_tasks,acceptance_criteria,status,evidence_ids,reviewer,reviewed_at,review_notes,blocker,updated_at
-D01,English Research Brief,required,T023;T024,2–3頁英文摘要、有真實實驗/方法/限制及 claim links,in_review,EV-0052;EV-0055,,,,,2026-12-27T14:11:57Z
+D01,English Research Brief,required,T023;T024,2–3頁英文摘要、有真實實驗/方法/限制及 claim links,accepted,EV-0052;EV-0055,Supervisor (self-review),2026-12-27T14:12:50Z,Iris confirmed she read and accepted this D01 version on Dec 27. PDF hash verified. G6 separate,,2026-12-27T14:12:50Z
 D02,Literature Comparison Matrix,required,T002;T021,搜尋紀錄、DOI、全文/摘要、重疊及暫定缺口,accepted,EV-0050;EV-0004,Supervisor (self-review),2026-12-27T14:07:00Z,Queries DOI screening and overlap checked against documented excerpts,,2026-12-27T14:07:00Z
 D03,Reproducible GitHub Repository,required,T020;T025,可重現 repo/README/環境/測試/資料授權/commit,not_started,,,,,,
 D04,Experimental Evidence,required,T013;T015;T016;T018;T019;T024,核心真實 E1–E3 run、凍結方案、共同評估、regret、限制,accepted,EV-0026;EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0055,Supervisor (self-review),2026-12-27T14:11:53Z,"E1 E2 E3 locked inputs, negative evidence, gap and denominators checked",,2026-12-27T14:11:53Z
