@@ -27,3 +27,4 @@ EVT-000025,2026-12-27T09:18:52Z,Supervisor,task,T005,in_progress,in_review,Check
 EVT-000026,2026-12-27T09:18:52Z,Supervisor,task,T006,in_progress,in_review,"Compare two audited exact matching variants, keep unmatched denominator.",EV-0012;EV-0013
 EVT-000027,2026-12-27T09:19:06Z,Supervisor,task,T005,in_review,accepted,"self-review: 2025-06 CP950 totals reconcile by age, sex and district. All 89 villages matched valid TWD97 boundaries projected to EPSG:3826. Adult weights conserved. No independent review.",EV-0011
 EVT-000028,2026-12-27T09:19:06Z,Supervisor,task,T006,in_review,blocked,"R002: pilot 62/95 below 95%, 33 unresolved. Supervisor investigate additional official coordinates via CR and Iris approval. Cross-border missing.",EV-0012;EV-0013
+EVT-000029,2026-12-27T09:21:45Z,Supervisor,task,T006,blocked,in_progress,Iris approved CR-004. Stream only public clinic address matches.,EV-0012;EV-0013

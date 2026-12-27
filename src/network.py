@@ -62,7 +62,7 @@ def main(d,path,pop):
     nodes={}
     edges=[]
     counts=collections.Counter()
-    banned=set(b'motorway motorway_link trunk trunk_link construction proposed raceway bus_guideway'.split())
+    allowed=set(b'footway service residential tertiary secondary path steps unclassified primary corridor pedestrian track secondary_link tertiary_link primary_link living_street platform elevator'.split())
     for keys,g in blocks(path):
         check=b'highway' in keys
         for kind,b in fields(g):
@@ -85,7 +85,9 @@ def main(d,path,pop):
                 ks=[keys[i] for i in packed(t[2])]
                 if b'highway' not in ks:continue
                 tags=dict(zip(ks,(keys[i] for i in packed(t[3]))))
-                if tags[b'highway'] in banned or tags.get(b'area')==b'yes' or tags.get(b'foot',tags.get(b'access')) in (b'no',b'private'):continue
+                foot=tags.get(b'foot',tags.get(b'access',b'yes'))
+                if tags[b'highway'] not in allowed and not (tags[b'highway']==b'cycleway' and tags.get(b'foot') in (b'yes',b'designated',b'permissive')):continue
+                if tags.get(b'area')==b'yes' or foot not in (b'yes',b'permissive',b'designated',b'official','public'.encode()) or tags.get(b'sidewalk')==b'separate':continue
                 a=None
                 n=0
                 for v in packed(t[8]):
@@ -110,7 +112,7 @@ def main(d,path,pop):
         w.writerows((n,*nodes[n],labels[i]) for n,i in idx.items())
     pts=[shapely.from_wkt(v['wkt_3826']).representative_point().coords[0] for v in villages]
     distances,near=cKDTree(xy).query(pts)
-    qa=dict(counts=counts,edges=len(edges),nodes=len(idx),weak_components=nc,largest=int(np.bincount(labels).max()),max_snap_m=float(max(distances)),over100=[v['village'] for v,x in zip(villages,distances) if x>100],directions_pending=sum(bool(e[-1]) for e in edges),audit='Preliminary topology only. Barriers, implicit permissions, turns and 20 route checks pending.')
+    qa=dict(counts=counts,edges=len(edges),nodes=len(idx),weak_components=nc,largest=int(np.bincount(labels).max()),max_snap_m=float(max(distances)),over100=[v['village'] for v,x in zip(villages,distances) if x>100],directions_pending=sum(e[-1] not in ('','no') for e in edges),audit='OSM way-based pedestrian proxy. Node barriers, implicit permissions and turns not modeled. Route audit pending.')
     print(qa)
     (d/'qa.json').write_text(json.dumps(qa,indent=2))
 if __name__=='__main__':main(*sys.argv[1:])

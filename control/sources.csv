@@ -4,3 +4,4 @@ S002,村里界圖,https://data.gov.tw/dataset/7438,國土測繪中心,boundary,�
 S003,臺北市公私立醫療院所,https://data.taipei/dataset/detail?id=ffdd5753-30db-4c38-b65f-b77892773d60,臺北市政府衛生局,facility,政府資料開放授權條款-第1版,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。診所 CSV 2025-06-27
 S004,健保特約醫事機構－診所,https://data.gov.tw/dataset/39283,中央健康保險署,facility,政府資料開放授權條款-第1版,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。CSV 2026-12-27
 S005,OpenStreetMap,https://www.openstreetmap.org/,OpenStreetMap contributors,network,ODbL 1.0,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。Geofabrik Taiwan PBF
+S006,臺北市門牌位置數值資料,https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97,臺北市政府民政局,address,政府資料開放授權條款-第1版,verified,2026-12-27T09:21:44+00:00,"CR-004 public clinic addresses only, 2026-12-02, 124808307 bytes"
