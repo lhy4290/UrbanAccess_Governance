@@ -1,0 +1,48 @@
+{
+  "approval": "DEC-006",
+  "date": "2026-12-27T09:27:27+00:00",
+  "review": {
+    "350102G636": {
+      "source": "S007",
+      "url": "https://www.ayun.com.tw/",
+      "door": "臺北市大安區復興南路二段150號",
+      "note": "大安掛號，218 號另列望隱"
+    },
+    "350102I934": {
+      "source": "S008",
+      "url": "https://www.zhanyanclinic.com/contact-us/",
+      "door": "臺北市大安區忠孝東路四段71之1號",
+      "note": "明列入口，科別仍依健保登記"
+    },
+    "350102J726": {
+      "source": "S009",
+      "url": "https://www.cathay-hcm.com.tw/tw/front/hospital?id=402880cc55e7aad30155e7ea153",
+      "door": "臺北市大安區敦化南路二段333號",
+      "note": "敦南中心交通地址"
+    },
+    "3501195690": {
+      "source": "S010",
+      "url": "https://www.kingnet.com.tw/guide/clinic?clinicId=11585",
+      "door": null,
+      "note": "二手資料列250及252，未解"
+    },
+    "4001020028": {
+      "source": "S011",
+      "url": "https://webreg.shutien.org.tw/",
+      "door": null,
+      "note": "276至278，未解"
+    },
+    "3501029922": {
+      "source": "S012",
+      "url": "https://page.line.me/sla9355t",
+      "door": "臺北市大安區和平東路二段299號",
+      "note": "院方列北教大對面，與健保門牌一致"
+    },
+    "3501022496": {
+      "source": "S013",
+      "url": "https://www.ch.com.tw/index.aspx?chapter=EA000A040",
+      "door": "臺北市大安區和平東路二段175巷34號",
+      "note": "啟新醫療網站及健保門牌一致"
+    }
+  }
+}
