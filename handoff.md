@@ -3,40 +3,38 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:39:36Z
+更新時間（UTC） 2026-12-27T09:40:32Z
 
-**NOT READY** · 完整性 PASS · 必要工單 12/26（加權 46.7%） · 必要作品 0/5 · 關卡 3/7
+**NOT READY** · 完整性 PASS · 必要工單 13/26（加權 50.5%） · 必要作品 0/5 · 關卡 3/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013
 
 已通過關卡　G0、G1、G2
 
 ## 接續工作
 
-- **T013 · in_progress · RQ1;RQ2 · E1 · D04**　E1 真實資料比較：coverage、差異 map、group、主 15 min 與 secondary curve、run manifest。
 - **T014 · in_progress · RQ1 · E0 · D03;D04**　MCLP 實作、小型手算/單元測試、union/預算/既有覆蓋/zero K、solver log。
 
 ## 進行中、阻塞與待處理審核
 
-- T013 · in_progress　E1 真實資料比較
 - T014 · in_progress　MCLP 實作、小型手算/單元測試、union/預算/既有覆蓋/zero K、solver log。
 
 ## 最近異動
 
+- EVT-000058 · T013 · accepted · Supervisor　self-review: Recomputed all 135 coverage cells and inspected map. A0 ceiling, two disconnected origins retained.　EV-0026
+- EVT-000057 · T013 · in_review · Supervisor　P2 review RUN-20261227-015　EV-0026
 - EVT-000056 · T014 · in_progress · Supervisor　G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.
 - EVT-000055 · T013 · in_progress · Supervisor　G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.
 - EVT-000054 · T012 · accepted · Supervisor　self-review: A2 same A1 distances and reachability, age denominators preserved. Scenario only.　EV-0025
-- EVT-000053 · T012 · in_review · Supervisor　P2 review RUN-20261227-014　EV-0025
-- EVT-000052 · T012 · in_progress · Supervisor　RQ1 RQ2 E1 D04. Same graph, older speed 3.0 scenario.
 
 ## 最新跑次與證據
 
+- RUN-20261227-015 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-006;DS-20261227-025;DS-20261227-026;DS-20261227-027
 - RUN-20261227-014 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-026
 - RUN-20261227-013 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-011;DS-20261227-012
-- RUN-20261227-012 · E1 · real_modeled · succeeded　DS-20261227-019;DS-20261227-020;DS-20261227-022
+- [EV-0026](results/runs/RUN-20261227-015/qa.json) · verified　P2 A0;A1;A2 QA and manifest outputs
 - [EV-0025](results/runs/RUN-20261227-014/qa.json) · verified　P2 A2 QA and manifest outputs
 - [EV-0024](results/runs/RUN-20261227-013/qa.json) · verified　P2 A1 QA and manifest outputs
-- [EV-0023](results/runs/RUN-20261227-012/qa.json) · verified　P2 A0 QA and manifest outputs
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

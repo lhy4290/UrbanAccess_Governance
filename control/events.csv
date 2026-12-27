@@ -55,3 +55,5 @@ EVT-000053,2026-12-27T09:39:32Z,Supervisor,task,T012,in_progress,in_review,P2 re
 EVT-000054,2026-12-27T09:39:33Z,Supervisor,task,T012,in_review,accepted,"self-review: A2 same A1 distances and reachability, age denominators preserved. Scenario only.",EV-0025
 EVT-000055,2026-12-27T09:39:34Z,Supervisor,task,T013,not_started,in_progress,G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.,
 EVT-000056,2026-12-27T09:39:35Z,Supervisor,task,T014,not_started,in_progress,G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.,
+EVT-000057,2026-12-27T09:40:30Z,Supervisor,task,T013,in_progress,in_review,P2 review RUN-20261227-015,EV-0026
+EVT-000058,2026-12-27T09:40:32Z,Supervisor,task,T013,in_review,accepted,"self-review: Recomputed all 135 coverage cells and inspected map. A0 ceiling, two disconnected origins retained.",EV-0026
