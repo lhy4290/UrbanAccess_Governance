@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:42:20Z
+更新時間（UTC） 2026-12-27T09:44:11Z
 
 **NOT READY** · 完整性 PASS · 必要工單 14/26（加權 55.2%） · 必要作品 0/5 · 關卡 4/7
 
@@ -13,19 +13,19 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 接續工作
 
-- **T015 · not_started · RQ1;RQ2 · E2 · D04**　同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。
+- **T015 · in_progress · RQ1;RQ2 · E2 · D04**　同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T015 · in_progress　同 K/candidates/constraints/solver 下 A0/A1/A2 三套凍結位置與 manifest（含 solver status/gap）。
 
 ## 最近異動
 
+- EVT-000064 · T015 · in_progress · Supervisor　E2 RQ1/2: freeze first HiGHS optimum per model, audit alternate optima without substitution.
 - EVT-000063 · G3 · accepted · Supervisor　self-review: EPSG:3826 distances, time conversions, 20 network checks, 135 E1 cells and synthetic B3 verification. Pilot only. A0 ceiling, no field validation.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
 - EVT-000062 · G3 · in_review · Supervisor　Model verification for two-district pilot only.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
 - EVT-000061 · G3 · in_progress · Supervisor　T010 to T014 accepted. Check E1 report and synthetic tests.
 - EVT-000060 · T014 · accepted · Supervisor　self-review: 12 synthetic B3 cases vs enumeration plus alternate solution, zero K and invalid budget tests. Not E2.　EV-0027
-- EVT-000059 · T014 · in_review · Supervisor　P2 review RUN-20261227-016　EV-0027
 
 ## 最新跑次與證據
 
