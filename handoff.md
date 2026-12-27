@@ -3,17 +3,17 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:48:11Z
+更新時間（UTC） 2026-12-27T09:50:12Z
 
-**NOT READY** · 完整性 PASS · 必要工單 16/26（加權 64.8%） · 必要作品 0/5 · 關卡 4/7
+**NOT READY** · 完整性 PASS · 必要工單 17/26（加權 67.6%） · 必要作品 0/5 · 關卡 4/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017
 
 已通過關卡　G0、G1、G2、G3
 
 ## 接續工作
 
-- **T017 · not_started · RQ3 · E3 · D04**　固定 plan hashes、預留壓力情境版本、同候選/分母/指標與不重新調參協定。
+- **T018 · not_started · RQ3 · E3 · D04**　真實資料基礎固定選址×替代情境評估，oracle、最差/平均/範圍、group coverage、regret 及失敗跑次。
 
 ## 進行中、阻塞與待處理審核
 
@@ -21,20 +21,20 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
+- EVT-000072 · T017 · accepted · Supervisor　self-review: three unchanged primary plan hashes, 282 common candidates, six RC1 scenarios, common weights and no retuning.　EV-0038
+- EVT-000071 · T017 · in_review · Supervisor　Check G1 heldouts and E2 first-plan hashes.　EV-0038
+- EVT-000070 · T017 · in_progress · Supervisor　RQ3 E3 D04 preflight: lock three original plans and six held-out scenarios.
 - EVT-000069 · T016 · accepted · Supervisor　self-review: plan hashes unchanged, six unions and all 3697960 triples independently recomputed in code. Same-budget A2 regret, geographic substitution and equity reviewed. CR-006 supersedes RUN-023.　EV-0035;EV-0036;EV-0037
 - EVT-000068 · T016 · in_review · Supervisor　Review E2 common evaluation, all tied triples, Jaccard and equity. Use RUN-024 only.　EV-0035;EV-0036;EV-0037
-- EVT-000067 · T016 · in_progress · Supervisor　RQ1 RQ2 E2 D04. Score frozen plans on REF_A2 and enumerate all nominal optima without changing first plans.
-- EVT-000066 · T015 · accepted · Supervisor　self-review: recomputed exact unions for all six B3 results. Different selections tie in each nominal model. First plans locked.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
-- EVT-000065 · T015 · in_review · Supervisor　Check six immutable E2 plan files, input equivalence, bounds and ties.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
 
 ## 最新跑次與證據
 
 - RUN-20261227-024 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025;DS-20261227-026;DS-20261227-027;DS-20261227-006
 - RUN-20261227-023 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025;DS-20261227-026;DS-20261227-027;DS-20261227-006
 - RUN-20261227-022 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027
+- [EV-0038](configs/E3.json) · verified　E3 immutable plans, input hashes, six single factor scenarios and proxy rules
 - [EV-0037](docs/P3_E2_2026-12-27.md) · verified　E2 interpretation, limitations and results links
 - [EV-0036](results/runs/RUN-20261227-024/plans.png) · verified　E2 A2 common evaluation and tie audit
-- [EV-0035](results/runs/RUN-20261227-024/qa.json) · verified　E2 A2 common evaluation and tie audit
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->

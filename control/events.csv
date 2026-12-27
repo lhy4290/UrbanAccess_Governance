@@ -68,3 +68,6 @@ EVT-000066,2026-12-27T09:45:20Z,Supervisor,task,T015,in_review,accepted,self-rev
 EVT-000067,2026-12-27T09:45:21Z,Supervisor,task,T016,not_started,in_progress,RQ1 RQ2 E2 D04. Score frozen plans on REF_A2 and enumerate all nominal optima without changing first plans.,
 EVT-000068,2026-12-27T09:47:40Z,Supervisor,task,T016,in_progress,in_review,"Review E2 common evaluation, all tied triples, Jaccard and equity. Use RUN-024 only.",EV-0035;EV-0036;EV-0037
 EVT-000069,2026-12-27T09:48:02Z,Supervisor,task,T016,in_review,accepted,"self-review: plan hashes unchanged, six unions and all 3697960 triples independently recomputed in code. Same-budget A2 regret, geographic substitution and equity reviewed. CR-006 supersedes RUN-023.",EV-0035;EV-0036;EV-0037
+EVT-000070,2026-12-27T09:49:49Z,Supervisor,task,T017,not_started,in_progress,RQ3 E3 D04 preflight: lock three original plans and six held-out scenarios.,
+EVT-000071,2026-12-27T09:50:10Z,Supervisor,task,T017,in_progress,in_review,Check G1 heldouts and E2 first-plan hashes.,EV-0038
+EVT-000072,2026-12-27T09:50:12Z,Supervisor,task,T017,in_review,accepted,"self-review: three unchanged primary plan hashes, 282 common candidates, six RC1 scenarios, common weights and no retuning.",EV-0038
