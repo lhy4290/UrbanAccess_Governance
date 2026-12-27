@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:16:18Z
+更新時間（UTC） 2026-12-27T15:16:42Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -22,29 +22,32 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T035 · in_review　3D 城市導覽及中文儀表板
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
+- EVT-000146 · T035 · accepted · Supervisor (self-review)　Self-review only. Offline desktop and emulated touch checks passed with linked E1-E3 results and illustrative height disclosures.　EV-0060;EV-0061;EV-0062
 - EVT-000145 · T035 · in_review · Supervisor　Review offline 3D visuals, tests and CSV provenance　EV-0060;EV-0061;EV-0062
 - EVT-000144 · T035 · in_progress · Supervisor　User requested a separate local 3D city dashboard. Preserve accepted D05 and all research inputs.
 - EVT-000143 · G6 · accepted · Iris　Iris explicitly approved G6 for local portfolio readiness only. No publication or submission.　EV-0058;EV-0059
 - EVT-000142 · G6 · in_review · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
-- EVT-000141 · G6 · in_progress · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0062](docs/T035_city.md) · draft　Display sources and offline QA
-- [EV-0061](portfolio/City3D.png) · draft　Daan camera preview
-- [EV-0060](portfolio/City3D.html) · draft　Local D05 supplement with illustrative heights
+- [EV-0062](docs/T035_city.md) · verified　Display sources and offline QA
+- [EV-0061](portfolio/City3D.png) · verified　Daan camera preview
+- [EV-0060](portfolio/City3D.html) · verified　Local D05 supplement with illustrative heights
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · T035 本地城市展示
+新增 [3D 城市頁](portfolio/City3D.html)、[預覽](portfolio/City3D.png) 與 [重建和驗收](docs/T035_city.md)，CR-007、EV-0060–0062。以 python -X utf8 tools/check_city.py 重測。僅增加視覺展示，未替換 D05 或 EV-0059，G6 限本地。建築高度示意，視角不改統計分母，未做實體手機驗證。
 
 ### 2026-12-27 · G6 已由 Iris 核准，限本地就緒
 
