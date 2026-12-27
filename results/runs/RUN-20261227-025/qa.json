@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "residential": 3846,
+    "apartments": 4091,
+    "dormitory": 59,
+    "house": 102,
+    "terrace": 12,
+    "invalid_in_bbox": 1,
+    "bungalow": 7
+  },
+  "fallback": [],
+  "rows": 8117,
+  "unsnapped": 0,
+  "scale": 10000,
+  "totals": [
+    271482.0,
+    116147.0
+  ]
+}

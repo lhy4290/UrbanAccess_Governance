@@ -1,0 +1,1 @@
+{'counts': Counter({'apartments': 4091, 'residential': 3846, 'house': 102, 'dormitory': 59, 'terrace': 12, 'bungalow': 7, 'invalid_in_bbox': 1}), 'fallback': [], 'rows': 8117, 'unsnapped': 0, 'scale': 10000, 'totals': [271482.0, 116147.0]}

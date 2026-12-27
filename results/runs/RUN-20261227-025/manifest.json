@@ -1,0 +1,19 @@
+{
+  "run_id": "RUN-20261227-025",
+  "inputs": {
+    "DS-20261227-005": "068a5486f92d8ddd89cbd2ccfcaa9825451f0170bd0b893fd06d38c5197e1e45",
+    "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-025/proxy.csv",
+      "sha256": "1a326e683a11df0b293d35eba8d947a2489023e1ae9ee100629909524219d7ca"
+    },
+    {
+      "path": "results/runs/RUN-20261227-025/qa.json",
+      "sha256": "2b839bb3efff4f9558a81fe4c79460057e2cda498082cbb314b2aa8d33e739e0"
+    }
+  ]
+}
