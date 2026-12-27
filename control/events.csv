@@ -153,3 +153,4 @@ EVT-000151,2026-12-27T15:39:27Z,Supervisor,task,T037,in_progress,in_review,Compa
 EVT-000152,2026-12-27T15:39:36Z,Supervisor (self-review),task,T037,in_review,accepted,"Self-review only. 89 representative points, selection persistence, local synthetic timings and unchanged payload checked.",EV-0067;EV-0068;EV-0069;EV-0070
 EVT-000153,2026-12-27T15:44:03Z,Supervisor,task,T038,not_started,in_progress,"Map-first local interface, preserve earlier editions",
 EVT-000154,2026-12-27T15:46:43Z,Supervisor,task,T038,in_progress,in_review,Offline Edge 159 interaction tests and payload parity passed,EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
+EVT-000155,2026-12-27T15:46:45Z,Supervisor (self-review),task,T038,in_review,accepted,"Self-review. Pan, rotation, fine zoom to 24x, panes and unchanged data verified. Mobile emulated only.",EV-0071;EV-0072;EV-0073;EV-0074;EV-0075

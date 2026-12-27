@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T15:46:43Z
+更新時間（UTC） 2026-12-27T15:46:55Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -22,29 +22,32 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- T038 · in_review　全幅黑底城市圖、螢光選取及平移縮放
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
+- EVT-000155 · T038 · accepted · Supervisor (self-review)　Self-review. Pan, rotation, fine zoom to 24x, panes and unchanged data verified. Mobile emulated only.　EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
 - EVT-000154 · T038 · in_review · Supervisor　Offline Edge 159 interaction tests and payload parity passed　EV-0071;EV-0072;EV-0073;EV-0074;EV-0075
 - EVT-000153 · T038 · in_progress · Supervisor　Map-first local interface, preserve earlier editions
 - EVT-000152 · T037 · accepted · Supervisor (self-review)　Self-review only. 89 representative points, selection persistence, local synthetic timings and unchanged payload checked.　EV-0067;EV-0068;EV-0069;EV-0070
 - EVT-000151 · T037 · in_review · Supervisor　Compare cached navigation with reader version and review both selections.　EV-0067;EV-0068;EV-0069;EV-0070
-- EVT-000150 · T037 · in_progress · Supervisor　Optimize navigation and village selection in a local D05 supplement
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
-- [EV-0075](tools/check_atlas.py) · draft　Offline Edge 159.0.4402.78, widths 1440 and 390 passed
-- [EV-0074](portfolio/Atlas-mobile.png) · draft　Touch viewport
-- [EV-0073](portfolio/Atlas-detail.png) · draft　Selected village and data pane
+- [EV-0075](tools/check_atlas.py) · verified　Offline Edge 159.0.4402.78, widths 1440 and 390 passed
+- [EV-0074](portfolio/Atlas-mobile.png) · verified　Touch viewport
+- [EV-0073](portfolio/Atlas-detail.png) · verified　Selected village and data pane
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · T038 全幅城市地圖
+最新入口 [Atlas.html](portfolio/Atlas.html)。CR-010、EV-0071–0075。預設平移，Shift 拖曳或按平移切換旋轉，滾輪跟隨游標，0.4–24 倍，數據與設定按鈕開關窗格。python -X utf8 tools/check_atlas.py 驗證資料全等、離線雙視窗及模擬觸控。僅本地自審，未在實體手機測試，舊版與原 ZIP 均保留。
 
 ### 2026-12-27 · T037 互動地圖
 最新入口 [Map.html](portfolio/Map.html)。CR-009、EV-0067–0070。T036 的 index.html 與 G6 封存檔保持原樣。拖動採簡化建物，停止後恢復細節。選里後自動放大、外圍壓暗、最上層描邊及標名。重測用 python tools/check_map.py 與 python tools/check_motion.py。離線模擬結果見 docs/T037_motion.txt，實機體驗仍待確認。
