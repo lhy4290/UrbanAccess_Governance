@@ -1,0 +1,28 @@
+{
+  "demand": 89,
+  "unreachable": [
+    "63000070019"
+  ],
+  "population": [
+    271482,
+    116147
+  ],
+  "grid": {
+    "too_far": 16,
+    "eligible": 282,
+    "existing": 2
+  },
+  "facilities": {
+    "pilot": {
+      "included": 93,
+      "no_coord": 2
+    },
+    "other_taipei": {
+      "included": 167,
+      "outside_buffer": 91,
+      "unreachable": 1,
+      "no_coord": 25
+    }
+  },
+  "cross_border": "Taipei coordinates only. Missing New Taipei locations. Outside pilot S003 offsets 3501174593 and 3401171107 uncertain, retained as registered."
+}

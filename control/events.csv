@@ -36,3 +36,5 @@ EVT-000034,2026-12-27T09:26:57Z,Supervisor,task,T006,blocked,in_progress,"DEC-00
 EVT-000035,2026-12-27T09:28:28Z,Supervisor,task,T006,in_progress,in_review,"CR005 93/95 location proxies, two multi-address unresolved",EV-0018
 EVT-000036,2026-12-27T09:28:51Z,Supervisor,task,T006,in_review,accepted,"self-review: 93/95 pilot geocodes, two unresolved retained. S006 fixes verified. Not field entrances. Cross-border incomplete.",EV-0018
 EVT-000037,2026-12-27T09:28:52Z,Supervisor,task,T008,not_started,in_progress,Prerequisites accepted. E0 audit under G1.,
+EVT-000038,2026-12-27T09:29:30Z,Supervisor,task,T008,in_progress,in_review,Verify common IDs and conservation,EV-0019
+EVT-000039,2026-12-27T09:29:31Z,Supervisor,task,T008,in_review,accepted,"self-review: Verified per-village weights, 282 unit cost candidates, exclusions and common boundary. Missing cross-city services retained as limitation.",EV-0019

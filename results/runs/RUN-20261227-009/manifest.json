@@ -1,0 +1,30 @@
+{
+  "run_id": "RUN-20261227-009",
+  "inputs": {
+    "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600",
+    "DS-20261227-018": "016dce7a87cbaaf38ee3ef49eabb45924164538869e19337865c92e7412b1c4c",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-009/candidates.csv",
+      "sha256": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be"
+    },
+    {
+      "path": "results/runs/RUN-20261227-009/demand.csv",
+      "sha256": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a"
+    },
+    {
+      "path": "results/runs/RUN-20261227-009/existing.csv",
+      "sha256": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f"
+    },
+    {
+      "path": "results/runs/RUN-20261227-009/grid.csv",
+      "sha256": "8aeee0924b782c5d0413697b4fdb28511c821d3229f1176d95ff945b745db2a3"
+    },
+    {
+      "path": "results/runs/RUN-20261227-009/qa.json",
+      "sha256": "8ac927bbfda6a41a72f9d03cfad569da6762d2f0ec38862d585cd72be86dc163"
+    }
+  ]
+}
