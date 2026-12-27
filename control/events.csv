@@ -20,3 +20,6 @@ EVT-000018,2026-12-27T09:12:34Z,Supervisor,task,T004,in_review,accepted,"self-re
 EVT-000019,2026-12-27T09:12:34Z,Supervisor,gate,G1,not_started,in_progress,T002-T004 accepted. Assemble RC1 for Iris.,
 EVT-000020,2026-12-27T09:12:34Z,Supervisor,gate,G1,in_progress,in_review,Submitted to Iris for explicit G1 decision. No E0 before acceptance.,EV-0004;EV-0005;EV-0006;EV-0008;EV-0009;EV-0010
 EVT-000021,2026-12-27T09:14:46Z,Iris,gate,G1,in_review,accepted,Iris explicitly approved G1 RC1 and authorized P1 T005-T009 E0 in this conversation. RC1 EV-0009 and versions EV-0008.,EV-0004;EV-0005;EV-0006;EV-0008;EV-0009;EV-0010
+EVT-000022,2026-12-27T09:14:57Z,Supervisor,task,T005,not_started,in_progress,G1 approved. Register immutable inputs and verify E0.,
+EVT-000023,2026-12-27T09:14:57Z,Supervisor,task,T006,not_started,in_progress,G1 approved. Register immutable inputs and verify E0.,
+EVT-000024,2026-12-27T09:14:57Z,Supervisor,task,T007,not_started,in_progress,G1 approved. Register immutable inputs and verify E0.,
