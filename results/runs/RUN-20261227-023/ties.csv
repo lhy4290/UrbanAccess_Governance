@@ -1,0 +1,4 @@
+model,optimal_triples,min_ref_gain,max_ref_gain,also_ref_optimal
+A0,3697960,0,16524,8
+A1,39249,8038,16524,8
+A2,8,16524,16524,8

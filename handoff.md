@@ -3,43 +3,49 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:45:21Z
+更新時間（UTC） 2026-12-27T09:48:11Z
 
-**NOT READY** · 完整性 PASS · 必要工單 15/26（加權 60.0%） · 必要作品 0/5 · 關卡 4/7
+**NOT READY** · 完整性 PASS · 必要工單 16/26（加權 64.8%） · 必要作品 0/5 · 關卡 4/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016
 
 已通過關卡　G0、G1、G2、G3
 
 ## 接續工作
 
-- **T016 · in_progress · RQ1;RQ2 · E2 · D04**　共同參考情境逐方案比較：Jaccard、地理替代、群體覆蓋、同情境 oracle 及 coverage regret。
+- **T017 · not_started · RQ3 · E3 · D04**　固定 plan hashes、預留壓力情境版本、同候選/分母/指標與不重新調參協定。
 
 ## 進行中、阻塞與待處理審核
 
-- T016 · in_progress　共同參考情境逐方案比較
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
+- EVT-000069 · T016 · accepted · Supervisor　self-review: plan hashes unchanged, six unions and all 3697960 triples independently recomputed in code. Same-budget A2 regret, geographic substitution and equity reviewed. CR-006 supersedes RUN-023.　EV-0035;EV-0036;EV-0037
+- EVT-000068 · T016 · in_review · Supervisor　Review E2 common evaluation, all tied triples, Jaccard and equity. Use RUN-024 only.　EV-0035;EV-0036;EV-0037
 - EVT-000067 · T016 · in_progress · Supervisor　RQ1 RQ2 E2 D04. Score frozen plans on REF_A2 and enumerate all nominal optima without changing first plans.
 - EVT-000066 · T015 · accepted · Supervisor　self-review: recomputed exact unions for all six B3 results. Different selections tie in each nominal model. First plans locked.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
 - EVT-000065 · T015 · in_review · Supervisor　Check six immutable E2 plan files, input equivalence, bounds and ties.　EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034
-- EVT-000064 · T015 · in_progress · Supervisor　E2 RQ1/2: freeze first HiGHS optimum per model, audit alternate optima without substitution.
-- EVT-000063 · G3 · accepted · Supervisor　self-review: EPSG:3826 distances, time conversions, 20 network checks, 135 E1 cells and synthetic B3 verification. Pilot only. A0 ceiling, no field validation.　EV-0023;EV-0024;EV-0025;EV-0026;EV-0027;EV-0028
 
 ## 最新跑次與證據
 
+- RUN-20261227-024 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025;DS-20261227-026;DS-20261227-027;DS-20261227-006
+- RUN-20261227-023 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025;DS-20261227-026;DS-20261227-027;DS-20261227-006
 - RUN-20261227-022 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027
-- RUN-20261227-021 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-026
-- RUN-20261227-020 · E2 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025
-- [EV-0034](results/runs/RUN-20261227-022/plan.json) · verified　E2 B3 A2 alternate frozen plan
-- [EV-0033](results/runs/RUN-20261227-021/plan.json) · verified　E2 B3 A1 alternate frozen plan
-- [EV-0032](results/runs/RUN-20261227-020/plan.json) · verified　E2 B3 A0 alternate frozen plan
+- [EV-0037](docs/P3_E2_2026-12-27.md) · verified　E2 interpretation, limitations and results links
+- [EV-0036](results/runs/RUN-20261227-024/plans.png) · verified　E2 A2 common evaluation and tie audit
+- [EV-0035](results/runs/RUN-20261227-024/qa.json) · verified　E2 A2 common evaluation and tie audit
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · P3 交給 P4
+
+先讀 [E2 報告](docs/P3_E2_2026-12-27.md)。T017 須核對 [首解及雜湊](results/runs/RUN-20261227-024/plan.json)，固定 PLAN-20261227-017、018、019。020–022 僅供同分檢查，不得用參考或壓力結果換解。正式比較為 RUN-20261227-024、DS-20261227-030–034、EV-0035–0037。CR-006 保留 023 但停用其 B0 遺憾欄。8 組三模型共同最優，不能將首解差距解讀成必然損失。
+
+先鎖 configs/P1.json 的六項保留情境及共同分母，再建立 E3 跑次登錄。住宅建物代理需核對原 PBF 和逐里人口守恆。每個情境另求同條件 oracle，固定計畫不得重選。G4 仍待 T017–T019。
 
 ### 2026-12-27 · P2 交給 P3
 

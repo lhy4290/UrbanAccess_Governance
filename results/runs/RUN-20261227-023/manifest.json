@@ -1,0 +1,49 @@
+{
+  "run_id": "RUN-20261227-023",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-025": "c01b82d88ca8cf6a3c2a2eb56a90fdc48b7babcb83a39c26a85dea4cbe4b92a5",
+    "DS-20261227-026": "2fb55d9a9dbec5aebf483e956a273c29c0f378666bf6bbf079e31eec62632095",
+    "DS-20261227-027": "cee2cc197f14aea9c9668f990caf752718f5609791263bee4427978377a82e33",
+    "DS-20261227-006": "8dc19a1b4499c9523ad5f32b1ce56aa241088250585abbdd43907460e603f600"
+  },
+  "plans": {
+    "RUN-20261227-017": "5b054fcfd9cf72f9d7226246171c99e272aa1b0b3f7baf43c2ffb297b32807b9",
+    "RUN-20261227-018": "f7b095ae1a02c02a04dcecbd33fb302001685b527a08d167f2c4a3ab28b4e266",
+    "RUN-20261227-019": "14390fed8a74670639833715d408c2b27568393c76ec353bfdaa75337613cc57",
+    "RUN-20261227-020": "8a03704ce72c09f06ae893ff2a03b5e436d3f155fe8d1c5bfe081c99f576f996",
+    "RUN-20261227-021": "0191eaa8ee883606ec7735fd54ff2186c9fdc16d0f1f26dd9b061c1a3cfe44b7",
+    "RUN-20261227-022": "4015c8b4d3d365cb6f149d7ade2956244c1ddb473c68253e3299cf561dda7b96"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-023/all_triples.csv",
+      "sha256": "adb99d256e5048e247219ec781259f071c7a10df451ae6c21f0c2daf33ade112"
+    },
+    {
+      "path": "results/runs/RUN-20261227-023/distance.csv",
+      "sha256": "799fd4456fbb7c15b2355ed93a52fbecfb395469b6c9e7825c15e8f7b45ab3fd"
+    },
+    {
+      "path": "results/runs/RUN-20261227-023/groups.csv",
+      "sha256": "e7c46023375ddd24143b5a69e1efc3b2803be3668bce7863724201698c2108dd"
+    },
+    {
+      "path": "results/runs/RUN-20261227-023/plan.json",
+      "sha256": "5e2620fe6aa06af0b7444a7c1bbc98b0b6f88413122b4bb971e6795f7b5e1103"
+    },
+    {
+      "path": "results/runs/RUN-20261227-023/qa.json",
+      "sha256": "d7e48c0fdac79291eaae3ccabdf2e9bdc21cd04770969f125aaee28030b0a4d5"
+    },
+    {
+      "path": "results/runs/RUN-20261227-023/scores.csv",
+      "sha256": "314df3f464d1f7be5096646010475655397d6396ecd8e6badf3de11e5de74f91"
+    },
+    {
+      "path": "results/runs/RUN-20261227-023/ties.csv",
+      "sha256": "58b21d40dca4eea092680de8e67ee3acc86c39e3119beab2ca34c559cdd79879"
+    }
+  ]
+}

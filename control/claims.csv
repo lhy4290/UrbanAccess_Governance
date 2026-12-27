@@ -18,3 +18,6 @@ CL-016,A1 48327 對中 1434 對不可達，含候選位置,quantitative,EV-0024,
 CL-017,15 分鐘現況 A0/A1/A2 覆蓋 387629、362881、352865 人，65+ 116147、109017、99001，路網不可達 9983 人,quantitative,EV-0026,RUN-20261227-015,兩區試點，混合時點及情境推估,verified,Supervisor (self-review),2026-12-27T09:40:30+00:00
 CL-018,15 分鐘 A1 至 A2 高齡覆蓋減少 10016 人，8.62 個百分點,quantitative,EV-0026,RUN-20261227-015,情境差異，非因果,verified,Supervisor (self-review),2026-12-27T09:42:11+00:00
 CL-019,三模型首解與排除首解後的替代解均為零 gap，各模型內覆蓋人數相同。,quantitative,EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034,RUN-20261227-017;RUN-20261227-018;RUN-20261227-019;RUN-20261227-020;RUN-20261227-021;RUN-20261227-022,名義目標，同分不保證跨情境等效,verified,Supervisor (self-review),2026-12-27T09:45:19+00:00
+CL-020,REF_A2 首解覆蓋為 354792、364827、369389，A1 差 4562 人均屬 65+。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
+CL-021,A0、A1、A2 各有 3697960、39249、8 組名義最優解，8 組共通。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
+CL-022,A1/A2 首解 Jaccard 0.2，匹配平均 927 m。A1 替代解總覆蓋增加 359 人但萬華 65+ 降至 76.31%。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
