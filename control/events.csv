@@ -53,3 +53,5 @@ EVT-000051,2026-12-27T09:39:19Z,Supervisor,task,T011,in_review,accepted,self-rev
 EVT-000052,2026-12-27T09:39:28Z,Supervisor,task,T012,not_started,in_progress,"RQ1 RQ2 E1 D04. Same graph, older speed 3.0 scenario.",
 EVT-000053,2026-12-27T09:39:32Z,Supervisor,task,T012,in_progress,in_review,P2 review RUN-20261227-014,EV-0025
 EVT-000054,2026-12-27T09:39:33Z,Supervisor,task,T012,in_review,accepted,"self-review: A2 same A1 distances and reachability, age denominators preserved. Scenario only.",EV-0025
+EVT-000055,2026-12-27T09:39:34Z,Supervisor,task,T013,not_started,in_progress,G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.,
+EVT-000056,2026-12-27T09:39:35Z,Supervisor,task,T014,not_started,in_progress,G2 accepted. RQ1/2 D04 E1 measurement and D03 B3 synthetic verification.,
