@@ -5,3 +5,8 @@ EVT-000003,2026-12-27T08:56:12Z,Supervisor,task,T001,in_review,accepted,"self-re
 EVT-000004,2026-12-27T08:56:12Z,Supervisor,gate,G0,not_started,in_progress,Check T001 and owner confirmation,
 EVT-000005,2026-12-27T08:56:12Z,Supervisor,gate,G0,in_progress,in_review,Review v2.0 snapshot and owner record against G0,EV-0001;EV-0002;EV-0003
 EVT-000006,2026-12-27T08:56:13Z,Supervisor,gate,G0,in_review,accepted,"self-review only. T001 accepted, archived v2.0 matches, Iris confirmed roles and official TBD. G1 remains on hold.",EV-0001;EV-0002;EV-0003
+EVT-000007,2026-12-27T09:04:06Z,Supervisor,task,T002,not_started,in_progress,G0 passed. Screen literature and audit source metadata under P0.,
+EVT-000008,2026-12-27T09:04:06Z,Supervisor,task,T003,not_started,in_progress,G0 passed. Screen literature and audit source metadata under P0.,
+EVT-000009,2026-12-27T09:06:11Z,Supervisor,task,T002,in_progress,in_review,Review literature screening CL-001 to CL-007 and catalog audit S001 to S005. No dataset acceptance.,EV-0004
+EVT-000010,2026-12-27T09:06:11Z,Supervisor,task,T003,in_progress,in_review,Review literature screening CL-001 to CL-007 and catalog audit S001 to S005. No dataset acceptance.,EV-0005
+EVT-000011,2026-12-27T09:06:20Z,Supervisor,task,T002,in_review,accepted,"self-review: six DOI abstracts, queries, exclusions, direct regret precedent and provisional gap checked. Full-text review outstanding, claims draft.",EV-0004

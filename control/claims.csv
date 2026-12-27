@@ -1,1 +1,8 @@
 claim_id,claim_text,claim_type,evidence_ids,run_ids,limitations,status,reviewer,reviewed_at
+CL-001,Tang 2017 臺北高齡醫療，F2SFCA 以流量補充供需互動,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-002,Bruno 2024 跨城市服務可達時間差異與人口密度,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-003,Deng 2025 上海高齡與較年輕人口的設施可及性及多樣性,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-004,Lei 2026 香港出行調查分四個年齡層檢視步行及時間門檻,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-005,Wang 2026 比較平均時間最小化與多門檻人口覆蓋最大化對空間公平的影響,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-006,Wan 2024 成都綜合醫院配置，等時圈、效率與公平,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,
+CL-007,MMCLPSU 以情境最佳與方案覆蓋人口之差衡量遺憾,literature,EV-0004,,摘要或正文片段，未完成全文驗證,draft,,

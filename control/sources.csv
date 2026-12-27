@@ -1,6 +1,6 @@
 source_id,title,url,provider,kind,license,status,checked_at,notes
-S001,臺北市各里人口數按年齡分,https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3,臺北市政府,population,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
-S002,村里界圖,https://data.gov.tw/dataset/7438,國土測繪中心,boundary,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
-S003,臺北市公私立醫療院所,https://data.taipei/dataset/detail?id=ffdd5753-30db-4c38-b65f-b77892773d60,臺北市政府,facility,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
-S004,健保特約醫事機構－診所,https://data.gov.tw/dataset/39283,中央健康保險署,facility,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
-S005,OpenStreetMap,https://www.openstreetmap.org/,OpenStreetMap contributors,network,,candidate,,基準提案候選來源，尚未下載及確認授權相容性
+S001,臺北市各里人口數按年齡分,https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3,臺北市政府民政局,population,政府資料開放授權條款-第1版,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。月別單歲 CSV
+S002,村里界圖,https://data.gov.tw/dataset/7438,國土測繪中心,boundary,政府資料開放授權條款-第1版,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。TWD97 SHP
+S003,臺北市公私立醫療院所,https://data.taipei/dataset/detail?id=ffdd5753-30db-4c38-b65f-b77892773d60,臺北市政府衛生局,facility,政府資料開放授權條款-第1版,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。診所 CSV 2025-06-27
+S004,健保特約醫事機構－診所,https://data.gov.tw/dataset/39283,中央健康保險署,facility,政府資料開放授權條款-第1版,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。CSV 2026-12-27
+S005,OpenStreetMap,https://www.openstreetmap.org/,OpenStreetMap contributors,network,ODbL 1.0,verified,2026-12-27T09:06:11+00:00,EV-0005 目錄核對，未下載或通過資料 QA。Geofabrik Taiwan PBF
