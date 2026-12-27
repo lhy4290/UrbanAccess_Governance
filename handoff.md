@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:39:19Z
+更新時間（UTC） 2026-12-27T09:39:29Z
 
 **NOT READY** · 完整性 PASS · 必要工單 11/26（加權 42.9%） · 必要作品 0/5 · 關卡 3/7
 
@@ -13,19 +13,19 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 接續工作
 
-- **T012 · not_started · RQ1;RQ2 · E1 · D04**　A2 同路網 4.8/3.0 scenario，非實測；不同速度與群體 denominator 驗證。
+- **T012 · in_progress · RQ1;RQ2 · E1 · D04**　A2 同路網 4.8/3.0 scenario，非實測；不同速度與群體 denominator 驗證。
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T012 · in_progress　A2 同路網 4.8/3.0 scenario
 
 ## 最近異動
 
+- EVT-000052 · T012 · in_progress · Supervisor　RQ1 RQ2 E1 D04. Same graph, older speed 3.0 scenario.
 - EVT-000051 · T011 · accepted · Supervisor　self-review: 20 E0 paths match with both connectors. 1434 unreachable pairs retained. DEC-007.　EV-0024
 - EVT-000050 · T011 · in_review · Supervisor　P2 review RUN-20261227-013　EV-0024
 - EVT-000049 · T010 · accepted · Supervisor　self-review: EPSG3826 original points, direct distances checked, 1200 m inclusive and 1201 m excluded.　EV-0023
 - EVT-000048 · T010 · in_review · Supervisor　P2 review RUN-20261227-012　EV-0023
-- EVT-000047 · T011 · in_progress · Supervisor　G2 accepted. Build common E1 travel matrices under RC1.
 
 ## 最新跑次與證據
 

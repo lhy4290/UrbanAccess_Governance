@@ -50,3 +50,4 @@ EVT-000048,2026-12-27T09:39:13Z,Supervisor,task,T010,in_progress,in_review,P2 re
 EVT-000049,2026-12-27T09:39:15Z,Supervisor,task,T010,in_review,accepted,"self-review: EPSG3826 original points, direct distances checked, 1200 m inclusive and 1201 m excluded.",EV-0023
 EVT-000050,2026-12-27T09:39:17Z,Supervisor,task,T011,in_progress,in_review,P2 review RUN-20261227-013,EV-0024
 EVT-000051,2026-12-27T09:39:19Z,Supervisor,task,T011,in_review,accepted,self-review: 20 E0 paths match with both connectors. 1434 unreachable pairs retained. DEC-007.,EV-0024
+EVT-000052,2026-12-27T09:39:28Z,Supervisor,task,T012,not_started,in_progress,"RQ1 RQ2 E1 D04. Same graph, older speed 3.0 scenario.",
