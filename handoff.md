@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T09:36:47Z
+更新時間（UTC） 2026-12-27T09:37:54Z
 
 **NOT READY** · 完整性 PASS · 必要工單 9/26（加權 36.2%） · 必要作品 0/5 · 關卡 3/7
 
@@ -13,20 +13,21 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 接續工作
 
-- **T010 · not_started · RQ1 · E1 · D04**　A0 直線距離矩陣，單位/邊界/15min、toy test，保留配置。
-- **T011 · not_started · RQ1 · E1 · D04**　A1 步行路網矩陣，4.8km/h、最短路徑/不可達處理、同 origin/POI。
+- **T010 · in_progress · RQ1 · E1 · D04**　A0 直線距離矩陣，單位/邊界/15min、toy test，保留配置。
+- **T011 · in_progress · RQ1 · E1 · D04**　A1 步行路網矩陣，4.8km/h、最短路徑/不可達處理、同 origin/POI。
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- T010 · in_progress　A0 直線距離矩陣
+- T011 · in_progress　A1 步行路網矩陣
 
 ## 最近異動
 
+- EVT-000047 · T011 · in_progress · Supervisor　G2 accepted. Build common E1 travel matrices under RC1.
+- EVT-000046 · T010 · in_progress · Supervisor　G2 accepted. Build common E1 travel matrices under RC1.
 - EVT-000045 · G2 · accepted · Supervisor　self-review only. Pilot meets registered QA thresholds. No field validation, no city expansion. Cross-border missing sites and external coordinate conflicts remain disclosed.　EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
 - EVT-000044 · G2 · in_review · Supervisor　Review location threshold, topology, weights, source lineage and exceptions.　EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
 - EVT-000043 · G2 · in_progress · Supervisor　T005-T009 accepted. Pilot only.
-- EVT-000042 · T009 · accepted · Supervisor　self-review: 89 villages, 93/95 position proxies, population conserved, 20 pair audits and 4 synthetic checks. Limitations in EV-0022. No field walk.　EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
-- EVT-000041 · T009 · in_review · Supervisor　Review P1 QA, route checks and separate synthetic verification.　EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
 
 ## 最新跑次與證據
 
