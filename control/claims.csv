@@ -14,3 +14,4 @@ CL-012,補核試點 90/95 有區內座標，兩筆分歧約 2210 m 及 482 m,qua
 CL-013,試點 93/95 筆有區內門牌或院所座標,quantitative,EV-0018,RUN-20261227-008,未實勘，跨區資料不完整,verified,Supervisor (self-review),2026-12-27T09:28:50+00:00
 CL-014,89 需求點，282 候選，試點 93 與區外 167 既有位置可吸附,quantitative,EV-0019,RUN-20261227-009,新北市服務缺失，未計算覆蓋,verified,Supervisor (self-review),2026-12-27T09:29:30+00:00
 CL-015,20 組目的抽樣路徑在同一張圖上兩種算法長度一致，包含一組橋段,quantitative,EV-0021,RUN-20261227-011,非實地驗證，無法排除圖資誤差,verified,Supervisor (self-review),2026-12-27T09:31:41+00:00
+CL-016,A1 48327 對中 1434 對不可達，含候選位置,quantitative,EV-0024,RUN-20261227-013,兩區試點，混合時點及情境推估,verified,Supervisor (self-review),2026-12-27T09:39:18+00:00
