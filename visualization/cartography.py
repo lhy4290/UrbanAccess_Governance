@@ -44,6 +44,9 @@ class Layers:
             lines=sh.linestrings(segments)
             self.roads.append((lines,sh.STRtree(lines)))
 def points(ax,pts,m,fc,ec,size=20,lw=.8,z=7):
+    a,b=ax.get_xlim();c,d=ax.get_ylim()
+    pad=(b-a)*(.5*size**.5+lw)/(ax.get_position().width*ax.figure.get_figwidth()*72)
+    pts=[(x,y) for x,y in pts if a+pad<x<b-pad and c+pad<y<d-pad]
     if len(pts):ax.scatter(*zip(*pts),marker=m,s=size,facecolor=fc,edgecolor=ec,linewidth=lw,zorder=z)
 def window(x,y,w,h):return x-w/2,x+w/2,y-h/2,y+h/2
 class Page:
@@ -96,6 +99,7 @@ class Page:
                 ax.text(u,v,name,ha='center',va='center',fontsize=9*self.unit,fontweight='bold',color=ink,zorder=9,bbox=dict(fc=paper,ec='none',pad=1))
         length=1000 if not limits else 250
         X=a+11/k;Y=c+12/k
+        ax.add_patch(Rectangle((X-6/k,Y-8/k),length+12/k,27/k,fc=paper,ec="none",zorder=12))
         ax.plot([X,X+length],[Y,Y],lw=2,color=ink,marker='|',ms=6,zorder=13)
         ax.text(X+length/2,Y+5/k,'1 km' if length==1000 else '250 m',ha='center',fontsize=9*self.unit,color=ink,zorder=13,bbox=dict(fc=paper,ec='none',pad=.5))
         ax.text(b-13/k,d-8/k,'N',va='top',ha='center',fontsize=9*self.unit,color=ink,fontweight='bold',zorder=14)
@@ -105,5 +109,7 @@ class Page:
         path=folder/f'FIG-{self.n:02}'
         if self.wide:self.f.savefig(str(path)+'-preview.png',dpi=120)
         else:
-            for kind in ['pdf','svg','png']:self.f.savefig(path.with_suffix('.'+kind),dpi=C['dpi'])
+            for kind in ['pdf','svg','png']:
+                if kind=='png':self.f.set_size_inches(4961.01/300,3508.01/300)
+                self.f.savefig(path.with_suffix('.'+kind),dpi=C['dpi'])
         plt.close(self.f)
