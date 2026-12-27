@@ -137,3 +137,8 @@ EVT-000135,2026-12-27T14:13:23Z,Supervisor (self-review),gate,G5,not_started,in_
 EVT-000136,2026-12-27T14:13:24Z,Supervisor (self-review),gate,G5,in_progress,in_review,"Check five products, owner review D01, replay and claim audit",EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
 EVT-000137,2026-12-27T14:13:31Z,Supervisor (self-review),gate,G5,in_review,accepted,All five accepted including Iris D01 review. Clean clone and integrity pass,EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
 EVT-000138,2026-12-27T14:13:32Z,Supervisor (self-review),task,T026,not_started,in_progress,Inventory and local ZIP verification only,EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
+EVT-000139,2026-12-27T14:14:19Z,Supervisor (self-review),task,T026,in_progress,in_review,All five accepted. Review archive and inventory,EV-0058;EV-0059
+EVT-000140,2026-12-27T14:14:21Z,Supervisor (self-review),task,T026,in_review,accepted,"463 archived files verified bytewise. Extracted audit, offline map, links and CRC passed",EV-0058;EV-0059
+EVT-000141,2026-12-27T14:14:22Z,Supervisor (self-review),gate,G6,not_started,in_progress,Iris decision required for internal portfolio readiness. No public release or submission,EV-0058;EV-0059
+EVT-000142,2026-12-27T14:14:23Z,Supervisor (self-review),gate,G6,in_progress,in_review,Iris decision required for internal portfolio readiness. No public release or submission,EV-0058;EV-0059
+EVT-000143,2026-12-27T14:14:45Z,Iris,gate,G6,in_review,accepted,Iris explicitly approved G6 for local portfolio readiness only. No publication or submission.,EV-0058;EV-0059

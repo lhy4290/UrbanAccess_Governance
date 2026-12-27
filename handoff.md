@@ -3,48 +3,52 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T14:13:32Z
+更新時間（UTC） 2026-12-27T14:15:06Z
 
-**NOT READY** · 完整性 PASS · 必要工單 25/26（加權 98.1%） · 必要作品 5/5 · 關卡 6/7
+**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026
 
-已通過關卡　G0、G1、G2、G3、G4、G5
+已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
 ## 接續工作
 
-- **T026 · in_progress · D01;D02;D03;D04;D05**　完成 final portfolio inventory、五項必要交付均 accepted、最終 QA/zip/提交準備；不代送。
 - **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
 - **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
 - **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
+- **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T026 · in_progress　完成 final portfolio inventory、五項必要交付均 accepted、最終 QA/zip/提交準備；不代送。
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
-- EVT-000138 · T026 · in_progress · Supervisor (self-review)　Inventory and local ZIP verification only　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
-- EVT-000137 · G5 · accepted · Supervisor (self-review)　All five accepted including Iris D01 review. Clean clone and integrity pass　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
-- EVT-000136 · G5 · in_review · Supervisor (self-review)　Check five products, owner review D01, replay and claim audit　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
-- EVT-000135 · G5 · in_progress · Supervisor (self-review)　Check five products, owner review D01, replay and claim audit　EV-0050;EV-0051;EV-0052;EV-0053;EV-0054;EV-0055;EV-0056;EV-0057
-- EVT-000134 · D03 · accepted · Supervisor (self-review)　Local repo and isolated QA checked. No public release　EV-0051;EV-0056;EV-0057
+- EVT-000143 · G6 · accepted · Iris　Iris explicitly approved G6 for local portfolio readiness only. No publication or submission.　EV-0058;EV-0059
+- EVT-000142 · G6 · in_review · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
+- EVT-000141 · G6 · in_progress · Supervisor (self-review)　Iris decision required for internal portfolio readiness. No public release or submission　EV-0058;EV-0059
+- EVT-000140 · T026 · accepted · Supervisor (self-review)　463 archived files verified bytewise. Extracted audit, offline map, links and CRC passed　EV-0058;EV-0059
+- EVT-000139 · T026 · in_review · Supervisor (self-review)　All five accepted. Review archive and inventory　EV-0058;EV-0059
 
 ## 最新跑次與證據
 
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
 - RUN-20261227-050 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
 - RUN-20261227-049 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020
+- [EV-0059](UrbanAccess-CSL-local.zip) · verified　Internal Git tree 177953c. 463 exact files. CRC, offline Edge and numerical audit passed after extraction
+- [EV-0058](INVENTORY.md) · verified　T026 five-product inventory
 - [EV-0057](README.md) · verified　Local repository entry and delivery links
-- [EV-0056](docs/T025_repository.md) · verified　D03 build guide. Local clone f385462 passed isolated audit and 20 tests
-- [EV-0055](docs/T024_audit.md) · verified　D04 experimental trace and cross-product review
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+### 2026-12-27 · G6 已由 Iris 核准，限本地就緒
+
+T026、G6 已驗收（EVT-000140、143）。必要工單 26/26、必要作品 5/5、關卡 7/7。validate、20 項單元測試與 tools/audit.py 通過。EV-0058 為 [交付清單](INVENTORY.md)，EV-0059 為 [內部 ZIP](UrbanAccess-CSL-local.zip)。ZIP 封存的是 177953c 的 463 個檔案，解壓測試通過。封存時尚未登錄本身及核准事件，查閱最新狀態請以本地根目錄為準。請保留原檔與 SHA-256，勿回寫 ZIP。無對外授權，D06–09 尚未驗收。接續可由 Iris 依展示腳本排練，確認 CSL 官方批次與期限後再決定外送內容與授權。
 
 ### 2026-12-27 · G5 已驗收，T026 封存
 
