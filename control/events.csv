@@ -10,3 +10,4 @@ EVT-000008,2026-12-27T09:04:06Z,Supervisor,task,T003,not_started,in_progress,G0 
 EVT-000009,2026-12-27T09:06:11Z,Supervisor,task,T002,in_progress,in_review,Review literature screening CL-001 to CL-007 and catalog audit S001 to S005. No dataset acceptance.,EV-0004
 EVT-000010,2026-12-27T09:06:11Z,Supervisor,task,T003,in_progress,in_review,Review literature screening CL-001 to CL-007 and catalog audit S001 to S005. No dataset acceptance.,EV-0005
 EVT-000011,2026-12-27T09:06:20Z,Supervisor,task,T002,in_review,accepted,"self-review: six DOI abstracts, queries, exclusions, direct regret precedent and provisional gap checked. Full-text review outstanding, claims draft.",EV-0004
+EVT-000012,2026-12-27T09:06:21Z,Supervisor,task,T003,in_review,accepted,"self-review: checked five catalogs, fields, dates, access and license labels. R002 temporal mismatch, G2 held. No real data tested.",EV-0005
