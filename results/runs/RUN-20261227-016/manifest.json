@@ -1,0 +1,10 @@
+{
+  "run_id": "RUN-20261227-016",
+  "inputs": {},
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-016/qa.json",
+      "sha256": "d3049cca5e0709d969eae138f393ea5ec3cc3228896bbc7197b796bf699f239a"
+    }
+  ]
+}

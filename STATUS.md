@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-27T09:40:32Z
+Generated: 2026-12-27T09:41:23Z
 
 **Portfolio readiness:** NOT READY · **Integrity:** PASS
 
-- Required WBS: 13/26 accepted · weighted 50.5%
+- Required WBS: 14/26 accepted · weighted 55.2%
 - Recommended WBS: 0/8 accepted · weighted 0.0%
 - Mandatory deliverables: 0/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 3/7 accepted
-- Source candidates: 0; dataset snapshots: 29; runs: 15; verified evidence: 25
+- Source candidates: 0; dataset snapshots: 29; runs: 16; verified evidence: 26
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -33,7 +33,7 @@ Generated: 2026-12-27T09:40:32Z
 - G6: Portfolio release — not_started
 
 ## Next eligible tasks
-- T014: MCLP 實作、小型手算/單元測試、union/預算/既有覆蓋/zero K、solver log。 (required)
+- None; check gates, blockers, or validation.
 
 ## Blockers
 - None recorded.
