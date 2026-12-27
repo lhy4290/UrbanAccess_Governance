@@ -170,3 +170,6 @@ EVT-000168,2026-12-27T16:08:34Z,Supervisor (self-review),task,T041,in_review,acc
 EVT-000169,2026-12-27T17:21:47Z,Supervisor (self-review),task,T042,not_started,in_progress,"Audit G6 evidence, missing layers and plan",
 EVT-000170,2026-12-27T17:22:09Z,Supervisor (self-review),task,T042,in_progress,in_review,Reviewed available core and missing extensions,EV-0088
 EVT-000171,2026-12-27T17:22:12Z,Supervisor (self-review),task,T042,in_review,accepted,Reviewed available core and missing extensions / self-review only,EV-0088
+EVT-000172,2026-12-27T17:22:14Z,Supervisor (self-review),task,T043,not_started,in_progress,Design shared style and four wireframes,
+EVT-000173,2026-12-27T17:22:35Z,Supervisor (self-review),task,T043,in_progress,in_review,Four wireframes and style UA-GIS-1.0,EV-0089
+EVT-000174,2026-12-27T17:22:38Z,Supervisor (self-review),task,T043,in_review,accepted,Four wireframes and style UA-GIS-1.0 / self-review only,EV-0089
