@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "options": [
+    {
+      "time_limit": 300.0,
+      "threads": 1,
+      "random_seed": 42,
+      "mip_abs_gap": 0.0,
+      "mip_rel_gap": 0.0
+    },
+    {
+      "time_limit": 300.0,
+      "threads": 1,
+      "random_seed": 42,
+      "mip_abs_gap": 0.0,
+      "mip_rel_gap": 0.0
+    },
+    {
+      "time_limit": 300.0,
+      "threads": 1,
+      "random_seed": 42,
+      "mip_abs_gap": 0.0,
+      "mip_rel_gap": 0.0
+    },
+    {
+      "time_limit": 300.0,
+      "threads": 1,
+      "random_seed": 42,
+      "mip_abs_gap": 0.0,
+      "mip_rel_gap": 0.0
+    }
+  ],
+  "results": [
+    [
+      0,
+      7,
+      7.0,
+      0.0
+    ],
+    [
+      1,
+      16,
+      16.0,
+      0.0
+    ],
+    [
+      2,
+      19,
+      19.0,
+      0.0
+    ],
+    [
+      3,
+      19,
+      19.0,
+      0.0
+    ]
+  ]
+}

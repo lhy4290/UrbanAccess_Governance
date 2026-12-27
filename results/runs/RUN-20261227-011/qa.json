@@ -1,0 +1,11 @@
+{
+  "pairs": 20,
+  "connected": 20,
+  "bridge_pairs": 1,
+  "disconnected_control": [
+    "11398678591",
+    "661022223"
+  ],
+  "unsnapped": "63000070019",
+  "method": "NetworkX path and coordinate sum vs scipy Dijkstra. Internal consistency only."
+}

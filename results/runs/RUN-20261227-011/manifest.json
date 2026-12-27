@@ -1,0 +1,23 @@
+{
+  "run_id": "RUN-20261227-011",
+  "inputs": {
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11",
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261227-011/paths.json",
+      "sha256": "ad9594f0ed8e193e95a3f21b7fa0a6837655083fb78f779e232290494c26aa33"
+    },
+    {
+      "path": "results/runs/RUN-20261227-011/qa.json",
+      "sha256": "5b42dff363843647f740225b0e1c6a7fd6b4868908bd0676e577f82c33ce0fdc"
+    },
+    {
+      "path": "results/runs/RUN-20261227-011/routes.csv",
+      "sha256": "28e30c59ffee8fb84b9895e0e0db16b147709b1d313e837eb1f3d2bd7d79e404"
+    }
+  ]
+}

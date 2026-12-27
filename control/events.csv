@@ -39,3 +39,5 @@ EVT-000037,2026-12-27T09:28:52Z,Supervisor,task,T008,not_started,in_progress,Pre
 EVT-000038,2026-12-27T09:29:30Z,Supervisor,task,T008,in_progress,in_review,Verify common IDs and conservation,EV-0019
 EVT-000039,2026-12-27T09:29:31Z,Supervisor,task,T008,in_review,accepted,"self-review: Verified per-village weights, 282 unit cost candidates, exclusions and common boundary. Missing cross-city services retained as limitation.",EV-0019
 EVT-000040,2026-12-27T09:29:32Z,Supervisor,task,T009,not_started,in_progress,Prerequisites accepted. E0 audit under G1.,
+EVT-000041,2026-12-27T09:31:23Z,Supervisor,task,T009,in_progress,in_review,"Review P1 QA, route checks and separate synthetic verification.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
+EVT-000042,2026-12-27T09:31:42Z,Supervisor,task,T009,in_review,accepted,"self-review: 89 villages, 93/95 position proxies, population conserved, 20 pair audits and 4 synthetic checks. Limitations in EV-0022. No field walk.",EV-0011;EV-0015;EV-0018;EV-0019;EV-0020;EV-0021;EV-0022
