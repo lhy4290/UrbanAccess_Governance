@@ -58,6 +58,16 @@ def validate(root,tables):
         return ids
     def pathcheck(n,i,pathval,digest,field):
         if not pathval or not digest: err(n,i,f'{field} path/hash missing');return None
+        if n=='evidence' and pathval.startswith('git/'):
+            if __package__:
+                from .history_blob import historical_bytes
+            else:
+                from history_blob import historical_bytes
+            try:
+                historical_bytes(root,pathval,digest)
+            except (OSError,ValueError) as e:
+                err(n,i,f'{field}: {e}: {pathval}')
+            return None
         p=Path(pathval)
         try:
             resolved=(root/p).resolve()

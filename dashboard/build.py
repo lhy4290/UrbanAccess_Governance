@@ -3,7 +3,8 @@ from pathlib import Path
 import csv,hashlib,json,sys
 src=Path('dashboard')
 out=Path(sys.argv[1] if len(sys.argv)>1 else 'portfolio/decision')
-v1=Path('portfolio/research')
+from tools.history_blob import historical_bytes
+v1=Path('git/1f80d03c5f9eaa7d578e87c72b93031807b4d7a1/portfolio/research')
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def records(n):return list(csv.DictReader(open('control/'+n+'.csv',encoding='utf8')))
 verified={Path(r['path']):r['sha256'] for r in records('evidence') if r['status']=='verified'}
@@ -13,10 +14,10 @@ def write(name,s):
     p.write_bytes(s.encode())
 def get(name):
     p=v1/name
-    assert sha(p)==verified[p]
-    return p.read_text(encoding='utf8')
+    return historical_bytes(Path.cwd(),p.as_posix(),verified[p]).decode('utf8').replace('\r\n','\n')
 out.mkdir(exist_ok=True,parents=True)
-assert out.resolve()!=v1.resolve()
+if out.resolve()==Path('portfolio/research').resolve():
+    raise ValueError('Retired output directory')
 for name in ('data.js','streets.js','atlas.css','labs.js','base.js'):write(name,get(name))
 data=json.loads(get('data.js')[8:-1])
 meta={}

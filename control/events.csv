@@ -229,3 +229,6 @@ EVT-000227,2026-12-28T14:22:11Z,Supervisor (self-review),task,T060,in_review,acc
 EVT-000228,2026-12-28T14:22:12Z,Supervisor (self-review),task,T061,not_started,in_progress,Perform S7 browser replay and self-review,
 EVT-000229,2026-12-28T14:24:41Z,Supervisor (self-review),task,T061,in_progress,in_review,D05 v2 supplement passed offline replay and source parity. CR017 design only,EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149
 EVT-000230,2026-12-28T14:24:43Z,Supervisor (self-review),task,T061,in_review,accepted,Self-review. D05 v2 supplement passed offline replay and source parity. CR017 design only,EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149
+EVT-000231,2026-12-28T14:33:28Z,Supervisor (self-review),task,T062,not_started,in_progress,Retire previous D05 releases while preserving evidence hashes and local edits,
+EVT-000232,2026-12-28T14:35:39Z,Supervisor (self-review),task,T062,in_progress,in_review,Retired legacy working copies. Historical hashes verified. Identical v2 rebuild and Edge replay passed,EV-0150;EV-0151;EV-0152;EV-0153
+EVT-000233,2026-12-28T14:35:41Z,Supervisor (self-review),task,T062,in_review,accepted,Self-review. Retired legacy working copies. Historical hashes verified. Identical v2 rebuild and Edge replay passed,EV-0150;EV-0151;EV-0152;EV-0153

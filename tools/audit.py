@@ -7,7 +7,13 @@ def rows(n,name):
 def plan(n):return json.loads((folder(n)/'plan.json').read_text())
 def eq(a,b):assert math.isclose(float(a),float(b),abs_tol=1e-7),(a,b)
 N=387629
-html=Path('portfolio/Dashboard.html').read_text(encoding='utf8')
+if __package__:
+    from .history_blob import historical_bytes
+else:
+    from history_blob import historical_bytes
+with open('control/evidence.csv',encoding='utf8') as f:
+    original=next(r for r in csv.DictReader(f) if r['evidence_id']=='EV-0053')
+html=historical_bytes(Path.cwd(),original['path'],original['sha256']).decode('utf8')
 d=json.JSONDecoder().raw_decode(html.split('const d=',1)[1])[0]
 for n,key in [(15,'coverage'),(15,'villages'),(24,'scores'),(24,'groups'),(24,'ties'),(24,'distance'),(32,'matrix')]:
     assert d[key]==rows(n,key)
