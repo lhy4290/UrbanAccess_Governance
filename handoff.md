@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-28T03:25:30Z
+更新時間（UTC） 2026-12-28T03:26:12Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -22,7 +22,7 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- CR-015 · approved　D05 研究平台
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
@@ -45,6 +45,8 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+2026-12-28 · CR-015 · D05 Interactive Research Platform v1.0 已自審驗收，EV-0113–0131。離線開啟 [研究平台](portfolio/research/index.html)，或完整解壓 [平台與展板](portfolio/UrbanAccess-Platform.zip) 後開啟 research/index.html。重建與測試見 research_web/README.md、W5.md。六頁、三種寬度、八份匯出、六個固定情境通過。R011 保留監控。非狀態備註的三筆未通過草稿留存 research_web/registry-qa.md，狀態事件截至 EVT-000206。既有 G6 僅限本地，未公開、未送件。替代解只有參考情境，E4/E5 尚未執行。下次請 Iris 試講 Decision Lab 及同分解限制，另依 WBS 選擇後續推薦項。保留 Clinics.html 原有本地修改。
 
 2026-12-28 · T053 · EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131 · D05 local supplement passed offline Edge and eight-file rebuild with verified archive. Local only. 
 

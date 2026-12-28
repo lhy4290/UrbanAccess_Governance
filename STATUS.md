@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-28T03:25:30Z
+Generated: 2026-12-28T03:26:12Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -17,7 +17,7 @@ Generated: 2026-12-28T03:25:30Z
 | D02 | Literature Comparison Matrix | required | accepted | EV-0050;EV-0004 |
 | D03 | Reproducible GitHub Repository | required | accepted | EV-0051;EV-0056;EV-0057 |
 | D04 | Experimental Evidence | required | accepted | EV-0026;EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034;EV-0035;EV-0036;EV-0039;EV-0040;EV-0041;EV-0042;EV-0043;EV-0044;EV-0045;EV-0046;EV-0047;EV-0048;EV-0055 |
-| D05 | Interactive Dashboard | required | accepted | EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046 |
+| D05 | Interactive Dashboard | required | accepted | EV-0053;EV-0054;EV-0055;EV-0026;EV-0035;EV-0046;EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131 |
 | D06 | Technical Research Report | recommended | not_started | — |
 | D07 | Research Poster | recommended | not_started | — |
 | D08 | Demo Video | recommended | not_started | — |
