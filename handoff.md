@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-28T03:16:37Z
+更新時間（UTC） 2026-12-28T03:18:52Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -19,7 +19,7 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
-- **T050 · not_started · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D05**　GIS 匯出與城市探索，對照 FIG-01–04、結構化資料、操作及限制
+- **T051 · not_started · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D05**　同步可及性與實驗圖表，對照 FIG-01–04、結構化資料、操作及限制
 
 ## 進行中、阻塞與待處理審核
 
@@ -27,25 +27,27 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
+- EVT-000197 · T050 · accepted · Supervisor (self-review)　Self-review. Checked point joins and Edge map selection zoom and district fit　EV-0115
+- EVT-000196 · T050 · in_review · Supervisor (self-review)　Checked point joins and Edge map selection zoom and district fit　EV-0115
+- EVT-000195 · T050 · in_progress · Supervisor (self-review)　Build GIS export and Urban Explorer
 - EVT-000194 · T049 · accepted · Supervisor (self-review)　Self-review. Six links and shell width checked in Edge at 1440 900 375 px　EV-0114
 - EVT-000193 · T049 · in_review · Supervisor (self-review)　Six links and shell width checked in Edge at 1440 900 375 px　EV-0114
-- EVT-000192 · T049 · in_progress · Supervisor (self-review)　Build responsive research shell
-- EVT-000191 · T048 · accepted · Supervisor (self-review)　Self-review. Board verification and numerical audit passed　EV-0113
-- EVT-000190 · T048 · in_review · Supervisor (self-review)　Board verification and numerical audit passed　EV-0113
 
 ## 最新跑次與證據
 
 - RUN-20261228-002 · E0 · real_modeled · succeeded　DS-20261228-001;DS-20261227-006;DS-20261227-011;DS-20261227-012;DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-028;DS-20261227-029;DS-20261227-030;DS-20261227-032;DS-20261227-034;DS-20261227-048;DS-20261227-049
 - RUN-20261228-001 · E0 · real · succeeded　DS-20261227-005
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
+- [EV-0115](research_web/W2.md) · verified　Checked point joins and Edge map selection zoom and district fit
 - [EV-0114](research_web/shell.html) · verified　Six links and shell width checked in Edge at 1440 900 375 px
 - [EV-0113](research_web/AUDIT.md) · verified　Board verification and numerical audit passed
-- [EV-0112](visualization/README.md) · verified　Reproduction guide
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+2026-12-28 · T050 · EV-0115 · Checked point joins and Edge map selection zoom and district fit. Local only. Build coverage and experiment comparisons
 
 2026-12-28 · T049 · EV-0114 · Six links and shell width checked in Edge at 1440 900 375 px. Local only. Build GIS export and Urban Explorer
 
