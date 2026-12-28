@@ -202,3 +202,6 @@ EVT-000200,2026-12-28T03:20:01Z,Supervisor (self-review),task,T051,in_review,acc
 EVT-000201,2026-12-28T03:20:03Z,Supervisor (self-review),task,T052,not_started,in_progress,Integrate fixed plans and research evidence,
 EVT-000202,2026-12-28T03:21:24Z,Supervisor (self-review),task,T052,in_progress,in_review,Verified fixed site selection stress switch alternative guard and provenance dialog,EV-0117
 EVT-000203,2026-12-28T03:21:25Z,Supervisor (self-review),task,T052,in_review,accepted,Self-review. Verified fixed site selection stress switch alternative guard and provenance dialog,EV-0117
+EVT-000204,2026-12-28T03:21:26Z,Supervisor (self-review),task,T053,not_started,in_progress,Complete offline replay visual QA and supplementary D05 review,
+EVT-000205,2026-12-28T03:25:27Z,Supervisor (self-review),task,T053,in_progress,in_review,D05 local supplement passed offline Edge and eight-file rebuild with verified archive,EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131
+EVT-000206,2026-12-28T03:25:29Z,Supervisor (self-review),task,T053,in_review,accepted,Self-review. D05 local supplement passed offline Edge and eight-file rebuild with verified archive,EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131

@@ -13,7 +13,7 @@ function fit(id){
  view={x:(l+r)/2,y:(t+b)/2,w:r-l,h:t-b,z:1}
 }
 function zoom(f,c,x=0,y=0){
- if(!f)fit()
+ if(!f){fit();S.v='';S.point=null;render();return}
  else{
  let z=Math.min(50,Math.max(.4,view.z*f)),k=(1-view.z/z)/(c?.scale||1)
  view.x+=x*k;view.y-=y*k;view.z=z
@@ -51,6 +51,7 @@ function draw(c){
  c.hits.push({x,y,p})
  }
  if(plan)c.hits.reverse()
+ let labels=c.hits.filter(t=>plan&&t.p.kind==='candidate').map(({x,y})=>[x-10,y-10,x+10,y+10])
  for(let {x,y,p} of c.hits){
  let clinic=p.kind==='clinic',ms=plan&&!clinic?sites(p.id):[],r=ms.length?9:clinic?(plan?3:5):4
  a.save();a.translate(x,y);a.beginPath()
@@ -61,10 +62,25 @@ function draw(c){
  a.fillStyle=clinic?C.clinic:ms.length>1?C.ink:colors[ms[0]]||(p.kind==='origin'?C.primary:'#faf8ed');a.fill()
  if(p.kind==='candidate'){a.strokeStyle=ms.length?'#fff':'#ac7126';a.lineWidth=1.4;a.stroke()}
  a.restore()
- if(ms.length){a.fillStyle=C.ink;a.font='bold 12px Segoe UI';a.strokeStyle='white';a.lineWidth=3;a.strokeText(ms.join('/'),x+10,y-6);a.fillText(ms.join('/'),x+10,y-6)}
+ if(ms.length){
+ a.font='bold 12px Segoe UI';let label=ms.join('/'),width=a.measureText(label).width
+ for(let [dx,dy] of [[12,-6],[-width-12,-6],[12,14],[-width-12,14],[0,-15],[0,25]]){
+ let l=x+dx,t=y+dy
+ if(l<1||l+width>=w||t<15||t>h-2||labels.some(b=>l<b[2]&&l+width>b[0]&&t>b[1]&&t-13<b[3]))continue
+ labels.push([l-2,t-14,l+width+2,t+3]);a.fillStyle=C.ink;a.strokeStyle='white';a.lineWidth=3;a.strokeText(label,l,t);a.fillText(label,l,t);break
+ }
+ }
  if(p===S.point){a.beginPath();a.arc(x,y,r+4,0,7);a.strokeStyle='#913e4d';a.lineWidth=2;a.stroke()}
  }
- let n=[1,2,5,10,20,50,100,200,500,1000,2000,5000].filter(i=>i*s<w*.25).pop()||1
+ if(base&&S.area==='all'&&view.z<=1.1&&w>=340){
+ a.font='600 13px Segoe UI';a.fillStyle=C.ink
+ for(let [code,name] of [['63000070','Wanhua 萬華'],['63000030','Da’an 大安']]){
+ let points=codes().filter(k=>k.startsWith(code)).flatMap(k=>D.v[k].poly.flat(2)),xs=points.map(p=>p[0]),ys=points.map(p=>p[1])
+ let x=X((Math.min(...xs)+Math.max(...xs))/2)-a.measureText(name).width/2,y=Y(Math.max(...ys))-6
+ if(y>=14&&x>=0&&x+a.measureText(name).width<w){a.strokeStyle=C.paper;a.lineWidth=4;a.strokeText(name,x,y);a.fillText(name,x,y)}
+ }
+ }
+ let n=[.1,.2,.5,1,2,5,10,20,50,100,200,500,1000,2000,5000].filter(i=>i*s<w*.25).pop()||1
  c.nextElementSibling.style.width=n*s+'px';c.nextElementSibling.textContent=n+' m'
  a.fillStyle=C.ink;a.font='bold 13px Segoe UI';a.fillText('↑ N',12,21)
 }

@@ -13,7 +13,7 @@ const speeds=()=>join(M,m=>'<p><strong style="color:'+colors[m]+'">'+m+'</strong
 const area=()=>select('area','Study area',areas),age=()=>select('age','Age',ages),village=()=>select('v','Locate village',{'':'Choose a village',...Object.fromEntries(codes().map(k=>[k,D.v[k].name]))})
 const time=(k,m)=>D.v[k].time[m+S.age],mins=x=>x==null?'Unreachable':x.toFixed(2)+' min'
 function info(){
- let p=S.point,v=D.v[S.v]
+ let p=route==='urban'?S.point:null,v=D.v[S.v]
  return (p?'<h3>'+symbols[p.kind]+'</h3><p>'+esc(p.name)+' · ID '+p.id+'</p>':'')+(v?'<h2>'+esc(v.name)+'</h2><p>'+fmt(v.pop)+' adults · '+fmt(v.old)+' aged 65+</p>'+table(['Model',ages[S.age],'≤ '+S.t+' min'],M.map(m=>[m,mins(time(S.v,m)),time(S.v,m)==null?'Unreachable':time(S.v,m)<=S.t?'Yes':'No']))+trace(2,'Travel time sources'):'<p>Select a village or marker to inspect its population and nearest clinic.</p>')
 }
 function urban(){

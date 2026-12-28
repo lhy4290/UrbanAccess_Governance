@@ -15,11 +15,12 @@ const links={urban:['Urban Explorer','Find clinics, paths and demand points.'],a
 function overview(){
  let a=scores('ref','first')
  return lead('Taipei / Da’an 大安 + Wanhua 萬華','Can a walking model change where clinics go?','We used three ways to estimate a walk, chose '+D.cfg.primary_k+' service sites with each, then held the locations fixed and tested them under identical conditions.')+
- '<div class="numbers">'+join(['Registered adults','Demand nodes','Pilot clinics','Candidate sites'],(t,i)=>metric(1,t,fmt(i?D.points.filter(p=>p.kind===['','origin','clinic','candidate'][i]).length:Object.values(D.v).reduce((s,v)=>s+v.pop,0))))+'</div><div class="workspace"><div><h2>How far did each plan fall short?</h2><p>Gap to the best '+D.cfg.threshold_min+'-minute coverage under age-specific walking speeds · percentage points</p>'+join(a,x=>bar(x.model,x.model+' · '+models[x.model],x.regret_pp,Math.max(...a.map(r=>+r.regret_pp)),pp(x.regret_pp)))+'<p class="note">'+summary()+'</p><div class="row"><a class="go" href="#decision">Explore '+S.model+' in Decision Lab →</a>'+trace(4)+'</div></div><aside><h2>Walking assumptions</h2>'+speeds()+'</aside></div><section class="links">'+join(Object.entries(links),([k,[n,t]])=>'<a href="#'+k+'"><strong>'+n+' ↗</strong>'+t+'</a>')+'</section>'
+ '<div class="numbers">'+join(['Registered adults','Demand nodes','Pilot clinics','Candidate sites'],(t,i)=>metric(1,t,fmt(i?D.points.filter(p=>p.kind===['','origin','clinic','candidate'][i]).length:Object.values(D.v).reduce((s,v)=>s+v.pop,0))))+'</div><div class="workspace"><div><h2>How far did each plan fall short?</h2><p>Gap to the best '+D.cfg.threshold_min+'-minute coverage under age-specific walking speeds · percentage points</p>'+join(a,x=>bar(x.model,x.model+' · '+models[x.model],x.regret_pp,Math.max(...a.map(r=>+r.regret_pp)),pp(x.regret_pp)))+'<p class="note">'+fmt(D.ties[0].also_ref_optimal)+' combinations were optimal under all three models. The first solution can leave a gap even when a shared optimum exists. Coverage estimates potential access only.</p><div class="row"><a class="go" href="#decision">Explore '+S.model+' in Decision Lab →</a>'+trace(4)+'</div></div><aside><h2>Walking assumptions</h2>'+speeds()+'</aside></div><section class="links">'+join(Object.entries(links),([k,[n,t]])=>'<a href="#'+k+'"><strong>'+n+' ↗</strong>'+t+'</a>')+'</section>'
 }
 function lineage(i){
- let f=D.fig[i-1],ds=D.ds.filter(r=>r.dataset_id in f.datasets||i===1&&['002','004'].includes(r.dataset_id.slice(-3))||i===4&&['030','032','034','048','049'].includes(r.dataset_id.slice(-3))),runs=D.runs.filter(r=>r.run_id in f.source_runs||i===4&&+r.run_id.slice(-3)>=17&&r.run_id.includes('20261227'))
- return '<h2>'+f.figure_id+' · '+f.experiments+'</h2><p>'+f.rq+' · '+C.version+' · '+C.analysis+' · '+f.commit.slice(0,10)+'</p><h3>Evidence</h3>'+f.evidence.join(' · ')+'<h3>Datasets and versions</h3>'+table(['Dataset','As of','File','SHA-256'],ds.map(r=>[r.dataset_id,r.as_of,esc(r.path.split('/').pop()),r.sha256]))+'<h3>Experiment registry</h3>'+table(['Run','Analysis date','Stage','Scenario'],runs.map(r=>[r.run_id,r.ended_at.slice(0,10),r.experiment_id,esc(r.scenario_ids)]))+'<h3>Registered claims</h3>'+join(D.claims.filter(r=>f.claims.includes(r.claim_id)),r=>'<p>'+r.claim_id+' · '+esc(r.claim_text)+'<small>'+r.run_ids+' · '+r.evidence_ids+'</small></p>')
+ let f=D.fig[i-1],ds=D.ds.filter(r=>r.dataset_id in f.datasets||i===1&&['002','004'].includes(r.dataset_id.slice(-3))||(i===3?['029','032']:i===4?['030','032','034','048','049']:[]).includes(r.dataset_id.slice(-3))),runs=D.runs.filter(r=>r.run_id in f.source_runs||(i===3||i===4)&&+r.run_id.slice(-3)>=17&&+r.run_id.slice(-3)<=33&&r.run_id.includes('20261227'))
+ let selected=route==='evidence'?'':i===1?'019 / 020 / 022 · village demand, clinics and candidates':i===2||i===3&&S.mode==='existing'?'028 / 029 · coverage and nearest times':route==='overview'||S.scenario==='ref'?'030 / 032 / 034 · reference, ties and overlap':'048 / 049 · stress matrix and summary · '+scores()[0].oracle_run
+ return (selected?'<p>DS-20261227 · '+selected+'</p>':'')+'<h2>'+f.figure_id+' · '+f.experiments+'</h2><p>'+f.rq+' · '+C.version+' · '+C.analysis+' · '+f.commit.slice(0,10)+'</p><p>Board render · '+f.render_run+'</p><h3>Evidence</h3>'+f.evidence.join(' · ')+'<h3>Datasets and versions</h3>'+table(['Dataset','As of','File','SHA-256'],ds.map(r=>[r.dataset_id,r.as_of,esc(r.path.split('/').pop()),r.sha256]))+'<h3>Experiment registry</h3>'+table(['Run','Analysis date','Stage','Scenario'],runs.map(r=>[r.run_id,r.ended_at.slice(0,10),r.experiment_id,esc(r.scenario_ids)]))+'<h3>Registered claims</h3>'+join(D.claims.filter(r=>f.claims.includes(r.claim_id)),r=>'<p>'+r.claim_id+' · '+esc(r.claim_text)+'<small>'+r.run_ids+' · '+r.evidence_ids+'</small></p>')
 }
 function evidence(){
  return lead('Research Evidence','From village records to fixed plans','Local research edition · '+C.version+' · '+C.analysis+'. Select any metric to inspect its sources. No public repository has been authorised.')+
@@ -36,8 +37,10 @@ function render(){
 }
 function navigate(){
  route=Object.hasOwn(routes,location.hash.slice(1))?location.hash.slice(1):'overview'
+ S.point=null
  if(route==='experiment')S.role='first'
- if(route==='decision'){S.area='all';S.v='';S.point=null;fit()}
+ if(route==='decision'){S.area='all';S.v='';fit()}
+ if(route==='overview'){S.role='first';S.scenario='ref';S.plan='all'}
  render();window.scrollTo(0,0)
 }
 function change(k,v){
@@ -45,6 +48,7 @@ function change(k,v){
  S[k]=v
  if(k==='area'||k==='v'){S.point=null;if(k==='area')S.v='';fit(S.v)}
  if(k==='role'&&v==='alternate')S.scenario='ref'
+ if(k==='plan'||k==='role'||k==='model'&&route==='decision')fit()
  if(['model','plan','role'].includes(k)&&route==='decision'){S.point=null;S.v=''}
  render()
 }
@@ -59,13 +63,13 @@ document.onchange=e=>{
 document.onclick=e=>{
  let t=e.target.closest('button');if(!t)return
  let d=t.dataset
- if(d.set)change(d.set,t.value)
+ if(d.set){change(d.set,t.value);if(d.set==='scenario')window.scrollTo(0,0)}
  if(d.zoom)zoom(+d.zoom)
  if(d.site){S.point=D.points.find(p=>p.id===d.site&&p.kind==='candidate');S.v=S.point.v;fit(S.v);view.x=S.point.x;view.y=S.point.y;render()}
  if('table'in d){S.table=!S.table;render()}
  if('proof'in d){
  let i=+d.proof,ex=i===2||i===3&&S.mode==='existing'
- $('#source').innerHTML='<p>'+(i===1?'Pilot geography':ex?areas[S.area]+' · '+ages[S.age]+' · '+S.t+' min':route==='overview'?'A2 reference · first':scenarios[S.scenario]+' · '+S.role)+'</p>'+lineage(i)
+ $('#source').innerHTML='<p>'+(i===1?'Pilot geography':route==='evidence'?'Archive · all reported conditions':ex?areas[S.area]+' · '+ages[S.age]+' · '+S.t+' min':route==='overview'?'A2 reference · first':scenarios[S.scenario]+' · '+S.role)+'</p>'+lineage(i)
  $('dialog').showModal();$('dialog').scrollTop=0
  }
  if('summary'in d)download('UrbanAccess.txt',C.version+' · '+C.analysis+' · Local review only\n'+summary()+'\n'+D.fig.map(f=>f.figure_id+' '+f.claims.join(', ')).join('\n'))
