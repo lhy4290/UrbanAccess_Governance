@@ -1,14 +1,14 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-28T03:14:10Z
+Generated: 2026-12-28T03:16:37Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
 - Required WBS: 26/26 accepted · weighted 100.0%
-- Recommended WBS: 14/27 accepted · weighted 38.8%
+- Recommended WBS: 15/27 accepted · weighted 40.3%
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 112
+- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 113
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -39,7 +39,7 @@ Generated: 2026-12-28T03:14:10Z
 - T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
 - T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
 - T034: 面試演練 (recommended)
-- T049: W1 網站架構及共用視覺原型 (recommended)
+- T050: W2 GIS 匯出與城市探索 (recommended)
 
 ## Blockers
 - None recorded.

@@ -190,3 +190,6 @@ EVT-000188,2026-12-27T17:31:59Z,Supervisor (self-review),task,T047,in_review,acc
 EVT-000189,2026-12-28T03:13:46Z,Supervisor (self-review),task,T048,not_started,in_progress,Review four registered boards against source data,
 EVT-000190,2026-12-28T03:14:08Z,Supervisor (self-review),task,T048,in_progress,in_review,Board verification and numerical audit passed,EV-0113
 EVT-000191,2026-12-28T03:14:09Z,Supervisor (self-review),task,T048,in_review,accepted,Self-review. Board verification and numerical audit passed,EV-0113
+EVT-000192,2026-12-28T03:14:11Z,Supervisor (self-review),task,T049,not_started,in_progress,Build responsive research shell,
+EVT-000193,2026-12-28T03:16:35Z,Supervisor (self-review),task,T049,in_progress,in_review,Six links and shell width checked in Edge at 1440 900 375 px,EV-0114
+EVT-000194,2026-12-28T03:16:36Z,Supervisor (self-review),task,T049,in_review,accepted,Self-review. Six links and shell width checked in Edge at 1440 900 375 px,EV-0114
