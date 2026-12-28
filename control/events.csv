@@ -235,3 +235,6 @@ EVT-000233,2026-12-28T14:35:41Z,Supervisor (self-review),task,T062,in_review,acc
 EVT-000234,2026-12-28T14:43:25Z,Supervisor (self-review),task,T063,not_started,in_progress,User authorised public GitHub push. Preserve both histories and verify release inputs,
 EVT-000235,2026-12-28T14:43:52Z,Supervisor (self-review),task,T063,in_progress,in_review,GitHub preflight passed. Merge retained both histories. 21 tests and audit passed,EV-0154
 EVT-000236,2026-12-28T14:43:55Z,Supervisor (self-review),task,T063,in_review,accepted,Self-review. GitHub preflight passed. Merge retained both histories. 21 tests and audit passed,EV-0154
+EVT-000237,2026-12-28T16:01:32Z,Supervisor (self-review),task,T064,not_started,in_progress,Localise existing verified study and explain results on GitHub,
+EVT-000238,2026-12-28T16:07:47Z,Supervisor (self-review),task,T064,in_progress,in_review,Bilingual platform and README verified with GitHub About and offline package checks,EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164
+EVT-000239,2026-12-28T16:07:50Z,Supervisor (self-review),task,T064,in_review,accepted,Self-review. Bilingual platform and README verified with GitHub About and offline package checks,EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164

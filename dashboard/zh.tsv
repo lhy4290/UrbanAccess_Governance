@@ -1,0 +1,236 @@
+Overview|研究總覽
+Model Lab|模型實驗室
+Decision Lab|選址實驗室
+Stress Test Lab|壓力測試
+Policy Lab|政策實驗室
+Evidence|研究證據
+Research|研究導覽
+Verified results|已驗證結果
+Live unavailable · no registered job service|僅供查詢已完成的實驗
+Taipei · Da’an 大安 / Wanhua 萬華|臺北市 · 大安區與萬華區
+Would different walking assumptions move a clinic?|步行時間的算法，會改變診所選址嗎？
+Set assumptions →|設定步行假設 →
+Compare sites →|比較選址 →
+Stress test →|測試情境 →
+Policy trade-offs →|探索政策取捨 →
+Verify evidence|核對研究證據
+Reset view|重設視角
+Zoom in|放大
+Zoom out|縮小
+View evidence|查看證據
+Open evidence|開啟研究證據
+From access to allocation|從步行時間到選址
+Assumed speeds. A2 is a reference, not measured travel.|步速為情境假設。A2 是比較基準，並非實測結果。
+Select a village or marker to inspect its population and nearest clinic.|點選里或地圖標記，查看人口及到最近診所的步行時間。
+Same budget, different sites|同樣的預算，選出不同地點
+Mean shortfall across stress tests · pp|六次壓力測試的平均覆蓋落差（百分點）
+Close ×|關閉 ×
+How much does the walking model change access?|換一種算法，有多少人能走到診所？
+Changing speed selects its approved model. Fill shows nearest clinic time. The threshold changes coverage and flags demand points.|選擇步速會切換至相符的模型。底色代表走到最近診所的時間，調整時間門檻可查看覆蓋人數和超時的需求點。
+Focus model|比較模型
+Age|年齡
+Speed · by model|假設步速與模型
+Minutes|步行分鐘數
+Study area|研究區域
+Da’an 大安|大安區
+Wanhua 萬華|萬華區
+Both districts|兩區合計
+Locate village|定位至里
+Choose a village|選擇里
+Map comparison|地圖模式
+Three models|三模型並列
+Single model|單一模型
+Demand points|人口需求點
+Only points over limit|只顯示超時及無路徑的點
+◩ Hatched = unreachable or undefined|◩ 斜線表示無路徑或差值無法計算
+● Red = over the limit · dark = within · × no route. Difference maps use the later model for points.|● 紅點為超時，深色點為時間內可達，× 為無路徑。差異圖的點位採用減號左側的模型。
+People covered|覆蓋人數
+Outside coverage|未覆蓋人數
+No route · included above|其中無可行路徑
+18–64 minus 65+|18–64 歲減去 65 歲以上
+Model|模型
+Download coverage CSV|下載覆蓋率 CSV
+Yes|是
+No|否
+Unreachable|無可行路徑
+Unavailable|無資料
+Travel time sources|步行時間資料來源
+Which sites would each model choose?|各模型會選擇哪些地點？
+Maximise covered adults under each model. Then evaluate all sites with the same age-specific walking assumptions.|先讓每個模型盡可能覆蓋更多成年人口，再用相同的分齡步速評估所有選址方案。
+Load verified plan|載入已驗證方案
+Overlay|地圖疊加
+Compare plans|比較全部方案
+Focused plan|只看所選方案
+Locked · B3 MCLP|固定條件 · B3 最大覆蓋選址
+Both districts · all adults|兩區全體成年人
+Other budgets unavailable.|尚無其他預算的實驗結果。
+All candidates|顯示全部候選點
+Find candidate|查詢候選點
+Site ID or village|地點編號或里名
+Freeze selected plan|凍結所選方案
+Save experiment · JSON|儲存實驗 JSON
+Freeze to send a local copy to Stress Test Lab.|凍結後可將本機副本送至壓力測試。
+✚ Clinic　◇ Candidate　● Shared in view|✚ 診所　◇ 候選點　● 圖中方案共用的選址
+Nominal objective · adults|原模型目標值（人）
+Common A2 reference|以 A2 統一評估
+Adults covered|成年人口覆蓋數
+Additional adults vs existing|相較現況新增覆蓋人數
+65+ coverage|65 歲以上覆蓋率
+Overall regret|整體決策遺憾
+Overall|總覆蓋率
+Age gap (pp)|年齡差距（百分點）
+Regret (pp)|決策遺憾（百分點）
+Age gap = coverage at 18–64 minus coverage at 65+. Regret = best achievable overall coverage in the same scenario minus fixed-plan coverage. Both use percentage points (pp). Bar lengths show magnitude, labels retain signs. Residential weighting can produce fractional counts.|年齡差距為 18–64 歲覆蓋率減去 65 歲以上覆蓋率。決策遺憾為同情境最佳覆蓋率減去固定方案覆蓋率，兩者都用百分點表示。長條代表差距大小，數字保留正負號。住宅加權後人數可能含小數。
+Site overlap · Jaccard|選址重疊度 · Jaccard
+Shared sites divided by distinct sites. Select a pair to focus its second model.|共同選址數除以兩方案的不重複地點數。點選一組可切換至第二個模型。
+Multiple optimal solutions|多組並列最佳解
+Optimal triples|最佳三點組合數
+Min gain|最少新增人數
+Max gain|最多新增人數
+Gain in people under the A2 reference across tied solutions. Only archived examples are selectable.|各組並列解在 A2 基準下新增的覆蓋人數。只能選擇已存檔的代表方案。
+Session copies|本次瀏覽的副本
+Choose a frozen copy|選擇已凍結副本
+Send to stress test →|送至壓力測試 →
+Alternative stress results unavailable.|替代解尚無壓力測試結果。
+Select a marker for its ID and plan membership.|點選地圖標記，查看地點編號及選用該地點的方案。
+Where does a fixed plan fall short?|固定選址在哪些情境下表現較差？
+Select a cell. Darker cells show greater shortfalls against each scenario’s own optimum. Only the benchmark may move sites.|點選格子比較結果。顏色越深，與該情境最佳覆蓋率的差距越大。只有比較基準可以重新選址。
+Evaluation|評估情境
+Save matrix · CSV|下載情境矩陣 CSV
+Review trade-offs →|查看政策取捨 →
+Regret · pp|遺憾（百分點）
+Regret in percentage points = 100 × (oracle coverage share − fixed coverage share). No occurrence probabilities are assigned.|決策遺憾（百分點）＝ 100 ×（該情境最佳覆蓋比例 − 固定方案覆蓋比例）。各情境發生機率未知。
+Unweighted mean · six tests|六個情境的算術平均
+Total coverage|整體覆蓋率
+Age 65+|65 歲以上覆蓋率
+Age gap|年齡差距
+Alternative plans have no stress runs.|替代方案尚未進行壓力測試
+The archived reference scores remain in Decision Lab. Choose a verified first plan to inspect its six fixed-site tests.|可到選址實驗室查看替代解的參考分數。請選擇已驗證的首解，查看六個固定選址情境。
+Back to plans →|返回選址實驗室 →
+Registered first solution|已登記的首組最佳解
+What does maximising coverage leave out?|只追求最高覆蓋率，會忽略誰？
+The completed experiment varies walking assumptions while keeping the objective fixed. Only the efficiency objective has verified solutions.|已完成的實驗固定選址目標，只改變步行假設。目前僅有效率優先策略通過驗證。
+Strategy|政策策略
+Efficiency first|效率優先
+Equity first|公平優先
+Robustness first|穩健優先
+Balanced|平衡策略
+Efficiency / equity weights · pending|效率與公平權重 · 待審
+Robust objective · pending|穩健目標 · 待審
+Design scenario set · pending|設計情境集合 · 待審
+Design draft · 中文|研究設計草案
+B3 · A2 efficiency solution|B3 · A2 效率優先方案
+✚ Clinic · ◆ A2 first plan|✚ 診所 · ◆ A2 首解
+B3 · verified|B3 · 已驗證
+Maximise C under A2.|在 A2 假設下最大化 C。
+Maximises overall reach at the reference threshold. A district can still have lower older-adult coverage.|在參考門檻下追求最高總覆蓋率。個別行政區的高齡覆蓋率仍可能偏低。
+C = adult coverage share. E = lower of the two district coverage shares at age 65+. C* = maximum C. ε = allowed loss. α, β, γ ≥ 0 and sum to one.|C 為成年人口覆蓋率，E 取兩區高齡覆蓋率較低者。C* 為最高覆蓋率，ε 為容許損失。α、β、γ 皆非負且合計為 1。
+Observed trade-offs within B3|同一選址目標下的取捨
+These are first plans from three walking assumptions, evaluated under A2. Stress columns use all six E3 cases.|以 A2 統一評估三種步行假設的首解。壓力測試欄使用全部六個 E3 情境。
+Plan|方案
+Gain vs existing|相較現況增加
+Lowest district 65+|兩區較低的高齡覆蓋率
+Mean regret|平均遺憾
+Worst regret|最大遺憾
+Coverage under A2|A2 基準覆蓋率
+Lower district coverage · 65+|兩區較低的高齡覆蓋率
+Check first plans →|查看首解 →
+Awaiting verified allocation|等待選址實驗驗證
+No selected sites, gains or costs are available for this strategy. Budget curves require additional budgets. A Pareto frontier requires verified multi-objective solutions.|這項策略尚無選址、效益或成本結果。繪製預算曲線需要不同預算的實驗，繪製帕累托前緣則需要已驗證的多目標解。
+Check methods →|查看研究方法 →
+Maximise E subject to C ≥ C* − ε. Break ties by C.|在 C ≥ C* − ε 下最大化 E。同分時選 C 較高者。
+For a minimum district standard. An efficiency allowance may sacrifice total coverage.|保障最低區域覆蓋水準，可能降低整體覆蓋率。
+Maximise minₛ Eₛ with Cₛ ≥ C*ₛ − ε in every design case.|最大化 minₛ Eₛ，且每個設計情境都須滿足 Cₛ ≥ C*ₛ − ε。
+For a shared plan across conditions. The floors may be infeasible.|所有情境採用同一方案，可能無法同時達到所有下限。
+Maximise αC + βE + γ minₛ Eₛ under the same floors.|在相同下限約束下最大化 αC + βE + γ minₛ Eₛ。
+For explicit value judgements. Weights must be agreed in advance and can change the ranking.|權重反映價值取捨，須事前確定，並可能改變排名。
+
+Research Evidence|研究證據
+From village records to fixed plans|從里級資料追溯到固定方案
+Method|研究方法
+Scope and limitations|研究範圍與限制
+June 2025 register with 2026 geography. Village points obscure local variation. Walking speeds and residential weights are assumptions. Routes can be disconnected. No clinic capacity, observed use or health outcomes are modelled.|人口採用 2025 年 6 月戶籍資料，地理資料取自 2026 年。每里以一點代表，會掩蓋里內差異。步速與住宅權重為假設，路網可能不連通。模型未納入診所容量、實際使用或健康結果。
+Only archived thresholds and scenarios are available. No interpolation, live optimisation or alternative-plan stress estimates.|僅提供已完成的時間門檻與情境，未提供插值、即時求解或替代解的壓力測試。
+Save local research summary|下載研究摘要
+Data sources|資料來源
+Source|來源
+Provider|提供單位
+Terms|授權條款
+Registry & claims|登記資料與研究主張
+Analysis runs and versions|實驗紀錄與資料版本
+Run|跑次
+Stage|階段
+Completed UTC|完成時間 UTC
+Status|狀態
+succeeded|成功
+Dataset|資料集
+As of|資料日期
+File|檔案
+Plan registry|方案登記表
+Plan ID|方案編號
+Role|類別
+Sites|選址
+Objective|目標函數
+Input datasets|輸入資料集
+Config SHA-256|參數 SHA-256
+Plan SHA-256|方案 SHA-256
+first|首解
+alternate|替代解
+Research questions and equations|研究問題與公式
+RQ1–2 · How does the walking assumption change access and selected sites? For each village and age, t is the minimum eligible distance divided by assumed speed. A0 uses straight-line distance, A1 and A2 use walking paths. Unreachable trips are uncovered.|RQ1–2 · 步行假設如何影響可及性與選址？對每個里及年齡群體，以最短可行距離除以假設步速得到時間 t。A0 使用直線距離，A1、A2 使用步行路網。無法到達者列為未覆蓋。
+RQ3 · Does a fixed x remain reliable? Regret = 100 × (C*ₛ − Cₛ(x)) pp. Each scenario oracle uses the same budget. RQ4 · What does protecting the least-covered district cost? Extended objectives await review.|RQ3 · 固定方案 x 是否可靠？決策遺憾為 100 × (C*ₛ − Cₛ(x)) 個百分點。每個情境的最佳解都使用相同預算。RQ4 · 保障覆蓋率最低的地區需要付出什麼代價？延伸目標仍待審查。
+Research claims · registered wording|研究主張原文
+Reproduce this edition|重建此版本
+From the authorised repository verify the source audit, then run python -m dashboard.build and python -m dashboard.check. The static bundle contains display data only. No live solver or official run is started by saving a copy.|先核對儲存庫的來源稽核，再執行 python -m dashboard.build 與 python -m dashboard.check。離線包只提供展示資料，儲存副本不會啟動求解或正式實驗。
+Setup and operation|安裝及操作
+Figure manifest|展板檔案清單
+Datasets and versions|資料集與版本
+Experiment registry|實驗登記表
+Analysis date|分析日期
+Scenario|情境
+Registered claims|已登記研究主張
+Pilot geography|試點地理資料
+All archived conditions|所有已登記情境
+Six held-out cases · first plans|六個保留情境 · 首解
+B3 · A2 reference and E3 first plans|B3 · A2 基準與 E3 首解
+Find clinics, paths and demand points.|查看診所、步行路網和需求點。
+Compare walking times by age.|比較分齡步行時間。
+Check age gaps and stress tests.|查看年齡差距與壓力測試。
+Inspect fixed sites and alternatives.|檢視固定選址與替代方案。
+Urban Explorer|城市探索
+Accessibility Lab|可及性分析
+Experiment Lab|實驗分析
+A2 reference|A2 參考情境
+Straight line|直線距離
+Walking network|步行路網
+Age-specific network|分齡步行路網
+Slower older walkers|高齡者步速較慢
+Faster older walkers|高齡者步速較快
+Shorter walk|縮短步行門檻
+Longer walk|延長步行門檻
+Pilot clinics only|僅限區內診所
+Residential footprint|依住宅面積加權
+Change in minutes|時間差（分鐘）
+Board render|展板繪製
+Full screen|全螢幕
+Frozen|已凍結
+Worst|最差情境
+Benchmark only|僅供基準比較
+Pending experiment|待實驗
+all first plans|各模型首解
+local copy only|僅限本機副本
+□ Village boundaries|□ 里界
+≈ Water|≈ 水系
+─ Walking network|─ 步行路網
+✚ Existing clinics|✚ 現有診所
+◇ Hypothetical sites|◇ 假想候選點
+● Demand nodes|● 人口需求點
+Existing|現有診所
+village demand, clinics and candidates|各里需求、診所與候選點
+coverage and nearest times|覆蓋率與最短時間
+reference, ties and overlap|基準、並列解與重疊度
+stress matrix and summary|壓力矩陣與摘要
+six tests|六個壓力情境
+B3 first plans|B3 首解
+Interactive map|互動地圖
+pp|百分點

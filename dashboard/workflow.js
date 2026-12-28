@@ -15,7 +15,8 @@ function modelLab(){
  tick('nodes','Demand points')+tick('low','Only points over limit')+join(['boundary','water'],k=>'<label class="layer"><input type="checkbox" data-layer="'+k+'" '+(layers[k]?'checked':'')+'>'+symbols[k]+'</label>')
  let fragment=document.createElement('template')
  fragment.innerHTML=access()
- let group=fragment.content.querySelector('canvas').parentElement.parentElement
+ let group=fragment.content.querySelector('.trio')
+ if(S.view!=='compare')group=fragment.content.querySelector('canvas').parentElement.parentElement
  let maps=group.outerHTML+fragment.content.querySelector('.legend').outerHTML
  let result='<h2>'+S.model+' · '+ages[S.age]+'</h2>'+metric(2,'Within '+S.t+' min',pct(x.ratio))+metric(2,'People covered',fmt(x.covered))+metric(2,'Outside coverage',fmt(x.uncovered))+metric(2,'No route · included above',fmt(x.unreachable))+metric(2,'18–64 minus 65+',pp(100*(a.ratio-o.ratio)))+go('decision','Load '+S.model+' decision')+'<small>Only model choice transfers. Allocation uses both districts, both ages and '+D.cfg.threshold_min+' min.</small>'
  return lead('01 / Model Lab','How much does the walking model change access?','Changing speed selects its approved model. Fill shows nearest clinic time. The threshold changes coverage and flags demand points.')+

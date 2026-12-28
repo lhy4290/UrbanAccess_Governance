@@ -34,10 +34,16 @@ html=get('index.html')
 for a,b in [('Taipei research atlas','Urban Decision Experiments'),('#urban','#model'),('Urban Explorer','Model Lab'),('<a href="#access">Accessibility Lab</a>',''),('<a href="#experiment">Experiment Lab</a>',''),('Decision Lab</a>','Decision Lab</a><a href="#stress">Stress Test Lab</a><a href="#policy">Policy Lab</a>'),('</head>','<link rel="stylesheet" href="workspace.css"></head>'),('<main>', '<div id="context"></div><main>'),('src="pages.js"></script>','src="plans.js"></script><script src="shared.js"></script><script src="workflow.js"></script><script src="app.js"></script>')]:
     html=html.replace(a,b)
 assert html.count('<a href=')==7
+phrases=dict(line.split('|',1) for line in (src/'zh.tsv').read_text(encoding='utf8').splitlines() if line)
+toolbar='<div role="group" aria-label="Language / 語言" id="languages"><button lang="en">EN</button><button lang="zh-Hant">繁中</button></div>'
+html=html.replace('</header>',toolbar+'</header>').replace('</head>','<link rel="stylesheet" href="language.css"></head>')
+html=html.replace('Local review only','Offline research edition').replace('</body>','<script src="language.js"></script></body>')
 write('index.html',html)
+write('language.css',(src/'language.css').read_text(encoding='utf8'))
+write('language.js','const phrases='+json.dumps(phrases,ensure_ascii=False)+';\n'+(src/'language.js').read_text(encoding='utf8'))
 write('CR017_POLICY_DESIGN.md',Path('docs/CR017_POLICY_DESIGN.md').read_text(encoding='utf8'))
 write('USER_GUIDE.md',Path('docs/USER_GUIDE.md').read_text(encoding='utf8'))
-old=get('pages.js')
+old=get('pages.js').replace(' No public repository has been authorised.','')
 old=old.replace("route==='overview'||S.scenario==='ref'","route==='overview'&&i===3?'048 / 049 · six tests':route==='policy'?'030 / 048 / 049 · B3 first plans':route==='overview'||S.scenario==='ref'")
 write('shared.js',old[:old.index('function decision()')].replace("plans().filter","(route==='policy'?D.plans.filter(p=>p.role==='first'&&p.model==='A2'):plans()).filter").replace("S.plan==='all'","route==='policy'||S.plan==='all'")+old[old.index('const summary='):old.index('function overview()')]+old[old.index('function lineage'):old.index('const routes=')]+old[old.index('function download'):old.index('document.onchange')])
 geo=get('geo.js')
