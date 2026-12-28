@@ -1,0 +1,3 @@
+# D05 v2 · T055
+
+dashboard/build.py checks verified v1 assets and plan/config hashes, emits a sibling static edition. The v1 exporter is research_web/export.py. Canvas uses its original EPSG:3826 coordinates and deferred street geometry. Native controls, session state and hash routing connect six destinations. Model colours and time classes inherit FIG-02. No external API. No live runs, automatic transmission or write access to the research registries. Local JSON exports and immutable session pins are distinct from verified Plan IDs. Node CLI unavailable, checked script parsing with Edge instead. S1 shell has six navigation destinations and the overview component exposes six map toggles. Full integration at S7.

@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-28T03:26:12Z
+更新時間（UTC） 2026-12-28T14:25:04Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -26,25 +26,43 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
-- EVT-000206 · T053 · accepted · Supervisor (self-review)　Self-review. D05 local supplement passed offline Edge and eight-file rebuild with verified archive　EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131
-- EVT-000205 · T053 · in_review · Supervisor (self-review)　D05 local supplement passed offline Edge and eight-file rebuild with verified archive　EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131
-- EVT-000204 · T053 · in_progress · Supervisor (self-review)　Complete offline replay visual QA and supplementary D05 review
-- EVT-000203 · T052 · accepted · Supervisor (self-review)　Self-review. Verified fixed site selection stress switch alternative guard and provenance dialog　EV-0117
-- EVT-000202 · T052 · in_review · Supervisor (self-review)　Verified fixed site selection stress switch alternative guard and provenance dialog　EV-0117
+- EVT-000230 · T061 · accepted · Supervisor (self-review)　Self-review. D05 v2 supplement passed offline replay and source parity. CR017 design only　EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149
+- EVT-000229 · T061 · in_review · Supervisor (self-review)　D05 v2 supplement passed offline replay and source parity. CR017 design only　EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149
+- EVT-000228 · T061 · in_progress · Supervisor (self-review)　Perform S7 browser replay and self-review
+- EVT-000227 · T060 · accepted · Supervisor (self-review)　Self-review. All six routes loaded offline and FIG04 dialog resolved plan registry　EV-0138
+- EVT-000226 · T060 · in_review · Supervisor (self-review)　All six routes loaded offline and FIG04 dialog resolved plan registry　EV-0138
 
 ## 最新跑次與證據
 
 - RUN-20261228-002 · E0 · real_modeled · succeeded　DS-20261228-001;DS-20261227-006;DS-20261227-011;DS-20261227-012;DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-028;DS-20261227-029;DS-20261227-030;DS-20261227-032;DS-20261227-034;DS-20261227-048;DS-20261227-049
 - RUN-20261228-001 · E0 · real · succeeded　DS-20261227-005
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
-- [EV-0131](portfolio/UrbanAccess-Platform.zip) · verified　D05 local supplement passed offline Edge and eight-file rebuild with verified archive
-- [EV-0130](portfolio/research/streets.js) · verified　D05 local supplement passed offline Edge and eight-file rebuild with verified archive
-- [EV-0129](portfolio/research/data.js) · verified　D05 local supplement passed offline Edge and eight-file rebuild with verified archive
+- [EV-0149](portfolio/UrbanAccess-Decision-v2.zip) · verified　D05 v2 supplement passed offline replay and source parity. CR017 design only
+- [EV-0148](portfolio/decision/plans.js) · verified　D05 v2 supplement passed offline replay and source parity. CR017 design only
+- [EV-0147](portfolio/decision/geo.js) · verified　D05 v2 supplement passed offline replay and source parity. CR017 design only
 
-[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011
+[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+2026-12-28 · Urban Decision Experiment Platform v2 · T054–061 自審通過 · EV-0132–0149。開啟 [新版](portfolio/decision/index.html) 或解壓 [離線包](portfolio/UrbanAccess-Decision-v2.zip)，操作見 docs/USER_GUIDE.md。原網站及 G6 本地範圍不變。R012 持續監控，Edge 離線重放與 20 測試通過。副本僅在分頁有效，關閉前保存 JSON。未新增研究 runs 或 claims。CR-017 僅設計獲准，下一步由 Iris 審閱 docs/CR017_POLICY_DESIGN.md，正式跑次、參數、權重及設計與保留情境需另審。T027–029 未開始。不得公開。保留 Clinics.html 原本修改。
+
+2026-12-28 · v2 T061 · EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149 · D05 v2 supplement passed offline replay and source parity. CR017 design only. Local only. 
+
+2026-12-28 · v2 T060 · EV-0138 · All six routes loaded offline and FIG04 dialog resolved plan registry. Local only. Perform S7 browser replay and self-review
+
+2026-12-28 · v2 T059 · EV-0137 · Design draft only per Iris. Four policy states checked with only A2 B3 allocation mapped. Local only. Connect registry evidence and export controls
+
+2026-12-28 · v2 T058 · EV-0136 · All 18 heatmap cells rendered and first site IDs remained fixed across six tests. Local only. Document design-only CR-017 and policy states
+
+2026-12-28 · v2 T057 · EV-0135 · Six plans rendered with immutable local site copies after offline ID compatibility fix. Local only. Verify frozen E3 matrix and worst-case calculations
+
+2026-12-28 · v2 T056 · EV-0134 · Rendered three models single view and both signed differences from DS028 and 029. Local only. Verify plan constraints and snapshot isolation
+
+2026-12-28 · v2 T055 · EV-0133 · Edge parsed scripts and rendered overview layer controls with six registered plans. Local only. Test model maps and approved speeds
+
+2026-12-28 · v2 T054 · EV-0132 · Verified input hashes and four boards with existing audit. Local only. Build shared six-stage interface
 
 2026-12-28 · CR-015 · D05 Interactive Research Platform v1.0 已自審驗收，EV-0113–0131。離線開啟 [研究平台](portfolio/research/index.html)，或完整解壓 [平台與展板](portfolio/UrbanAccess-Platform.zip) 後開啟 research/index.html。重建與測試見 research_web/README.md、W5.md。六頁、三種寬度、八份匯出、六個固定情境通過。R011 保留監控。非狀態備註的三筆未通過草稿留存 research_web/registry-qa.md，狀態事件截至 EVT-000206。既有 G6 僅限本地，未公開、未送件。替代解只有參考情境，E4/E5 尚未執行。下次請 Iris 試講 Decision Lab 及同分解限制，另依 WBS 選擇後續推薦項。保留 Clinics.html 原有本地修改。
 

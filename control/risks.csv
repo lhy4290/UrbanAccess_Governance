@@ -10,3 +10,4 @@ R008,scope,Dashboard、E4/E5 占用核心研究時間,M,H,E0–E3延誤,先主�
 R009,reproducibility,資料或配置改動使既有結果失效,M,H,hash mismatch,新 ID 及版本，申請 CR，reopen downstream，重新跑,Supervisor,open,T020;T024,
 R010,ethics,誇大城市公平改善/實際醫療效益,M,H,正文沒有證據或混入假想結果,核查 claim，明確潛在可及性與假想政策,Supervisor,open,T023;T024,
 R011,visualization,跨情境分母混用或替代方案誤用,M,H,切換與匯出結果不一致,分隔 E1 與凍結表、情境限制及端到端核對。W5 離線八份匯出與凍結選址核對通過，換版須重測,Supervisor,open,T050;T051;T052;T053,2026-12-28T03:25:49+00:00
+R012,platform,凍結副本混同正式跑次或跨情境換點,M,H,ID 或位置漂移,原始 ID 與本機副本分開，重放比對。六份副本、18 格重放通過。換版重測,Supervisor,open,T057;T058;T061,2026-12-28T14:25:01+00:00

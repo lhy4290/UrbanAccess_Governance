@@ -205,3 +205,27 @@ EVT-000203,2026-12-28T03:21:25Z,Supervisor (self-review),task,T052,in_review,acc
 EVT-000204,2026-12-28T03:21:26Z,Supervisor (self-review),task,T053,not_started,in_progress,Complete offline replay visual QA and supplementary D05 review,
 EVT-000205,2026-12-28T03:25:27Z,Supervisor (self-review),task,T053,in_progress,in_review,D05 local supplement passed offline Edge and eight-file rebuild with verified archive,EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131
 EVT-000206,2026-12-28T03:25:29Z,Supervisor (self-review),task,T053,in_review,accepted,Self-review. D05 local supplement passed offline Edge and eight-file rebuild with verified archive,EV-0118;EV-0119;EV-0120;EV-0121;EV-0122;EV-0123;EV-0124;EV-0125;EV-0126;EV-0127;EV-0128;EV-0129;EV-0130;EV-0131
+EVT-000207,2026-12-28T14:16:08Z,Supervisor (self-review),task,T054,not_started,in_progress,S0 review 50 datasets and 53 run manifests,
+EVT-000208,2026-12-28T14:16:36Z,Supervisor (self-review),task,T054,in_progress,in_review,Verified input hashes and four boards with existing audit,EV-0132
+EVT-000209,2026-12-28T14:16:37Z,Supervisor (self-review),task,T054,in_review,accepted,Self-review. Verified input hashes and four boards with existing audit,EV-0132
+EVT-000210,2026-12-28T14:16:38Z,Supervisor (self-review),task,T055,not_started,in_progress,Build shared six-stage interface,
+EVT-000211,2026-12-28T14:18:17Z,Supervisor (self-review),task,T055,in_progress,in_review,Edge parsed scripts and rendered overview layer controls with six registered plans,EV-0133
+EVT-000212,2026-12-28T14:18:18Z,Supervisor (self-review),task,T055,in_review,accepted,Self-review. Edge parsed scripts and rendered overview layer controls with six registered plans,EV-0133
+EVT-000213,2026-12-28T14:18:19Z,Supervisor (self-review),task,T056,not_started,in_progress,Test model maps and approved speeds,
+EVT-000214,2026-12-28T14:19:01Z,Supervisor (self-review),task,T056,in_progress,in_review,Rendered three models single view and both signed differences from DS028 and 029,EV-0134
+EVT-000215,2026-12-28T14:19:02Z,Supervisor (self-review),task,T056,in_review,accepted,Self-review. Rendered three models single view and both signed differences from DS028 and 029,EV-0134
+EVT-000216,2026-12-28T14:19:03Z,Supervisor (self-review),task,T057,not_started,in_progress,Verify plan constraints and snapshot isolation,
+EVT-000217,2026-12-28T14:20:03Z,Supervisor (self-review),task,T057,in_progress,in_review,Six plans rendered with immutable local site copies after offline ID compatibility fix,EV-0135
+EVT-000218,2026-12-28T14:20:04Z,Supervisor (self-review),task,T057,in_review,accepted,Self-review. Six plans rendered with immutable local site copies after offline ID compatibility fix,EV-0135
+EVT-000219,2026-12-28T14:20:05Z,Supervisor (self-review),task,T058,not_started,in_progress,Verify frozen E3 matrix and worst-case calculations,
+EVT-000220,2026-12-28T14:20:48Z,Supervisor (self-review),task,T058,in_progress,in_review,All 18 heatmap cells rendered and first site IDs remained fixed across six tests,EV-0136
+EVT-000221,2026-12-28T14:20:50Z,Supervisor (self-review),task,T058,in_review,accepted,Self-review. All 18 heatmap cells rendered and first site IDs remained fixed across six tests,EV-0136
+EVT-000222,2026-12-28T14:20:51Z,Supervisor (self-review),task,T059,not_started,in_progress,Document design-only CR-017 and policy states,
+EVT-000223,2026-12-28T14:21:16Z,Supervisor (self-review),task,T059,in_progress,in_review,Design draft only per Iris. Four policy states checked with only A2 B3 allocation mapped,EV-0137
+EVT-000224,2026-12-28T14:21:18Z,Supervisor (self-review),task,T059,in_review,accepted,Self-review. Design draft only per Iris. Four policy states checked with only A2 B3 allocation mapped,EV-0137
+EVT-000225,2026-12-28T14:21:19Z,Supervisor (self-review),task,T060,not_started,in_progress,Connect registry evidence and export controls,
+EVT-000226,2026-12-28T14:22:10Z,Supervisor (self-review),task,T060,in_progress,in_review,All six routes loaded offline and FIG04 dialog resolved plan registry,EV-0138
+EVT-000227,2026-12-28T14:22:11Z,Supervisor (self-review),task,T060,in_review,accepted,Self-review. All six routes loaded offline and FIG04 dialog resolved plan registry,EV-0138
+EVT-000228,2026-12-28T14:22:12Z,Supervisor (self-review),task,T061,not_started,in_progress,Perform S7 browser replay and self-review,
+EVT-000229,2026-12-28T14:24:41Z,Supervisor (self-review),task,T061,in_progress,in_review,D05 v2 supplement passed offline replay and source parity. CR017 design only,EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149
+EVT-000230,2026-12-28T14:24:43Z,Supervisor (self-review),task,T061,in_review,accepted,Self-review. D05 v2 supplement passed offline replay and source parity. CR017 design only,EV-0139;EV-0140;EV-0141;EV-0142;EV-0143;EV-0144;EV-0145;EV-0146;EV-0147;EV-0148;EV-0149
