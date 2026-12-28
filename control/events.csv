@@ -232,3 +232,6 @@ EVT-000230,2026-12-28T14:24:43Z,Supervisor (self-review),task,T061,in_review,acc
 EVT-000231,2026-12-28T14:33:28Z,Supervisor (self-review),task,T062,not_started,in_progress,Retire previous D05 releases while preserving evidence hashes and local edits,
 EVT-000232,2026-12-28T14:35:39Z,Supervisor (self-review),task,T062,in_progress,in_review,Retired legacy working copies. Historical hashes verified. Identical v2 rebuild and Edge replay passed,EV-0150;EV-0151;EV-0152;EV-0153
 EVT-000233,2026-12-28T14:35:41Z,Supervisor (self-review),task,T062,in_review,accepted,Self-review. Retired legacy working copies. Historical hashes verified. Identical v2 rebuild and Edge replay passed,EV-0150;EV-0151;EV-0152;EV-0153
+EVT-000234,2026-12-28T14:43:25Z,Supervisor (self-review),task,T063,not_started,in_progress,User authorised public GitHub push. Preserve both histories and verify release inputs,
+EVT-000235,2026-12-28T14:43:52Z,Supervisor (self-review),task,T063,in_progress,in_review,GitHub preflight passed. Merge retained both histories. 21 tests and audit passed,EV-0154
+EVT-000236,2026-12-28T14:43:55Z,Supervisor (self-review),task,T063,in_review,accepted,Self-review. GitHub preflight passed. Merge retained both histories. 21 tests and audit passed,EV-0154
