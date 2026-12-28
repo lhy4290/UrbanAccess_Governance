@@ -63,7 +63,7 @@ footer{padding:6px 2vw;flex:none;background:#050606;font-size:12px}dialog,dialog
 <div class=tools><div><button data-focus=0>兩區</button><button data-focus=1>萬華</button><button data-focus=2>大安</button></div><select id=village aria-label="尋找里別"></select><button id=clear hidden>清除選里</button></div>
 <div id=clock aria-label="步行時間"></div><div id=stage><canvas id="hover" aria-hidden="true"></canvas><canvas tabindex=0 aria-label="大安和萬華平面地圖，拖曳或方向鍵平移，按加減鍵縮放"></canvas>
 <div id=clinicName hidden role=status></div><div id=hint role="status" hidden></div></div>
-<div id=cam><small class="gesture">拖曳平移 · 滾輪縮放</small><button data-op="-" aria-label="縮小">−</button><output id=factor aria-label="縮放倍率"></output><button data-op="+" aria-label="放大">＋</button><button data-op="Home" aria-label="重設視角" title="重設視角">⟲</button></div>
+<div id=cam><button data-op="-" aria-label="縮小">−</button><output id=factor aria-label="縮放倍率"></output><button data-op="+" aria-label="放大">＋</button><button data-op="Home" aria-label="重設視角" title="重設視角">⟲</button></div>
 <figcaption id=legend></figcaption>
 </figure>
 <aside id=details hidden><button id=close>收合窗格 ×</button><div class=head><h1></h1><div id=filters class=options></div></div>
@@ -73,7 +73,7 @@ footer{padding:6px 2vw;flex:none;background:#050606;font-size:12px}dialog,dialog
 <footer><span>臺北市大安區、萬華區 · 2025 年 6 月戶籍人口 · 上北下南 · © OpenStreetMap contributors</span><a href="Brief.pdf">英文研究摘要</a></footer>
 <dialog><div class=split><h2>地圖與數字怎麼讀？</h2><button onclick="this.closest('dialog').close()">關閉</button></div>
 <p>每里選一個代表位置，估算走到最近診所的時間。把時限內各里對應年齡的人數加起來，除以兩區該年齡的總人數，就是畫面上的比例。沒有路徑的人也算在分母內。地圖放大不會更改分母。</p>
-<p>直線估距（A0）和沿街步行（A1）都假設時速 4.8 公里。分齡步行（A2）讓 65 歲以上改用時速 3 公里。這些速度是研究假設。未實測各戶的步行時間。</p>
+<p>直線估距和沿街步行都假設時速 4.8 公里。分齡步行讓 65 歲以上改用時速 3 公里。這些速度是研究假設。未實測各戶的步行時間。</p>
 <p>新增服務點時，三種算法各從 282 處選出三處，讓能到達的人數最多。再統一用分齡步速、15 分鐘比較，所以分齡方案在這項比較有優勢。三種算法有八組共同最優解，首選方案的差異不一定出現在其他同分方案。</p>
 <p>更換情境時固定各自的首次選址。假如事先知道情境，可以重新找出該情境下能涵蓋最多人的位置。這個上限減去固定方案的比例，就是差距，單位為百分點。住宅加權會產生非整數人口估計。</p>
 <p>跨區診所資料不完整。地圖標示兩區內已定位的 93 間診所，名稱取自健保署名冊，基準計算也納入已收錄的區外診所。步行可達不代表實際就診或服務容量。</p>
