@@ -196,3 +196,6 @@ EVT-000194,2026-12-28T03:16:36Z,Supervisor (self-review),task,T049,in_review,acc
 EVT-000195,2026-12-28T03:16:37Z,Supervisor (self-review),task,T050,not_started,in_progress,Build GIS export and Urban Explorer,
 EVT-000196,2026-12-28T03:18:50Z,Supervisor (self-review),task,T050,in_progress,in_review,Checked point joins and Edge map selection zoom and district fit,EV-0115
 EVT-000197,2026-12-28T03:18:51Z,Supervisor (self-review),task,T050,in_review,accepted,Self-review. Checked point joins and Edge map selection zoom and district fit,EV-0115
+EVT-000198,2026-12-28T03:18:53Z,Supervisor (self-review),task,T051,not_started,in_progress,Build coverage and experiment comparisons,
+EVT-000199,2026-12-28T03:20:00Z,Supervisor (self-review),task,T051,in_progress,in_review,Matched 90 age-specific E1 counts and tested chart components,EV-0116
+EVT-000200,2026-12-28T03:20:01Z,Supervisor (self-review),task,T051,in_review,accepted,Self-review. Matched 90 age-specific E1 counts and tested chart components,EV-0116
