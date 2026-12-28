@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-28T14:43:57Z
+Generated: 2026-12-28T14:44:44Z
 
 **Portfolio readiness:** READY (internal only) · **Integrity:** PASS
 

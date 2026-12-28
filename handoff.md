@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-28T14:43:57Z
+更新時間（UTC） 2026-12-28T14:44:44Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -22,7 +22,7 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 進行中、阻塞與待處理審核
 
-- CR-019 · approved　公開 GitHub
+目前無待辦狀態或待處理變更。
 
 ## 最近異動
 
@@ -45,6 +45,8 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+2026-12-28 · CR-019 · T063 · [GitHub main](https://github.com/lhy4290/UrbanAccess_Governance) 首次公開推送 ff917a1 已由 ls-remote 核對。保留兩邊歷史，origin/main 已設定。舊版可由歷史回查。v2 仍為現行網站。只授權本次 GitHub 發布，未開啟 Pages、送件或新增研究跑次。下一步仍為 CR-017 參數與研究設計另審。
 
 2026-12-28 · v2 T063 · EV-0154 · GitHub preflight passed. Merge retained both histories. 21 tests and audit passed. CR-019 public GitHub only. 
 
