@@ -3,11 +3,11 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-27T17:32:28Z
+更新時間（UTC） 2026-12-28T03:14:10Z
 
 **READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6
 
@@ -19,32 +19,35 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
+- **T049 · not_started · RQ1;RQ2;RQ3 · E0;E1;E2;E3 · D05**　網站架構及共用視覺原型，對照 FIG-01–04、結構化資料、操作及限制
 
 ## 進行中、阻塞與待處理審核
 
-目前無待辦狀態或待處理變更。
+- CR-015 · approved　D05 研究平台
 
 ## 最近異動
 
+- EVT-000191 · T048 · accepted · Supervisor (self-review)　Self-review. Board verification and numerical audit passed　EV-0113
+- EVT-000190 · T048 · in_review · Supervisor (self-review)　Board verification and numerical audit passed　EV-0113
+- EVT-000189 · T048 · in_progress · Supervisor (self-review)　Review four registered boards against source data
 - EVT-000188 · T047 · accepted · Supervisor (self-review)　CL-028 to 031 verified. 16 byte-matched exports and internal gallery pass. Pending E4 E5 and separate D07 / self-review only　EV-0109;EV-0110;EV-0111;EV-0112
 - EVT-000187 · T047 · in_review · Supervisor (self-review)　CL-028 to 031 verified. 16 byte-matched exports and internal gallery pass. Pending E4 E5 and separate D07　EV-0109;EV-0110;EV-0111;EV-0112
-- EVT-000186 · T047 · in_progress · Supervisor (self-review)　Independent-directory rebuild comparison, visual QA and final portfolio index
-- EVT-000185 · T046 · accepted · Supervisor (self-review)　All 16 outputs and figure index checked for size, hashes and source links / self-review only　EV-0108;EV-0092;EV-0093;EV-0094;EV-0095;EV-0096;EV-0097;EV-0098;EV-0099;EV-0100;EV-0101;EV-0102;EV-0103;EV-0104;EV-0105;EV-0106;EV-0107
-- EVT-000184 · T046 · in_review · Supervisor (self-review)　All 16 outputs and figure index checked for size, hashes and source links　EV-0108;EV-0092;EV-0093;EV-0094;EV-0095;EV-0096;EV-0097;EV-0098;EV-0099;EV-0100;EV-0101;EV-0102;EV-0103;EV-0104;EV-0105;EV-0106;EV-0107
 
 ## 最新跑次與證據
 
 - RUN-20261228-002 · E0 · real_modeled · succeeded　DS-20261228-001;DS-20261227-006;DS-20261227-011;DS-20261227-012;DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-028;DS-20261227-029;DS-20261227-030;DS-20261227-032;DS-20261227-034;DS-20261227-048;DS-20261227-049
 - RUN-20261228-001 · E0 · real · succeeded　DS-20261227-005
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
+- [EV-0113](research_web/AUDIT.md) · verified　Board verification and numerical audit passed
 - [EV-0112](visualization/README.md) · verified　Reproduction guide
 - [EV-0111](portfolio/UrbanAccess-GIS.zip) · verified　Internal 4-board review bundle, CRC and byte checks passed
-- [EV-0110](portfolio/boards/index.html) · verified　Traditional Chinese gallery
 
-[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010
+[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+2026-12-28 · T048 · EV-0113 · Board verification and numerical audit passed. Local only. Build responsive research shell
 
 ### 2026-12-28 · Research Visualization Pipeline
 T042–T047 已自審，CR-014、EV-0088–0112、CL-028–031。從 [四圖導讀](portfolio/boards/index.html) 或 [核心決策圖](portfolio/boards/FIG-04.pdf) 開始。RUN-20261228-001 提取背景水系，002 匯出圖集，DS-20261228-001 僅供製圖。重建至新目錄 python -X utf8 -m visualization --out review-copy，再執行 python -X utf8 -m visualization.verify review-copy。不要覆寫已登錄檔案。16 檔同機重建均位元一致。限制與數字核對見 docs/T047_visual_QA.md。未收到四張參考圖，設計依附件文字。原有 Clinics.html 未提交修改保留。圖集僅本地，未替換原封存或驗收 D07。E4/E5 未啟動。

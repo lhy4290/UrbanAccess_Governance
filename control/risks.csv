@@ -9,3 +9,4 @@ R007,novelty,與既有研究高度重疊,M,H,發現相近共同評估研究,全�
 R008,scope,Dashboard、E4/E5 占用核心研究時間,M,H,E0–E3延誤,先主實驗，進階 defer；如縮減提 CR,Supervisor,open,T018;T022;T029,
 R009,reproducibility,資料或配置改動使既有結果失效,M,H,hash mismatch,新 ID 及版本，申請 CR，reopen downstream，重新跑,Supervisor,open,T020;T024,
 R010,ethics,誇大城市公平改善/實際醫療效益,M,H,正文沒有證據或混入假想結果,核查 claim，明確潛在可及性與假想政策,Supervisor,open,T023;T024,
+R011,visualization,跨情境分母混用或替代方案誤用,M,H,切換與匯出結果不一致,分隔 E1 與凍結表、情境限制及端到端核對,Supervisor,open,T050;T051;T052;T053,2026-12-28T03:13:46+00:00
