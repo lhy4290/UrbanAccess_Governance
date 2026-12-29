@@ -1,0 +1,21 @@
+T083 browser check, 2026-12-29. Command: python -X utf8 tools/v3_site_check.py portfolio/v3
+Microsoft Edge through Playwright, offline. Self-review.
+
+PASS page files and registered inputs match site.json
+PASS 300 plan scores recomputed in the browser equal the registered scores
+PASS 26700 village values, version P
+PASS 26700 village values, version R
+PASS trade-off pairs equal the registered counts
+PASS distances between plans equal the registered values within 1 m
+PASS all 10 shared optimal plans are reported as tied for best
+PASS six pages, two languages, three widths: no overflow, missing value or untranslated text
+PASS model controls and tooltip
+PASS own plan: choosing a registered optimum gives three times Yes
+PASS a fourth site is refused
+PASS 15 scenarios change results but not the plan hash or sites
+PASS matrix cell opens plan and scenario
+PASS E4 and E5 shown as not done
+PASS eight claims and eight figures
+PASS keyboard focus moves
+PASS no script error or failed request, offline
+17 checks passed
