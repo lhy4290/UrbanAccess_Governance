@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T12:11:56Z
+Generated: 2026-12-29T12:12:49Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,7 +8,7 @@ Generated: 2026-12-29T12:11:56Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 275
+- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 284
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
