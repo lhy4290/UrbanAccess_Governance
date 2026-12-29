@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T10:19:28Z
+Generated: 2026-12-29T10:25:53Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,13 +8,13 @@ Generated: 2026-12-29T10:19:28Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 245
+- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 253
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 20/23 accepted · weighted 91.1%
-- Mandatory v3 deliverables: 0/5 accepted
+- Required v3 WBS: 21/23 accepted · weighted 94.1%
+- Mandatory v3 deliverables: 3/5 accepted
 - v3 gates: 4/6 accepted
 
 ## Portfolio checklist
@@ -30,10 +30,10 @@ Generated: 2026-12-29T10:19:28Z
 | D08 | Demo Video | recommended | not_started | — |
 | D09 | Future Research Proposal | recommended | not_started | — |
 | D01-V3 | English Research Brief (v3) | required | not_started | — |
-| D02-V3 | Literature Comparison Matrix (v3) | required | not_started | — |
+| D02-V3 | Literature Comparison Matrix (v3) | required | accepted | EV-0168;EV-0245;EV-0246;EV-0247 |
 | D03-V3 | Reproducible GitHub Repository (v3) | required | not_started | — |
-| D04-V3 | Experimental Evidence (v3) | required | not_started | — |
-| D05-V3 | Interactive Dashboard (v3) | required | not_started | — |
+| D04-V3 | Experimental Evidence (v3) | required | accepted | EV-0165;EV-0169;EV-0170;EV-0171;EV-0172;EV-0173;EV-0174;EV-0175;EV-0176;EV-0177;EV-0178;EV-0179;EV-0180;EV-0181;EV-0182;EV-0183;EV-0184;EV-0185;EV-0186;EV-0187;EV-0188;EV-0189;EV-0190;EV-0191;EV-0192;EV-0193;EV-0194;EV-0195;EV-0196;EV-0197;EV-0198;EV-0199;EV-0200;EV-0201;EV-0202;EV-0217;EV-0218;EV-0219;EV-0203;EV-0204;EV-0205;EV-0206;EV-0207;EV-0208;EV-0209;EV-0210;EV-0211;EV-0212;EV-0213;EV-0214;EV-0215;EV-0216;EV-0220;EV-0221;EV-0222;EV-0224;EV-0225;EV-0226;EV-0229;EV-0230;EV-0231;EV-0232;EV-0233;EV-0234;EV-0235;EV-0236;EV-0237 |
+| D05-V3 | Interactive Dashboard (v3) | required | accepted | EV-0238;EV-0239;EV-0240;EV-0241;EV-0242;EV-0243;EV-0244;EV-0248;EV-0249;EV-0250;EV-0251;EV-0252;EV-0253;EV-0254;EV-0255 |
 
 ## Gates
 - G0: Project initialized — accepted
@@ -51,7 +51,6 @@ Generated: 2026-12-29T10:19:28Z
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T085: Release QA and reproducibility (required)
 - T086: Iris self-directed journal and demo (required)
 - T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
 - T030: 英文 8–12 頁 technical report (recommended)
