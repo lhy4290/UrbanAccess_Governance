@@ -1,14 +1,21 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-28T16:08:16Z
+Generated: 2026-12-29T08:14:20Z
 
-**Portfolio readiness:** READY (internal only) · **Integrity:** PASS
+**v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
 - Required WBS: 26/26 accepted · weighted 100.0%
 - Recommended WBS: 30/38 accepted · weighted 62.8%
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 163
+- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 166
+
+## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
+**v3.0 portfolio readiness:** NOT READY
+
+- Required v3 WBS: 3/23 accepted · weighted 9.9%
+- Mandatory v3 deliverables: 0/5 accepted
+- v3 gates: 1/6 accepted
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -22,6 +29,11 @@ Generated: 2026-12-28T16:08:16Z
 | D07 | Research Poster | recommended | not_started | — |
 | D08 | Demo Video | recommended | not_started | — |
 | D09 | Future Research Proposal | recommended | not_started | — |
+| D01-V3 | English Research Brief (v3) | required | not_started | — |
+| D02-V3 | Literature Comparison Matrix (v3) | required | not_started | — |
+| D03-V3 | Reproducible GitHub Repository (v3) | required | not_started | — |
+| D04-V3 | Experimental Evidence (v3) | required | not_started | — |
+| D05-V3 | Interactive Dashboard (v3) | required | not_started | — |
 
 ## Gates
 - G0: Project initialized — accepted
@@ -31,13 +43,16 @@ Generated: 2026-12-28T16:08:16Z
 - G4: Core evidence — accepted
 - G5: Reproducibility and portfolio — accepted
 - G6: Portfolio release — accepted
+- G7: v3 Audit & change approval — accepted
+- G8: v3 Data / design lock — not_started
+- G9: v3 Set analysis and frozen-plan lock — not_started
+- G10: v3 Core research QA — not_started
+- G11: v3 Versioned portfolio acceptance — not_started
+- G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
-- T030: 英文 8–12 頁 technical report (recommended)
-- T031: 一頁英文海報、真實圖表、清晰引用和方法/限制；review。 (recommended)
-- T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
-- T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
+- T067: Literature and policy overlap (required)
+- T069: Data QA and original baseline reconciliation (required)
 - T034: 面試演練 (recommended)
 
 ## Blockers

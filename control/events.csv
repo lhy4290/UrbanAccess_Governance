@@ -238,3 +238,15 @@ EVT-000236,2026-12-28T14:43:55Z,Supervisor (self-review),task,T063,in_review,acc
 EVT-000237,2026-12-28T16:01:32Z,Supervisor (self-review),task,T064,not_started,in_progress,Localise existing verified study and explain results on GitHub,
 EVT-000238,2026-12-28T16:07:47Z,Supervisor (self-review),task,T064,in_progress,in_review,Bilingual platform and README verified with GitHub About and offline package checks,EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164
 EVT-000239,2026-12-28T16:07:50Z,Supervisor (self-review),task,T064,in_review,accepted,Self-review. Bilingual platform and README verified with GitHub About and offline package checks,EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164
+EVT-000240,2026-12-29T08:08:45Z,Supervisor (self-review),task,T065,not_started,in_progress,"Self-review. HEAD, status and registry hashes recorded. Originals preserved",
+EVT-000241,2026-12-29T08:08:48Z,Supervisor (self-review),task,T065,in_progress,in_review,"Self-review. HEAD, status and registry hashes recorded. Originals preserved",EV-0165;EV-0166
+EVT-000242,2026-12-29T08:08:51Z,Supervisor (self-review),task,T065,in_review,accepted,"Self-review. HEAD, status and registry hashes recorded. Originals preserved",EV-0165;EV-0166
+EVT-000243,2026-12-29T08:08:54Z,Supervisor (self-review),task,T066,not_started,in_progress,Iris replied 升級成v3. CR-021 and DEC-008 record scope and limits,
+EVT-000244,2026-12-29T08:08:57Z,Supervisor (self-review),task,T066,in_progress,in_review,Iris replied 升級成v3. CR-021 and DEC-008 record scope and limits,EV-0165;EV-0167
+EVT-000245,2026-12-29T08:09:00Z,Supervisor (self-review),task,T066,in_review,accepted,Iris replied 升級成v3. CR-021 and DEC-008 record scope and limits,EV-0165;EV-0167
+EVT-000246,2026-12-29T08:09:03Z,Supervisor (self-review),gate,G7,not_started,in_progress,"Iris replied 升級成v3 in this conversation, recorded by Supervisor as approval of CR-021 and VG0 only. G8, G9, G12, push and publication not approved",
+EVT-000247,2026-12-29T08:09:05Z,Supervisor (self-review),gate,G7,in_progress,in_review,"Iris replied 升級成v3 in this conversation, recorded by Supervisor as approval of CR-021 and VG0 only. G8, G9, G12, push and publication not approved",EV-0165;EV-0166;EV-0167
+EVT-000248,2026-12-29T08:09:08Z,Iris,gate,G7,in_review,accepted,"Iris replied 升級成v3 in this conversation, recorded by Supervisor as approval of CR-021 and VG0 only. G8, G9, G12, push and publication not approved",EV-0165;EV-0166;EV-0167
+EVT-000249,2026-12-29T08:09:11Z,Supervisor (self-review),task,T068,not_started,in_progress,"Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged",
+EVT-000250,2026-12-29T08:09:14Z,Supervisor (self-review),task,T068,in_progress,in_review,"Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged",EV-0165
+EVT-000251,2026-12-29T08:09:17Z,Supervisor (self-review),task,T068,in_review,accepted,"Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged",EV-0165

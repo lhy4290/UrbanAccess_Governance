@@ -3,21 +3,20 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新，請把人工備註留在區塊外。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-28T16:08:16Z
+更新時間（UTC） 2026-12-29T08:14:20Z
 
-**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
+v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064
+v3.0　**NOT READY** · 必要工單 3/23（加權 9.9%） · 必要作品 0/5 · 關卡 1/6
 
-已通過關卡　G0、G1、G2、G3、G4、G5、G6
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T068
+
+已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7
 
 ## 接續工作
 
-- **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
-- **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
-- **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
-- **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
-- **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
+- **T067 · not_started · D02-V3**　最接近六篇含 DOI/搜尋與重疊矩陣；policy context，不宣稱首創。
+- **T069 · not_started · RQ1 · E0-R · D03-V3;D04-V3**　核對版本、weights、CRS、95/93、候選、跨界、unreachable、舊 FIG/原 run。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
@@ -26,25 +25,29 @@ Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執�
 
 ## 最近異動
 
-- EVT-000239 · T064 · accepted · Supervisor (self-review)　Self-review. Bilingual platform and README verified with GitHub About and offline package checks　EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164
-- EVT-000238 · T064 · in_review · Supervisor (self-review)　Bilingual platform and README verified with GitHub About and offline package checks　EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164
-- EVT-000237 · T064 · in_progress · Supervisor (self-review)　Localise existing verified study and explain results on GitHub
-- EVT-000236 · T063 · accepted · Supervisor (self-review)　Self-review. GitHub preflight passed. Merge retained both histories. 21 tests and audit passed　EV-0154
-- EVT-000235 · T063 · in_review · Supervisor (self-review)　GitHub preflight passed. Merge retained both histories. 21 tests and audit passed　EV-0154
+- EVT-000251 · T068 · accepted · Supervisor (self-review)　Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged　EV-0165
+- EVT-000250 · T068 · in_review · Supervisor (self-review)　Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged　EV-0165
+- EVT-000249 · T068 · in_progress · Supervisor (self-review)　Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged
+- EVT-000248 · G7 · accepted · Iris　Iris replied 升級成v3 in this conversation, recorded by Supervisor as approval of CR-021 and VG0 only. G8, G9, G12, push and publication not approved　EV-0165;EV-0166;EV-0167
+- EVT-000247 · G7 · in_review · Supervisor (self-review)　Iris replied 升級成v3 in this conversation, recorded by Supervisor as approval of CR-021 and VG0 only. G8, G9, G12, push and publication not approved　EV-0165;EV-0166;EV-0167
 
 ## 最新跑次與證據
 
 - RUN-20261228-002 · E0 · real_modeled · succeeded　DS-20261228-001;DS-20261227-006;DS-20261227-011;DS-20261227-012;DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-028;DS-20261227-029;DS-20261227-030;DS-20261227-032;DS-20261227-034;DS-20261227-048;DS-20261227-049
 - RUN-20261228-001 · E0 · real · succeeded　DS-20261227-005
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
-- [EV-0164](portfolio/UrbanAccess-Decision-v2.zip) · verified　Bilingual platform and README verified with GitHub About and offline package checks
-- [EV-0163](portfolio/decision/shared.js) · verified　Bilingual platform and README verified with GitHub About and offline package checks
-- [EV-0162](portfolio/decision/language.css) · verified　Bilingual platform and README verified with GitHub About and offline package checks
+- [EV-0167](updates/urbanaccess_v3.0/RESEARCH_PLAN_v3.0.md) · verified　Research plan v3.0 approved for upgrade under CR-021
+- [EV-0166](docs/V3_baseline_snapshot.json) · verified　v2 state hashes before CR-021
+- [EV-0165](docs/V3_UPGRADE_2026-12-29.md) · verified　v3.0 upgrade reconciliation report
 
-[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012
+[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013
 <!-- urbanaccess:auto:end -->
 
 ## 接手備註
+
+2026-12-29 · 維護 · CLAUDE.md 與 AGENTS.md 同步。AGENTS.md 為唯一指令來源，新增第 8 節程式開發指引，CLAUDE.md 只匯入。未涉及研究工單或數值。
+
+2026-12-29 · CR-021 · T065、T066、T068、G7 · 升級至 v3.0，治理移轉完成，研究尚未開始。[對帳報告](docs/V3_UPGRADE_2026-12-29.md) EV-0165–0167。v2 結果與驗收未動，v3 進度另列。下一步為 T067 文獻、T069 資料對帳，再做 T070 路徑查核。T071 協定鎖定待 Iris 決定，見 [草案](docs/PROTOCOL_LOCK_v3.0_DRAFT.md)。H3、H4 高齡距離與舊情境重複（R013）。G9 批准前不得計算保留情境。專案 .venv 缺 scipy，完整測試須用 requirements-core.txt 環境。已提交至本機 Git，未推送。
 
 2026-12-29 · T064 / CR-020 · 英文與繁中切換、GitHub About、README 研究成果導讀，並修復三圖並列。現行入口 portfolio/decision/index.html。語系優先使用瀏覽器記憶，預設英文。表格欄名、展板與研究紀錄保留原文。原 README 存 docs/T063_README.md。重建 16 檔一致，解壓後兩套 Edge 測試、21 項單元測試與原表稽核通過。下一輪保留 dashboard.check_languages 回歸測試，CR-017 正式實驗仍待審。
 

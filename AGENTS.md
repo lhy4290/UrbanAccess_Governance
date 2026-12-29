@@ -58,3 +58,67 @@
 必要 D01 English Research Brief、D02 Literature Comparison Matrix、D03 Reproducible GitHub Repository（可為本地 Git；公開需批准）、D04 Experimental Evidence、D05 Interactive Dashboard。建議 D06 Technical Research Report、D07 Research Poster、D08 Demo Video、D09 Future Research Proposal。各項驗收以 docs/PORTFOLIO_ACCEPTANCE.md 和 portfolio.csv 為準。只有全部必要 deliverable accepted、核心 gate G0–G6 passed、驗證無錯、Iris 核准 G6 才能標 Portfolio readiness；這不代表 CSL 官方錄取或投稿成功。
 
 先做 E0–E3 和必要作品，再做 E4/E5；如截止提前，由 Iris 明確批准縮減版/延後項，並以未完成清楚揭露，不能標完整 readiness。
+
+## 7. v3.0 升級（CR-021，2026-12-29 Iris 批准）
+
+- 現行研究定位、題目與 RQ 以 updates/urbanaccess_v3.0/RESEARCH_PLAN_v3.0.md 為準。第 1 節為 v2 定位，保留作歷史基準。範圍、K=3、15 分鐘與 A0/A1/A2 參數不變。
+- 開工另讀該目錄的 EXPERIMENT_PROTOCOL、MIGRATION_AND_GOVERNANCE、PORTFOLIO_ACCEPTANCE，以及 docs/PROTOCOL_LOCK_v3.0_DRAFT.md。
+- v3 工單 T065–T087、gate G7–G12、作品 D01-V3–D05-V3 登錄於同一套 control/*.csv。control/v3_crosswalk.csv 對應計畫中的 U3/VG 編號。STATUS.md 分列 v2 與 v3，兩者進度不得相加。
+- v2 的 run、evidence、claim、圖與驗收保持原樣。v2 成果須經 v3 工單重新驗證才計入 v3。
+- VG1（G8）前不執行新的正式跑次。VG2（G9）經 Iris 批准前，不計算任何保留情境，試跑也不行。舊六情境只稱 historical。
+- v3 終點為 G12，須由 Iris 批准。G7、G8、G9、G12 不得由 AGENT 代簽。
+- E4/E5 與 D06–D09 沿用 T027–T033，待 G10 通過後才列為可啟動。
+
+## 8. 程式開發指引（Commands & Architecture）
+
+本檔是 Claude Code 與 Codex 等工具共用的唯一指令來源。CLAUDE.md 只匯入本檔，新增或修改規則一律改這裡。
+
+### Commands
+
+Run everything from the repository root: scripts use relative paths. Python 3.12.10 with `requirements-core.txt`. If an import of `scipy`, `shapely` or `networkx` fails, you are in the wrong or an incomplete environment (the local `.venv` was missing them on 2026-12-29), not looking at a code bug.
+
+```powershell
+python -m pip install -r requirements-core.txt
+
+python -X utf8 -m unittest discover -s tests                      # all tests
+python -X utf8 -m unittest tests.test_e2                          # one module
+python -X utf8 -m unittest tests.test_project_control.ControlTests.test_initial   # one test
+
+python -X utf8 tools/project_control.py validate                  # registry structure, hashes, provenance
+python -X utf8 tools/project_control.py report --write            # regenerates STATUS.md and the auto block of handoff.md
+python -X utf8 tools/project_control.py transition task T067 in_progress --actor "NAME" --reason "..."   # also: gate, portfolio; --evidence "EV-1;EV-2"
+python -X utf8 tools/audit.py                                     # recomputes published E1-E3 numbers from run CSVs
+```
+
+Website (also needs Playwright and installed Microsoft Edge). Build into a fresh directory next to `portfolio/boards`; the accepted `portfolio/decision` is hash-locked:
+
+```powershell
+python -m dashboard.build portfolio/decision-review
+python -m dashboard.check portfolio/decision-review
+python -m dashboard.check_languages portfolio/decision-review
+```
+
+There is no linter configured.
+
+### Architecture
+
+**Registries drive everything.** `control/*.csv` is a small relational database linked by IDs: source → dataset → run → evidence → claim, with tasks, gates and deliverables on top. `tools/project_control.py` checks it: file hashes, legal status history against the append-only `events.csv`, and recursive invalidation, so one changed file can invalidate every task, deliverable and gate that depends on it.
+
+**Hash-locked files.** Any path in `control/evidence.csv` or `datasets.csv`, or in a run manifest, must not change by a single byte. This includes `README.md`, `dashboard/build.py`, many `docs/` files, `portfolio/` and `results/runs/`. Check `evidence.csv` before editing a file; a real change needs a new evidence ID and reopening affected items. `.gitattributes` disables line-ending conversion for this reason, so preserve each file's existing line endings.
+
+**Historical evidence lives in Git.** Paths of the form `git/<commit>/...` are read by `tools/history_blob.py` from Git objects. Validation, the audit and the dashboard build therefore need full history: no shallow clones, no history rewriting.
+
+**v2 and v3 share the registries.** `control/v3_crosswalk.csv` marks which records are v3 (T065–T087, G7–G12, D01-V3–D05-V3) and maps them to plan IDs (U3-xxx, VGx). Progress is reported separately. Without that file the tool behaves as v2 only, which the test fixture `tests/T001-initial.zip` relies on.
+
+**Research pipeline.** `src/` holds pure computation scripts that take an output directory and input paths. `tools/*_run.py` wrap them: check gate, task status, input hashes and a clean Git tree for the relevant code, then write `results/runs/<RUN-ID>/` (config, env, log, manifest, outputs) and update `runs.csv`. Do not call `src/` scripts directly for formal results. The v2 wrappers hardcode task, dataset and config IDs, so v3 runs need new wrappers.
+
+1. E0 data: `population.py`, `clinics.py`, `network.py` (own OSM PBF parser), `sites.py`, `routes.py`
+2. E1 access: `travel.py` (times per model), `measure.py` (coverage)
+3. E2 siting: `mclp.py` (HiGHS maximum coverage, **exactly** K sites, although the v2 proposal text says ≤ K), `freeze.py` (locks a plan), `evaluate.py` (common scoring and full enumeration of tied optima)
+4. E3 stress: `stress.py` scores the frozen plans; the oracle re-solves only as a comparison bound
+
+Reachability is distance ≤ speed × threshold with no fixed time added, so scenarios with the same product are the same test for that age group.
+
+`tools/replay.py` reruns registered runs and compares bytes, but it **appends** to the registries: use it only in a separate clone. Raw data is excluded from Git, so `validate` fails in a clone until the snapshots are restored (see `docs/T025_repository.md`).
+
+**Website.** `portfolio/decision/` is generated, static and offline; it displays precomputed results only. `dashboard/build.py` combines hash-locked v1 assets from Git history (originally `research_web/`), the registries, and the `dashboard/` sources. Edit `dashboard/`, not the generated files. Chinese strings are in `dashboard/zh.tsv`. Figures come from `visualization/`.

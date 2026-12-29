@@ -63,3 +63,26 @@ T061,P7,8,recommended,1,Execution,S7 D05 離線驗收,T060,G6,D05,RQ1;RQ2;RQ3;RQ
 T062,P7,8,recommended,1,Execution,D05 保留 v2 清除舊版交付檔,T061,G6,D05,RQ1;RQ2;RQ3,E0;E1;E2;E3,舊版移出工作樹，歷史證據雜湊不變，驗證 v2 重建與離線操作,accepted,EV-0150;EV-0151;EV-0152;EV-0153,Supervisor (self-review),2026-12-28T14:35:41Z,Self-review. Retired legacy working copies. Historical hashes verified. Identical v2 rebuild and Edge replay passed,,2026-12-28T14:35:41Z
 T063,P7,8,recommended,1,Execution,D03 GitHub main 發布前驗收,T062,G6,D03;D05,RQ1;RQ2;RQ3,E0;E1;E2;E3,遠端歷史保留、發布邊界、完整性、測試及 dry-run,accepted,EV-0154,Supervisor (self-review),2026-12-28T14:43:55Z,Self-review. GitHub preflight passed. Merge retained both histories. 21 tests and audit passed,,2026-12-28T14:43:55Z
 T064,P7,8,recommended,1,Execution,雙語平台、README 與 GitHub About,T063,G6,D03;D05,RQ1;RQ2;RQ3,E1;E2;E3,雙語互動、原表核對、離線包、研究介紹及 GitHub 發布,accepted,EV-0155;EV-0156;EV-0157;EV-0158;EV-0159;EV-0160;EV-0161;EV-0162;EV-0163;EV-0164,Supervisor (self-review),2026-12-28T16:07:50Z,Self-review. Bilingual platform and README verified with GitHub About and offline package checks,,2026-12-28T16:07:50Z
+T065,V3-W1,9,required,3,Execution,Repo audit and legacy snapshot,,,D03-V3,RQ1,E0-R,實際路徑/HEAD、歷史狀態與 hashes、來源清單，原檔保留。,accepted,EV-0165;EV-0166,Supervisor (self-review),2026-12-29T08:08:51Z,"Self-review. HEAD, status and registry hashes recorded. Originals preserved",,2026-12-29T08:08:51Z
+T066,V3-W1,9,required,3,Iris,CR / research positioning approval,T065,,D03-V3,RQ1,E0-R,Iris CR 核准新版題目、RQ、scope、移轉；有寫入風險評估。,accepted,EV-0165;EV-0167,Supervisor (self-review),2026-12-29T08:09:00Z,Iris replied 升級成v3. CR-021 and DEC-008 record scope and limits,,2026-12-29T08:09:00Z
+T067,V3-W1,9,required,4,Execution,Literature and policy overlap,T066,G7,D02-V3,,,最接近六篇含 DOI/搜尋與重疊矩陣；policy context，不宣稱首創。,not_started,,,,,,
+T068,V3-W1,9,required,4,Execution,Registry and lineage migration,T066,G7,D03-V3;D04-V3,RQ1,E0-R,v2→v3 ID map、保留狀態；新版 validator 或 view 測試通過。,accepted,EV-0165,Supervisor (self-review),2026-12-29T08:09:17Z,"Self-review. ID map, version-aware validator and 24 tests passed. v2 states unchanged",,2026-12-29T08:09:17Z
+T069,V3-W1,9,required,5,Execution,Data QA and original baseline reconciliation,T066,G7,D03-V3;D04-V3,RQ1,E0-R,核對版本、weights、CRS、95/93、候選、跨界、unreachable、舊 FIG/原 run。,not_started,,,,,,
+T070,V3-W1,9,required,4,Execution,Route audit,T069,G7,D04-V3,RQ1,E0-R,20 組 OD 人工查核；本人可行走測、限制與記錄，無法現地則 owner 同意替代方案。,not_started,,,,,,
+T071,V3-W1,9,required,4,Execution,Design and scenario protocol lock,T067;T068;T069;T070,G7,D03-V3;D04-V3,RQ1,E0-R,Iris 核准名義、cardinality、precision、tie、未暴露場景與 QA protocol；保存 commit/hash。,not_started,,,,,,
+T072,V3-W2,10,required,5,Execution,Accessibility replay and saturation,T071,G8,D04-V3,RQ1,E1-R,A0/A1/A2 未四捨五入分母分子、15min 與指定 threshold，原圖對帳或差異說明。,not_started,,,,,,
+T073,V3-W2,10,required,5,Execution,First plan replay,T072,G8,D04-V3,RQ2,E2-R,三原 plan、lock/hash、原有資源/目標；solver gap，Jaccard 及 reference check。,not_started,,,,,,
+T074,V3-W2,10,required,5,Execution,Toy tests and feasible set benchmark,T071,G8,D03-V3;D04-V3,RQ2,E2-A,手算測試、同分集合、oracle、unreachable、固定 K；計算 feasibility 報告。,not_started,,,,,,
+T075,V3-W2,10,required,8,Execution,Optimal sets and common optima,T073;T074,G8,D04-V3,RQ2,E2-A,exact/bound/sample 區分，名義最佳值、交集存在性/可證計數、8 組舊主張對帳。,not_started,,,,,,
+T076,V3-W2,10,required,5,Execution,Tie-choice and regime sensitivity,T075,G8,D04-V3,RQ2,E2-A,事前 ID tie rule、threshold 比較、地理替代性、regret bounds 或樣本標註。,not_started,,,,,,
+T077,V3-W2,10,required,3,Execution,Freeze new plans before reserved tests,T076,G8,D04-V3,RQ2;RQ3;RQ4,E2-A;E3-H,原/新 Plan IDs SHA、tie rule、scenario role、previous exposure audit，Iris 批准凍結。,not_started,,,,,,
+T078,V3-W3,11,required,5,Execution,Historical stress replay and nominal matrix,T077,G9,D04-V3,RQ3;RQ4,E3-R,原六場景 historical、各名義交叉矩陣，固定方案/同 oracle、差異留存。,not_started,,,,,,
+T079,V3-W3,11,required,7,Execution,New reserved stress tests,T077,G9,D04-V3,RQ3;RQ4,E3-H,真正未用於選解的新場景，時間/版本證據、oracle vs fixed、失敗記錄、逐情境。,not_started,,,,,,
+T080,V3-W3,11,required,5,Execution,Equity and robustness interpretation,T078;T079,G9,D04-V3,RQ3;RQ4,E3-R;E3-H,mean/worst regret、年齡絕對/差距/空間分母、界與限制、不保證實際政策。,not_started,,,,,,
+T081,V3-W3,11,required,4,Execution,Independent reproduction and claim audit,T080,G9,D03-V3;D04-V3,RQ1;RQ2;RQ3;RQ4,E0-R;E2-A;E3-H,clean-run、回溯 hashes、code/env、claim evidence，失敗與修正留存。,not_started,,,,,,
+T082,V3-W4,12,required,4,Execution,v3 Scientific figures,T081,G10,D04-V3,,,FIG01–04 v3 可重生，原 SVG 不動，最優集合/公平/holdout 可讀，證據連結。,not_started,,,,,,
+T083,V3-W4,12,required,5,Execution,Interactive lab upgrade,T082,G10,D05-V3,,,Model/Decision/Stress/Evidence 真互動，Policy 有真實或 pending，scenario 不改 plan hash。,not_started,,,,,,
+T084,V3-W4,12,required,4,Execution,English brief and literature update,T082;T067,G10,D01-V3;D02-V3,,,2–3 頁英文，主張/數據有 CL/EV、否定首創、限制與個人貢獻。,not_started,,,,,,
+T085,V3-W4,12,required,3,Execution,Release QA and reproducibility,T083;T084,G10,D03-V3;D05-V3,,,瀏覽器互動/數據驗證、repo commands、重現、license，必要 D01–D05 v3 evidence。,not_started,,,,,,
+T086,V3-W4,12,required,4,Iris,Iris self-directed journal and demo,T081,G10,D01-V3;D03-V3,,,本人日誌、已批准參數測試、口頭說明 E2-A/E3-H/AI 協助，記錄 QA。,not_started,,,,,,
+T087,V3-W4,12,required,2,Iris,Final owner approval,T085;T086,G11,D01-V3;D02-V3;D03-V3;D04-V3;D05-V3,,,D01–D05 與版本驗收、無 integrity error、Iris 核准；必要不足明示 partial。,not_started,,,,,,

@@ -1,0 +1,13 @@
+﻿observation_id,figure,printed_run_labels,printed_value,unit,context,caution,status
+L01,FIG-01,"E0 / 001,005,008,009",89,demand origins,村里代表點,verify original run/data,unverified_legacy_figure
+L02,FIG-01,"E0 / 001,005,008,009",387629,registered adults,"pilot, registered population",verify original run/data,unverified_legacy_figure
+L03,FIG-01,"E0 / 001,005,008,009",282,candidate sites,hypothetical equal-cost,verify original run/data,unverified_legacy_figure
+L04,FIG-01,"E0 / 001,005,008,009",93 of 95,located clinics,"pilot clinics, outside incomplete",verify original run/data,unverified_legacy_figure
+L05,FIG-02,E1 / 015,100.00;93.86;85.24,percent,"65+, A0/A1/A2, 15 min, same population 116147",graph values rounded; verify numerator denominator,unverified_legacy_figure
+L06,FIG-03,E1 / 015,100.00,percent,A0 existing all-adult 15min,rounded; verify exact saturation,unverified_legacy_figure
+L07,FIG-03,E2 / 017–019,0;0;0.20,Jaccard,"first plans A0/A1,A0/A2,A1/A2",tie ambiguity,unverified_legacy_figure
+L08,FIG-03,E2 / 024,3.766;1.177;0,pp regret,A0/A1/A2 in A2 nominal reference,A2 advantage by construction,unverified_legacy_figure
+L09,FIG-04,"E2–E3 / 017–019,024,026–032",8,common optimal triples,figure textual claim; confirm enumeration completeness,not verified by this package,unverified_legacy_figure
+L10,FIG-03,E3 / 026–032,3.514;1.572;0.317,pp unweighted mean regret,six historical stress scenarios,not expected loss; not holdout,unverified_legacy_figure
+L11,FIG-03,E3 / 026–032,74.99;77.05;78.60,percent,"65+, 10min A0/A1/A2 frozen plans",verify underlying runs,unverified_legacy_figure
+L12,FIG-03,E3 / 026–032,11.80;10.90;13.62,pp,"signed age gaps, 10min A0/A1/A2 frozen plans",verify original precision,unverified_legacy_figure

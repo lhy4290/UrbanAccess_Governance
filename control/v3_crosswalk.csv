@@ -1,0 +1,42 @@
+plan_id,entity_type,control_id,version,after_gate,related_v2_ids,note
+U3-001,task,T065,v3,,,
+U3-002,task,T066,v3,,,
+U3-003,task,T067,v3,,T002;T021,
+U3-004,task,T068,v3,,,
+U3-005,task,T069,v3,,T005;T006;T007;T008;T009,
+U3-006,task,T070,v3,,T008,
+U3-007,task,T071,v3,,,
+U3-008,task,T072,v3,,T013,
+U3-009,task,T073,v3,,T015;T016,
+U3-010,task,T074,v3,,,
+U3-011,task,T075,v3,,T016,
+U3-012,task,T076,v3,,,
+U3-013,task,T077,v3,,,
+U3-014,task,T078,v3,,T018,
+U3-015,task,T079,v3,,,
+U3-016,task,T080,v3,,,
+U3-017,task,T081,v3,,,
+U3-018,task,T082,v3,,T019,
+U3-019,task,T083,v3,,T022;T054,
+U3-020,task,T084,v3,,T021;T023,
+U3-021,task,T085,v3,,T020;T025,
+U3-022,task,T086,v3,,,
+U3-023,task,T087,v3,,T026,
+D01-V3,portfolio,D01-V3,v3,,D01,
+D02-V3,portfolio,D02-V3,v3,,D02,
+D03-V3,portfolio,D03-V3,v3,,D03,
+D04-V3,portfolio,D04-V3,v3,,D04,
+D05-V3,portfolio,D05-V3,v3,,D05,
+VG0,gate,G7,v3,,,
+VG1,gate,G8,v3,,,
+VG2,gate,G9,v3,,,
+VG3,gate,G10,v3,,,
+VG4,gate,G11,v3,,,
+VG5,gate,G12,v3,,,
+U3-024,task,T027,v2,G10,T027,Optional v3 item reuses the existing task: E4 baseline
+U3-024b,task,T028,v2,G10,T028,Optional v3 item reuses the existing task: E4 epsilon sweep
+U3-025,task,T029,v2,G10,T029,Optional v3 item reuses the existing task: E5
+U3-026,task,T030,v2,G10,T030,Optional v3 item reuses the existing task: D06
+U3-027,task,T031,v2,G10,T031,Optional v3 item reuses the existing task: D07
+U3-028,task,T032,v2,G10,T032,Optional v3 item reuses the existing task: D08
+U3-029,task,T033,v2,G10,T033,Optional v3 item reuses the existing task: D09

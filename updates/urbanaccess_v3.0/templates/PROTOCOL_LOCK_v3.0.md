@@ -1,0 +1,15 @@
+# Protocol lock — draft
+- version / commit / date / Iris approval:
+- baseline DS IDs, sources, checksums:
+- I, J, G, F, scope, K= / ≤, budgets, constraints, data versions:
+- nominal models and thresholds; objective units, precision, gap/near-optimal tolerances:
+- E2-A feasibility benchmark, complete enumeration / certified bound / samples:
+- T1 tie rule, candidate ordering, optional T2/T3 rules:
+- fixed plan IDs/hash; date plan fixed:
+- design/historical scenarios IDs & params; prior exposure log:
+- reserved scenarios IDs & params, why reasonable and never previously evaluated:
+- oracle definition, denominators, all metrics, uncertainty assumptions:
+- no data leakage check, design vs holdout separation:
+- QA / site/route audit / reproduction criteria:
+- approval references, change request:
+- result interpretation / limitations:

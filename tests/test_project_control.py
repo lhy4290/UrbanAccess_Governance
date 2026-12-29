@@ -52,6 +52,34 @@ class ControlTests(unittest.TestCase):
         self.assertIn('Required WBS: 0/26 accepted',r)
         self.assertIn('NOT READY',r)
         self.assertTrue((self.root/'STATUS.md').is_file())
+    def v3(self,**extra):
+        self.append('tasks',dict(task_id='T065',phase='P8',week='9',priority='required',weight='3',owner='x',title='v3 task',acceptance_criteria='x',status='not_started'))
+        self.append('gates',dict(gate_id='G9',title='v3 freeze',acceptance_criteria='x',status='not_started'))
+        with (self.root/'control'/'v3_crosswalk.csv').open('w',encoding='utf-8',newline='') as f:
+            w=csv.writer(f);w.writerow(['plan_id','entity_type','control_id','version','after_gate','related_v2_ids','note'])
+            w.writerow(['U3-001','task','T065','v3','','',''])
+            w.writerow(['VG2','gate',extra.get('gate','G9'),'v3','','',''])
+            w.writerow(['HOLD','task','T001','v2','G9','',''])
+    def test_v3_separate_progress(self):
+        base=self.cli('report')
+        self.assertNotIn('v3',base)
+        self.v3();self.cli('validate')
+        r=self.cli('report','--write')
+        # v2 denominators are untouched by v3 rows, and v3 is reported on its own.
+        self.assertIn('- Required WBS: 0/26 accepted',r)
+        self.assertIn('- Gates: 0/7 accepted',r)
+        self.assertIn('Required v3 WBS: 0/1 accepted',r)
+        self.assertIn('**v3.0 portfolio readiness:** NOT READY',r)
+        self.assertNotIn('- T001:',r)  # held until G9
+        self.assertIn('必要工單 0/1',(self.root/'handoff.md').read_text(encoding='utf8'))
+    def test_v3_crosswalk_unknown_id(self):
+        self.v3(gate='G99')
+        self.assertIn('unknown control record G99',self.cli('validate',ok=False))
+    def test_reserved_run_needs_freeze_gate(self):
+        self.v3()
+        run=dict(run_id='RUN-X',experiment_id='E3-H',task_id='T065',status='running',data_class='real_modeled',started_at='2026-12-30T00:00:00Z')
+        self.append('runs',run)
+        self.assertIn('before plan freeze gate',self.cli('validate',ok=False))
     def test_handoff(self):
         p=self.root/'handoff.md'
         self.cli('report','--write')

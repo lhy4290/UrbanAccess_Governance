@@ -8,3 +8,8 @@ D06,Technical Research Report,recommended,T030,8–12頁英文研究報告、實
 D07,Research Poster,recommended,T031,一頁英文海報、真實圖表、限制與來源,not_started,,,,,,
 D08,Demo Video,recommended,T032,2–3分鐘英文研究與操作影片、授權/實際結果,not_started,,,,,,
 D09,Future Research Proposal,recommended,T033,一頁 CSL 互補與未來研究方向，不冒稱合作,not_started,,,,,,
+D01-V3,English Research Brief (v3),required,T084;T086,2–3頁，研究問題，已見 v2 findings/修訂緣由，E2-A exact vs partial，E3-H 及公平性，限制，文獻及本人貢獻,not_started,,,,,,
+D02-V3,Literature Comparison Matrix (v3),required,T067;T084,至少六篇最接近文獻，DOI/全文 vs 摘要/查詢日期/重疊/差異；政策條件分開,not_started,,,,,,
+D03-V3,Reproducible GitHub Repository (v3),required,T065;T066;T068;T069;T071;T074;T081;T085;T086,可執行，本地 Git 可接受，合法資料來源/擷取，鎖定環境、tests、clean-room 重跑、現有 v2 快照，v3 code/commit,not_started,,,,,,
+D04-V3,Experimental Evidence (v3),required,T068;T069;T070;T071;T072;T073;T074;T075;T076;T077;T078;T079;T080;T081;T082,E0-R/E1-R/E2-R/E2-A/E3-R/E3-H；圖版、基準對帳、共同最優解/同分界或抽樣明示、凍結與 oracle、人口分母及公平性,not_started,,,,,,
+D05-V3,Interactive Dashboard (v3),required,T083;T085,Model/Decision/Stress Evidence 真正互動；Policy Lab 顯示已驗證描述性取捨或 pending E4/E5；數字一致，site+run trace，old/new figs,not_started,,,,,,

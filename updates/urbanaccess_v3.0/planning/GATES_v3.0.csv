@@ -1,0 +1,7 @@
+﻿proposed_gate_id,title,required_tasks,depends_on,approval_role,acceptance_criteria,status,actual_gate_id,review_evidence_ids
+VG0,Audit & change approval,U3-001;U3-002,,Iris,有基準快照、實際 diff 與批准 CR,not_started,,
+VG1,Data / design lock,U3-003;U3-004;U3-005;U3-006;U3-007,VG0,Iris,資料 QA、初步路徑、registry 與新協定鎖定,not_started,,
+VG2,Set analysis and frozen-plan lock,U3-008;U3-009;U3-010;U3-011;U3-012;U3-013,VG1,Iris,E2-A 證明狀態與 frozen plans、scenario exposure check；不預設結論,not_started,,
+VG3,Core research QA,U3-014;U3-015;U3-016;U3-017,VG2,Supervisor,歷史/保留評估、真實證據與重現、claim audit,not_started,,
+VG4,Versioned portfolio acceptance,U3-018;U3-019;U3-020;U3-021;U3-022,VG3,Supervisor,D01–D05 v3 驗收、個人貢獻與可運作平台,not_started,,
+VG5,Final release,U3-023,VG4,Iris,最終核准、validator 無錯，缺項不得 ready,not_started,,

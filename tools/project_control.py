@@ -19,7 +19,18 @@ TRANSITIONS={
  'deferred':{'in_progress'}}
 TERMINAL_RUN={'succeeded','failed','infeasible','timeout'}
 DATA_CLASSES={'real','real_modeled','synthetic','documentation'}
-REAL_CORE={'T013':{'E1'},'T015':{'E2'},'T016':{'E2'},'T018':{'E3'},'T019':{'E2','E3'},'D04':{'E1','E2','E3'}}
+REAL_CORE={'T013':{'E1'},'T015':{'E2'},'T016':{'E2'},'T018':{'E3'},'T019':{'E2','E3'},'D04':{'E1','E2','E3'},
+ 'T072':{'E1-R'},'T073':{'E2-R'},'T075':{'E2-A'},'T078':{'E3-R'},'T079':{'E3-H'},
+ 'D04-V3':{'E0-R','E1-R','E2-R','E2-A','E3-R','E3-H'}}
+EXPERIMENTS={f'E{x}' for x in range(6)}|{'E0-R','E1-R','E2-R','E2-A','E3-R','E3-H'}
+# Optional version map. Without the file every record is v2 and output is unchanged.
+CROSSWALK='v3_crosswalk.csv'
+def crosswalk(root):
+    p=root/'control'/CROSSWALK
+    if not p.is_file():return []
+    with p.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
+def v3_id(rows,plan_id):
+    return next((r['control_id'] for r in rows if r['plan_id']==plan_id and r['version']=='v3'),None)
 def split(s): return [x.strip() for x in (s or '').split(';') if x.strip()]
 def now(): return datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z')
 def sha(path):
@@ -56,6 +67,7 @@ def validate(root,tables):
         for ref in ids:
             if ref not in indexes[target]:err(n,i,f'{field} unknown {ref}')
         return ids
+    xwalk=crosswalk(root)
     def pathcheck(n,i,pathval,digest,field):
         if not pathval or not digest: err(n,i,f'{field} path/hash missing');return None
         if n=='evidence' and pathval.startswith('git/'):
@@ -84,6 +96,15 @@ def validate(root,tables):
             if not i or i in indexes[n]:err(n,i,'empty or duplicate ID')
             else:indexes[n][i]=r
             if None in r or any(v is None for v in r.values()):err(n,i,'malformed CSV row')
+    seen=set()
+    for r in xwalk:
+        i=r.get('plan_id') or ''; n=ENTITY.get(r.get('entity_type')); c=r.get('control_id')
+        if not i or i in seen:err('crosswalk',i,'empty or duplicate plan_id')
+        seen.add(i)
+        if not n or c not in indexes[n]:err('crosswalk',i,f'unknown control record {c}')
+        if r.get('version') not in {'v2','v3'}:err('crosswalk',i,'invalid version')
+        for g in split(r.get('after_gate')):
+            if g not in indexes['gates']:err('crosswalk',i,f'unknown after_gate {g}')
     for n in ['tasks','portfolio','gates']:
         for i,r in indexes[n].items():
             status=r.get('status')
@@ -146,7 +167,7 @@ def validate(root,tables):
         status=r.get('status'); cl=r.get('data_class')
         if status not in TERMINAL_RUN|{'planned','running'}:err(n,i,'invalid run status')
         if cl not in DATA_CLASSES:err(n,i,'invalid data_class')
-        if r.get('experiment_id') not in {f'E{x}' for x in range(6)}:err(n,i,'invalid experiment_id')
+        if r.get('experiment_id') not in EXPERIMENTS:err(n,i,'invalid experiment_id')
         if status in TERMINAL_RUN:
             req(n,i,r,'task_id','scope_id','config_path','config_sha256','code_commit','env_path','env_sha256','command','started_at','ended_at','manifest_path','manifest_sha256','log_path','log_sha256')
             for k in ['started_at','ended_at']:
@@ -169,12 +190,17 @@ def validate(root,tables):
                 for d in ref:
                     dr=indexes['datasets'].get(d,{})
                     if synthetic_ancestry(d):err(n,i,'real run references synthetic dataset/ancestry')
-                    if r.get('experiment_id')!='E0' and dr.get('status')!='qa_passed':err(n,i,f'{d}: research input not QA-passed')
-            if r.get('experiment_id') in {'E2','E3','E4','E5'} and status=='succeeded':
+                    if r.get('experiment_id') not in {'E0','E0-R'} and dr.get('status')!='qa_passed':err(n,i,f'{d}: research input not QA-passed')
+            if r.get('experiment_id') in {'E2','E3','E4','E5','E2-R','E2-A','E3-R','E3-H'} and status=='succeeded':
                 req(n,i,r,'objective_id','k','scenario_ids','solver_status')
-                if r.get('experiment_id') in {'E2','E3'}:
+                if r.get('experiment_id') in {'E2','E3','E2-R','E3-R','E3-H'}:
                     req(n,i,r,'plan_id','plan_path','plan_sha256')
                     pathcheck(n,i,r.get('plan_path'),r.get('plan_sha256'),'frozen plan')
+        if r.get('experiment_id')=='E3-H' and status in TERMINAL_RUN|{'running'}:
+            g=indexes['gates'].get(v3_id(xwalk,'VG2'),{})
+            a,b=g.get('reviewed_at',''),r.get('started_at','')
+            if g.get('status')!='accepted' or not is_time(a) or not is_time(b) or datetime.fromisoformat(a.replace('Z','+00:00'))>=datetime.fromisoformat(b.replace('Z','+00:00')):
+                err(n,i,'reserved scenario run before plan freeze gate (VG2) approval')
     for i,r in indexes['evidence'].items():
         n='evidence';cl=r.get('data_class'); status=r.get('status')
         if cl not in DATA_CLASSES:err(n,i,'invalid evidence class')
@@ -297,27 +323,41 @@ def validate(root,tables):
 
 def report(root,tables,errors,invalid,*,write=False):
     def valid(n,r):return r.get('status')=='accepted' and (n,r[ID_FIELDS[n]]) not in invalid
-    def stats(n,priority):
-        rows=[r for r in tables[n] if r.get('priority')==priority]
+    xwalk=crosswalk(root); v3={r['control_id'] for r in xwalk if r['version']=='v3'}
+    def rowsof(n,version):return [r for r in tables[n] if (r[ID_FIELDS[n]] in v3)==(version=='v3')]
+    def stats(n,priority,version='v2'):
+        rows=[r for r in rowsof(n,version) if r.get('priority')==priority]
         accepted=[r for r in rows if valid(n,r)]
         def wt(rr):return sum(float(r['weight']) for r in rr)
         return (len(accepted),len(rows),round(100*wt(accepted)/wt(rows),1) if n=='tasks' and rows else None)
     rq=stats('tasks','required');op=stats('tasks','recommended');dp=stats('portfolio','required');do=stats('portfolio','recommended')
-    gs=sum(valid('gates',r) for r in tables['gates'])
+    g2=rowsof('gates','v2');gs=sum(valid('gates',r) for r in g2)
     ready=not errors and dp[:2]==(5,5) and gs==7 and any(r['task_id']=='T026' and valid('tasks',r) for r in tables['tasks'])
-    out=['# UrbanAccess status (generated; do not edit)',f'Generated: {now()}','',f'**Portfolio readiness:** {"READY (internal only)" if ready else "NOT READY"} · **Integrity:** {"PASS" if not errors else "FAIL"}','',
+    v3s=None
+    if v3:
+        t3=stats('tasks','required','v3');d3=stats('portfolio','required','v3');g3=rowsof('gates','v3');n3=sum(valid('gates',r) for r in g3)
+        ready3=not errors and t3[0]==t3[1]>0 and d3[:2]==(5,5) and n3==len(g3)>0
+        v3s=(ready3,t3,d3,n3,len(g3))
+    out=['# UrbanAccess status (generated; do not edit)',f'Generated: {now()}','',f'**{"v2.0 portfolio" if v3 else "Portfolio"} readiness:** {"READY (internal only)" if ready else "NOT READY"} · **Integrity:** {"PASS" if not errors else "FAIL"}','',
          f'- Required WBS: {rq[0]}/{rq[1]} accepted · weighted {rq[2]}%',
          f'- Recommended WBS: {op[0]}/{op[1]} accepted · weighted {op[2]}%',
          f'- Mandatory deliverables: {dp[0]}/{dp[1]} accepted',
-         f'- Recommended deliverables: {do[0]}/{do[1]} accepted',f'- Gates: {gs}/{len(tables["gates"])} accepted',
+         f'- Recommended deliverables: {do[0]}/{do[1]} accepted',f'- Gates: {gs}/{len(g2)} accepted',
          f'- Source candidates: {sum(r.get("status")=="candidate" for r in tables["sources"])}; dataset snapshots: {len(tables["datasets"])}; runs: {len(tables["runs"])}; verified evidence: {sum(r.get("status")=="verified" and ("evidence",r["evidence_id"]) not in invalid for r in tables["evidence"])}','',
          '## Portfolio checklist','| ID | Deliverable | Priority | State | Verified evidence |','|---|---|---|---|---|']
+    if v3:
+        i=out.index('## Portfolio checklist')
+        out[i:i]=['## v3.0 upgrade (separate progress; v2 results do not count until re-validated)',
+            f'**v3.0 portfolio readiness:** {"READY (internal only)" if ready3 else "NOT READY"}','',
+            f'- Required v3 WBS: {t3[0]}/{t3[1]} accepted · weighted {t3[2]}%',
+            f'- Mandatory v3 deliverables: {d3[0]}/{d3[1]} accepted',f'- v3 gates: {n3}/{len(g3)} accepted','']
     for r in tables['portfolio']:
         out.append(f'| {r["deliverable_id"]} | {r["name"]} | {r["priority"]} | {r["status"]}{" (invalid)" if ("portfolio",r["deliverable_id"]) in invalid else ""} | {r["evidence_ids"] or "—"} |')
     out+=['','## Gates']+[f'- {r["gate_id"]}: {r["title"]} — {r["status"]}' for r in tables['gates']]
     accepted={r['task_id'] for r in tables['tasks'] if valid('tasks',r)}
     gates={r['gate_id'] for r in tables['gates'] if valid('gates',r)}
-    nexts=[r for r in tables['tasks'] if r['status'] in {'not_started','in_progress','reopened'} and set(split(r['depends_on']))<=accepted and set(split(r.get('gate_required')))<=gates and ('tasks',r['task_id']) not in invalid]
+    hold={r['control_id']:set(split(r.get('after_gate'))) for r in xwalk}
+    nexts=[r for r in tables['tasks'] if hold.get(r['task_id'],set())<=gates and r['status'] in {'not_started','in_progress','reopened'} and set(split(r['depends_on']))<=accepted and set(split(r.get('gate_required')))<=gates and ('tasks',r['task_id']) not in invalid]
     nexts.sort(key=lambda r:(r['priority']!='required',int(r['week']),r['task_id']))
     out+=['','## Next eligible tasks']+([f'- {r["task_id"]}: {r["title"]} ({r["priority"]})' for r in nexts[:8]] or ['- None; check gates, blockers, or validation.'])
     out+=['','## Blockers']+([f'- {r["task_id"]}: {r["blocker"]}' for r in tables['tasks'] if r['status']=='blocked'] or ['- None recorded.'])
@@ -326,13 +366,13 @@ def report(root,tables,errors,invalid,*,write=False):
     content='\n'.join(out)+'\n'
     if write:
         (root/'STATUS.md').write_text(content,encoding='utf-8',newline='\n')
-        update_handoff(root,tables,errors,invalid,out[1],rq,dp,gs,ready,nexts,accepted,gates)
+        update_handoff(root,tables,errors,invalid,out[1],rq,dp,gs,ready,nexts,accepted,gates,len(g2),v3s)
     return content
 
 START='<!-- urbanaccess:auto:start -->'
 END='<!-- urbanaccess:auto:end -->'
 
-def update_handoff(root,tables,errors,invalid,stamp,rq,dp,gs,ready,nexts,accepted,gates):
+def update_handoff(root,tables,errors,invalid,stamp,rq,dp,gs,ready,nexts,accepted,gates,g2,v3s=None):
     path=root/'handoff.md'
     old=path.read_bytes().decode('utf-8') if path.exists() else (
         '# UrbanAccess｜研究交接\n\n'+START+'\n'+END+'\n\n## 接手備註\n')
@@ -341,7 +381,8 @@ def update_handoff(root,tables,errors,invalid,stamp,rq,dp,gs,ready,nexts,accepte
     before,body=old.split(START)
     after=body.split(END)[1]
     lines=['',stamp.replace('Generated:','更新時間（UTC）'), '',
-           f'**{"READY（內部）" if ready else "NOT READY"}** · 完整性 {"FAIL" if errors else "PASS"} · 必要工單 {rq[0]}/{rq[1]}（加權 {rq[2]}%） · 必要作品 {dp[0]}/{dp[1]} · 關卡 {gs}/{len(tables["gates"])}',
+           f'{"v2.0　" if v3s else ""}**{"READY（內部）" if ready else "NOT READY"}** · 完整性 {"FAIL" if errors else "PASS"} · 必要工單 {rq[0]}/{rq[1]}（加權 {rq[2]}%） · 必要作品 {dp[0]}/{dp[1]} · 關卡 {gs}/{g2}',
+           *([f'\nv3.0　**{"READY（內部）" if v3s[0] else "NOT READY"}** · 必要工單 {v3s[1][0]}/{v3s[1][1]}（加權 {v3s[1][2]}%） · 必要作品 {v3s[2][0]}/{v3s[2][1]} · 關卡 {v3s[3]}/{v3s[4]}'] if v3s else []),
            '', '已驗收工單　'+ '、'.join(sorted(accepted)), '',
            '已通過關卡　'+ '、'.join(sorted(gates)), '', '## 接續工作','']
     if errors:

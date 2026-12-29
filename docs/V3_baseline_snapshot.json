@@ -1,0 +1,34 @@
+{
+ "purpose": "v2 state immediately before CR-021 (v3.0 upgrade)",
+ "head": "953222fb4e2af34cd8a976040305effb3083707f",
+ "branch": "main",
+ "untracked_before": [
+  "UrbanAccess_Research_Plan_v3.0.md",
+  "UrbanAccess_v3.0_Upgrade/"
+ ],
+ "v2": {
+  "required": "26/26",
+  "gates": "7/7",
+  "mandatory_deliverables": "5/5",
+  "integrity": "PASS"
+ },
+ "sha256": {
+  "control/changes.csv": "348381cc833317b6e5e2d167533a0e02b83e15f488bc8f9f124fe003aebd3653",
+  "control/claims.csv": "f3752b7d55c1e2d6d54b50b6cc293fe7541ef849d6a7336453d8661f56b44306",
+  "control/datasets.csv": "534e69a3284e086a82f834eeb2ea0c025074b64711c1e6f83daf70febfde9c61",
+  "control/decisions.csv": "599cf972b8ac6f24e0701f7e32b50f247a7355b3c0d4b605d66236a7de834603",
+  "control/events.csv": "5d541df3f164371e04d1b17e87fcef2a76d98b5eed2ecdd8004887402e7baf94",
+  "control/evidence.csv": "4a70abdbf1b53fe6590ae89c17d8f8dd510aa798c128f26f3cd982d4a6c6b5b1",
+  "control/gates.csv": "044b73a427bed78d5a3bc8b5213a28a32732b17c89f05b1b93dbd6d70611036e",
+  "control/portfolio.csv": "c48a91e2d29306ef0f939fd738fe52a09e191ca8bed6a039a92a7a8f075a3401",
+  "control/risks.csv": "cc111a8755d306cb608caca9cfc8b887a1ee3c1cc2b9185ce1867157568ce382",
+  "control/runs.csv": "8526c062405fa8d8e01f3e37bc9b952951048c3df3e51c9ea6e6d23427f036bb",
+  "control/sources.csv": "47f94aab7bed331ecb27cdb5efc497a7327d242a3ccd5d2f42f5a5c557720865",
+  "control/tasks.csv": "9a24dbcd08e6a0051557fd603f0d814cf2ebd7835de517255c3a774385f0e7ab",
+  "STATUS.md": "a720f01b94a5c481c0045bcaddf42a2cc812c0db1a35fc5010d8799a7331cc33",
+  "handoff.md": "1a619075fb617bf672dc39a38b557ba85cc1b5eccb2a76e6cc247cf9d1235da2",
+  "AGENTS.md": "f7d876877392e6e5d4a89608f89119a922056a05f9fbd3158fa6d17b06814cbd",
+  "tools/project_control.py": "afc2f799602c12a6345d067da446e8c49cd5cada424ea2e0d6e75e85c1ac7273",
+  "tests/test_project_control.py": "87d5632bec909d7926afbc7d319c2a56045fe19ac546f3558d1c0719b6fc747d"
+ }
+}

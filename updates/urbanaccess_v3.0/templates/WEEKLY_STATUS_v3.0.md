@@ -1,0 +1,12 @@
+# Weekly v3 progress
+- Date / week / repo version / responsible reviewer:
+- v2 historical baseline (do not reset): accepted, status snapshot ref:
+- v3 required weight accepted / total; optional separately:
+- v3 gates; D01–D05 v3 status (linked evidence):
+- Tasks completed/reopened/blocked (IDs, hashes and reasons):
+- New experiments/failed runs/config/scenario roles/plan hashes:
+- Scientific findings contrasted with previous hypothesis:
+- Risks and scope changes/CRs:
+- Iris personal work and validation (owner confirms):
+- Next eligible tasks & decisions required:
+- Validation, reproducibility, test report:
