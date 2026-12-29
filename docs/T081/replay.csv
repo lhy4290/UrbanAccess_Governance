@@ -1,0 +1,207 @@
+run_id,job,version,exit_code,file,result
+RUN-20261229-001,coords,R,0,qa.json,bytes
+RUN-20261229-001,coords,R,0,residential.csv,bytes
+RUN-20261229-002,access,P,0,coverage.csv,bytes
+RUN-20261229-002,access,P,0,qa.json,bytes
+RUN-20261229-002,access,P,0,reconcile.csv,bytes
+RUN-20261229-002,access,P,0,saturation.csv,bytes
+RUN-20261229-003,access,R,0,coverage.csv,bytes
+RUN-20261229-003,access,R,0,qa.json,bytes
+RUN-20261229-003,access,R,0,saturation.csv,bytes
+RUN-20261229-004,first,P,0,overlap.csv,bytes
+RUN-20261229-004,first,P,0,plan.json,bytes
+RUN-20261229-004,first,P,0,replay.csv,bytes
+RUN-20261229-005,sets,P,0,distance.csv,bytes
+RUN-20261229-005,sets,P,0,members_A0_10.npy,bytes
+RUN-20261229-005,sets,P,0,members_A0_15.npy,bytes
+RUN-20261229-005,sets,P,0,members_A0_20.npy,bytes
+RUN-20261229-005,sets,P,0,members_A1.csv,bytes
+RUN-20261229-005,sets,P,0,members_A1_10.npy,bytes
+RUN-20261229-005,sets,P,0,members_A1_15.npy,bytes
+RUN-20261229-005,sets,P,0,members_A1_20.npy,bytes
+RUN-20261229-005,sets,P,0,members_A2.csv,bytes
+RUN-20261229-005,sets,P,0,members_A2_10.npy,bytes
+RUN-20261229-005,sets,P,0,members_A2_15.npy,bytes
+RUN-20261229-005,sets,P,0,members_A2_20.npy,bytes
+RUN-20261229-005,sets,P,0,plan_A0.json,bytes
+RUN-20261229-005,sets,P,0,plan_A1.json,bytes
+RUN-20261229-005,sets,P,0,plan_A2.json,bytes
+RUN-20261229-005,sets,P,0,qa.json,except time
+RUN-20261229-005,sets,P,0,relations.csv,bytes
+RUN-20261229-005,sets,P,0,sets.csv,bytes
+RUN-20261229-006,sets,R,0,distance.csv,bytes
+RUN-20261229-006,sets,R,0,members_A0_10.npy,bytes
+RUN-20261229-006,sets,R,0,members_A0_15.npy,bytes
+RUN-20261229-006,sets,R,0,members_A0_20.npy,bytes
+RUN-20261229-006,sets,R,0,members_A1.csv,bytes
+RUN-20261229-006,sets,R,0,members_A1_10.npy,bytes
+RUN-20261229-006,sets,R,0,members_A1_15.npy,bytes
+RUN-20261229-006,sets,R,0,members_A1_20.npy,bytes
+RUN-20261229-006,sets,R,0,members_A2.csv,bytes
+RUN-20261229-006,sets,R,0,members_A2_10.npy,bytes
+RUN-20261229-006,sets,R,0,members_A2_15.npy,bytes
+RUN-20261229-006,sets,R,0,members_A2_20.npy,bytes
+RUN-20261229-006,sets,R,0,plan_A0.json,bytes
+RUN-20261229-006,sets,R,0,plan_A1.json,bytes
+RUN-20261229-006,sets,R,0,plan_A2.json,bytes
+RUN-20261229-006,sets,R,0,qa.json,except time
+RUN-20261229-006,sets,R,0,relations.csv,bytes
+RUN-20261229-006,sets,R,0,sets.csv,bytes
+RUN-20261229-008,ambiguity,R,0,bounds.csv,bytes
+RUN-20261229-008,ambiguity,R,0,nearest_member.csv,bytes
+RUN-20261229-008,ambiguity,R,0,qa.json,bytes
+RUN-20261229-008,ambiguity,R,0,site_use.csv,bytes
+RUN-20261229-007,ambiguity,P,0,bounds.csv,bytes
+RUN-20261229-007,ambiguity,P,0,nearest_member.csv,bytes
+RUN-20261229-007,ambiguity,P,0,qa.json,bytes
+RUN-20261229-007,ambiguity,P,0,site_use.csv,bytes
+RUN-20261229-009,NOM_A0,P,0,bounds.csv,bytes
+RUN-20261229-009,NOM_A0,P,0,frozen.json,bytes
+RUN-20261229-009,NOM_A0,P,0,groups.csv,bytes
+RUN-20261229-009,NOM_A0,P,0,qa.json,except time
+RUN-20261229-009,NOM_A0,P,0,scores.csv,bytes
+RUN-20261229-011,NOM_A2,P,0,bounds.csv,bytes
+RUN-20261229-011,NOM_A2,P,0,frozen.json,bytes
+RUN-20261229-011,NOM_A2,P,0,groups.csv,bytes
+RUN-20261229-011,NOM_A2,P,0,qa.json,except time
+RUN-20261229-011,NOM_A2,P,0,scores.csv,bytes
+RUN-20261229-014,THRESHOLD_10,P,0,bounds.csv,bytes
+RUN-20261229-014,THRESHOLD_10,P,0,frozen.json,bytes
+RUN-20261229-014,THRESHOLD_10,P,0,groups.csv,bytes
+RUN-20261229-014,THRESHOLD_10,P,0,qa.json,except time
+RUN-20261229-014,THRESHOLD_10,P,0,scores.csv,bytes
+RUN-20261229-012,SLOW_2_4,P,0,bounds.csv,bytes
+RUN-20261229-012,SLOW_2_4,P,0,frozen.json,bytes
+RUN-20261229-012,SLOW_2_4,P,0,groups.csv,bytes
+RUN-20261229-012,SLOW_2_4,P,0,qa.json,except time
+RUN-20261229-012,SLOW_2_4,P,0,scores.csv,bytes
+RUN-20261229-013,OLDER_3_6,P,0,bounds.csv,bytes
+RUN-20261229-013,OLDER_3_6,P,0,frozen.json,bytes
+RUN-20261229-013,OLDER_3_6,P,0,groups.csv,bytes
+RUN-20261229-013,OLDER_3_6,P,0,qa.json,except time
+RUN-20261229-013,OLDER_3_6,P,0,scores.csv,bytes
+RUN-20261229-010,NOM_A1,P,0,bounds.csv,bytes
+RUN-20261229-010,NOM_A1,P,0,frozen.json,bytes
+RUN-20261229-010,NOM_A1,P,0,groups.csv,bytes
+RUN-20261229-010,NOM_A1,P,0,qa.json,except time
+RUN-20261229-010,NOM_A1,P,0,scores.csv,bytes
+RUN-20261229-017,NOM_A0,R,0,bounds.csv,bytes
+RUN-20261229-017,NOM_A0,R,0,frozen.json,bytes
+RUN-20261229-017,NOM_A0,R,0,groups.csv,bytes
+RUN-20261229-017,NOM_A0,R,0,qa.json,except time
+RUN-20261229-017,NOM_A0,R,0,scores.csv,bytes
+RUN-20261229-015,THRESHOLD_20,P,0,bounds.csv,bytes
+RUN-20261229-015,THRESHOLD_20,P,0,frozen.json,bytes
+RUN-20261229-015,THRESHOLD_20,P,0,groups.csv,bytes
+RUN-20261229-015,THRESHOLD_20,P,0,qa.json,except time
+RUN-20261229-015,THRESHOLD_20,P,0,scores.csv,bytes
+RUN-20261229-016,CROSS_BOUNDARY,P,0,bounds.csv,bytes
+RUN-20261229-016,CROSS_BOUNDARY,P,0,frozen.json,bytes
+RUN-20261229-016,CROSS_BOUNDARY,P,0,groups.csv,bytes
+RUN-20261229-016,CROSS_BOUNDARY,P,0,qa.json,except time
+RUN-20261229-016,CROSS_BOUNDARY,P,0,scores.csv,bytes
+RUN-20261229-018,NOM_A1,R,0,bounds.csv,bytes
+RUN-20261229-018,NOM_A1,R,0,frozen.json,bytes
+RUN-20261229-018,NOM_A1,R,0,groups.csv,bytes
+RUN-20261229-018,NOM_A1,R,0,qa.json,except time
+RUN-20261229-018,NOM_A1,R,0,scores.csv,bytes
+RUN-20261229-019,NOM_A2,R,0,bounds.csv,bytes
+RUN-20261229-019,NOM_A2,R,0,frozen.json,bytes
+RUN-20261229-019,NOM_A2,R,0,groups.csv,bytes
+RUN-20261229-019,NOM_A2,R,0,qa.json,except time
+RUN-20261229-019,NOM_A2,R,0,scores.csv,bytes
+RUN-20261229-020,SLOW_2_4,R,0,bounds.csv,bytes
+RUN-20261229-020,SLOW_2_4,R,0,frozen.json,bytes
+RUN-20261229-020,SLOW_2_4,R,0,groups.csv,bytes
+RUN-20261229-020,SLOW_2_4,R,0,qa.json,except time
+RUN-20261229-020,SLOW_2_4,R,0,scores.csv,bytes
+RUN-20261229-021,OLDER_3_6,R,0,bounds.csv,bytes
+RUN-20261229-021,OLDER_3_6,R,0,frozen.json,bytes
+RUN-20261229-021,OLDER_3_6,R,0,groups.csv,bytes
+RUN-20261229-021,OLDER_3_6,R,0,qa.json,except time
+RUN-20261229-021,OLDER_3_6,R,0,scores.csv,bytes
+RUN-20261229-022,THRESHOLD_10,R,0,bounds.csv,bytes
+RUN-20261229-022,THRESHOLD_10,R,0,frozen.json,bytes
+RUN-20261229-022,THRESHOLD_10,R,0,groups.csv,bytes
+RUN-20261229-022,THRESHOLD_10,R,0,qa.json,except time
+RUN-20261229-022,THRESHOLD_10,R,0,scores.csv,bytes
+RUN-20261229-024,CROSS_BOUNDARY,R,0,bounds.csv,bytes
+RUN-20261229-024,CROSS_BOUNDARY,R,0,frozen.json,bytes
+RUN-20261229-024,CROSS_BOUNDARY,R,0,groups.csv,bytes
+RUN-20261229-024,CROSS_BOUNDARY,R,0,qa.json,except time
+RUN-20261229-024,CROSS_BOUNDARY,R,0,scores.csv,bytes
+RUN-20261229-023,THRESHOLD_20,R,0,bounds.csv,bytes
+RUN-20261229-023,THRESHOLD_20,R,0,frozen.json,bytes
+RUN-20261229-023,THRESHOLD_20,R,0,groups.csv,bytes
+RUN-20261229-023,THRESHOLD_20,R,0,qa.json,except time
+RUN-20261229-023,THRESHOLD_20,R,0,scores.csv,bytes
+RUN-20261229-026,H2,P,0,bounds.csv,bytes
+RUN-20261229-026,H2,P,0,frozen.json,bytes
+RUN-20261229-026,H2,P,0,groups.csv,bytes
+RUN-20261229-026,H2,P,0,qa.json,except time
+RUN-20261229-026,H2,P,0,scores.csv,bytes
+RUN-20261229-025,H1,P,0,bounds.csv,bytes
+RUN-20261229-025,H1,P,0,frozen.json,bytes
+RUN-20261229-025,H1,P,0,groups.csv,bytes
+RUN-20261229-025,H1,P,0,qa.json,except time
+RUN-20261229-025,H1,P,0,scores.csv,bytes
+RUN-20261229-027,H3,P,0,bounds.csv,bytes
+RUN-20261229-027,H3,P,0,frozen.json,bytes
+RUN-20261229-027,H3,P,0,groups.csv,bytes
+RUN-20261229-027,H3,P,0,qa.json,except time
+RUN-20261229-027,H3,P,0,scores.csv,bytes
+RUN-20261229-028,H4,P,0,bounds.csv,bytes
+RUN-20261229-028,H4,P,0,frozen.json,bytes
+RUN-20261229-028,H4,P,0,groups.csv,bytes
+RUN-20261229-028,H4,P,0,qa.json,except time
+RUN-20261229-028,H4,P,0,scores.csv,bytes
+RUN-20261229-030,H6,P,0,bounds.csv,bytes
+RUN-20261229-030,H6,P,0,frozen.json,bytes
+RUN-20261229-030,H6,P,0,groups.csv,bytes
+RUN-20261229-030,H6,P,0,qa.json,except time
+RUN-20261229-030,H6,P,0,scores.csv,bytes
+RUN-20261229-029,H5,P,0,bounds.csv,bytes
+RUN-20261229-029,H5,P,0,frozen.json,bytes
+RUN-20261229-029,H5,P,0,groups.csv,bytes
+RUN-20261229-029,H5,P,0,qa.json,except time
+RUN-20261229-029,H5,P,0,scores.csv,bytes
+RUN-20261229-032,H1,R,0,bounds.csv,bytes
+RUN-20261229-032,H1,R,0,frozen.json,bytes
+RUN-20261229-032,H1,R,0,groups.csv,bytes
+RUN-20261229-032,H1,R,0,qa.json,except time
+RUN-20261229-032,H1,R,0,scores.csv,bytes
+RUN-20261229-033,H2,R,0,bounds.csv,bytes
+RUN-20261229-033,H2,R,0,frozen.json,bytes
+RUN-20261229-033,H2,R,0,groups.csv,bytes
+RUN-20261229-033,H2,R,0,qa.json,except time
+RUN-20261229-033,H2,R,0,scores.csv,bytes
+RUN-20261229-034,H3,R,0,bounds.csv,bytes
+RUN-20261229-034,H3,R,0,frozen.json,bytes
+RUN-20261229-034,H3,R,0,groups.csv,bytes
+RUN-20261229-034,H3,R,0,qa.json,except time
+RUN-20261229-034,H3,R,0,scores.csv,bytes
+RUN-20261229-035,H4,R,0,bounds.csv,bytes
+RUN-20261229-035,H4,R,0,frozen.json,bytes
+RUN-20261229-035,H4,R,0,groups.csv,bytes
+RUN-20261229-035,H4,R,0,qa.json,except time
+RUN-20261229-035,H4,R,0,scores.csv,bytes
+RUN-20261229-036,H5,R,0,bounds.csv,bytes
+RUN-20261229-036,H5,R,0,frozen.json,bytes
+RUN-20261229-036,H5,R,0,groups.csv,bytes
+RUN-20261229-036,H5,R,0,qa.json,except time
+RUN-20261229-036,H5,R,0,scores.csv,bytes
+RUN-20261229-031,H7,P,0,bounds.csv,bytes
+RUN-20261229-031,H7,P,0,frozen.json,bytes
+RUN-20261229-031,H7,P,0,groups.csv,bytes
+RUN-20261229-031,H7,P,0,qa.json,except time
+RUN-20261229-031,H7,P,0,scores.csv,bytes
+RUN-20261229-037,H6,R,0,bounds.csv,bytes
+RUN-20261229-037,H6,R,0,frozen.json,bytes
+RUN-20261229-037,H6,R,0,groups.csv,bytes
+RUN-20261229-037,H6,R,0,qa.json,except time
+RUN-20261229-037,H6,R,0,scores.csv,bytes
+RUN-20261229-038,H7,R,0,bounds.csv,bytes
+RUN-20261229-038,H7,R,0,frozen.json,bytes
+RUN-20261229-038,H7,R,0,groups.csv,bytes
+RUN-20261229-038,H7,R,0,qa.json,except time
+RUN-20261229-038,H7,R,0,scores.csv,bytes

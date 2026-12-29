@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T09:59:36Z
+Generated: 2026-12-29T10:03:50Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,14 +8,14 @@ Generated: 2026-12-29T09:59:36Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 63; runs: 91; verified evidence: 222
+- Source candidates: 0; dataset snapshots: 63; runs: 91; verified evidence: 224
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 16/23 accepted · weighted 74.3%
+- Required v3 WBS: 17/23 accepted · weighted 78.2%
 - Mandatory v3 deliverables: 0/5 accepted
-- v3 gates: 3/6 accepted
+- v3 gates: 4/6 accepted
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -46,12 +46,18 @@ Generated: 2026-12-29T09:59:36Z
 - G7: v3 Audit & change approval — accepted
 - G8: v3 Data / design lock — accepted
 - G9: v3 Set analysis and frozen-plan lock — accepted
-- G10: v3 Core research QA — not_started
+- G10: v3 Core research QA — accepted
 - G11: v3 Versioned portfolio acceptance — not_started
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T081: Independent reproduction and claim audit (required)
+- T082: v3 Scientific figures (required)
+- T086: Iris self-directed journal and demo (required)
+- T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
+- T030: 英文 8–12 頁 technical report (recommended)
+- T031: 一頁英文海報、真實圖表、清晰引用和方法/限制；review。 (recommended)
+- T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
+- T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
 - T034: 面試演練 (recommended)
 
 ## Blockers

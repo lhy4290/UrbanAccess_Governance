@@ -3,44 +3,50 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:59:36Z
+更新時間（UTC） 2026-12-29T10:03:50Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 16/23（加權 74.3%） · 必要作品 0/5 · 關卡 3/6
+v3.0　**NOT READY** · 必要工單 17/23（加權 78.2%） · 必要作品 0/5 · 關卡 4/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075、T076、T077、T078、T079、T080
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075、T076、T077、T078、T079、T080、T081
 
-已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8、G9
+已通過關卡　G0、G1、G10、G2、G3、G4、G5、G6、G7、G8、G9
 
 ## 接續工作
 
-- **T081 · in_progress · RQ1;RQ2;RQ3;RQ4 · E0-R;E2-A;E3-H · D03-V3;D04-V3**　clean-run、回溯 hashes、code/env、claim evidence，失敗與修正留存。
+- **T082 · in_progress · D04-V3**　FIG01–04 v3 可重生，原 SVG 不動，最優集合/公平/holdout 可讀，證據連結。
+- **T086 · not_started · D01-V3;D03-V3**　本人日誌、已批准參數測試、口頭說明 E2-A/E3-H/AI 協助，記錄 QA。
+- **T027 · not_started · RQ4 · E4 · D06;D09**　固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints，求解 QA。
+- **T030 · not_started · D06**　英文 8–12 頁 technical report，引用/方法/結果/實際完成範圍，與 brief 一致。
+- **T031 · not_started · D07**　一頁英文海報、真實圖表、清晰引用和方法/限制；review。
+- **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
+- **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T081 · in_progress　Independent reproduction and claim audit
+- T082 · in_progress　v3 Scientific figures
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
-- EVT-000297 · T081 · in_progress · Supervisor　Clean-clone replay and claim audit
-- EVT-000296 · T080 · accepted · Supervisor (self-review)　D5 applied as locked. RQ3-a supported in both versions, RQ3-b and RQ4 depend on demand location. The scenario scope of RQ4 was not stated in D5 and is disclosed　EV-0217;EV-0218;EV-0219;EV-0220;EV-0221;EV-0222;EV-0223
-- EVT-000295 · T080 · in_review · Supervisor (self-review)　D5 applied as locked. RQ3-a supported in both versions, RQ3-b and RQ4 depend on demand location. The scenario scope of RQ4 was not stated in D5 and is disclosed　EV-0217;EV-0218;EV-0219;EV-0220;EV-0221;EV-0222;EV-0223
-- EVT-000294 · T080 · in_progress · Supervisor　Apply D5 rules
-- EVT-000293 · T079 · accepted · Supervisor (self-review)　H1-H7 in both versions, 14 runs, all succeeded and started after G9. No plan or rule changed after results. 280 coverage values match an independent networkx calculation　EV-0203;EV-0204;EV-0205;EV-0206;EV-0207;EV-0208;EV-0209;EV-0210;EV-0211;EV-0212;EV-0213;EV-0214;EV-0215;EV-0216;EV-0217;EV-0218
+- EVT-000309 · T082 · in_progress · Supervisor　v3 figures
+- EVT-000308 · G10 · accepted · Supervisor (self-review)　Self-review. Historical and reserved tests, reproduction and claim audit complete. No independent reviewer　EV-0217;EV-0218;EV-0219;EV-0220;EV-0221;EV-0222;EV-0224;EV-0225;EV-0226
+- EVT-000307 · G10 · in_review · Supervisor (self-review)　Self-review. Historical and reserved tests, reproduction and claim audit complete. No independent reviewer　EV-0217;EV-0218;EV-0219;EV-0220;EV-0221;EV-0222;EV-0224;EV-0225;EV-0226
+- EVT-000306 · G10 · in_progress · Supervisor (self-review)　Self-review. Historical and reserved tests, reproduction and claim audit complete. No independent reviewer
+- EVT-000305 · T081 · accepted · Supervisor (self-review)　38 of 38 runs replayed in a clean clone, 206 files without a difference apart from solver time. 280 reserved values match networkx. CL-032 to CL-039 audited. Same agent and machine, not third party　EV-0225;EV-0226
 
 ## 最新跑次與證據
 
 - RUN-20261229-038 · E3-H · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
 - RUN-20261229-037 · E3-H · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
 - RUN-20261229-031 · E3-H · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
-- [EV-0223](docs/T080_robustness.md) · verified　Robustness and equity interpretation
-- [EV-0222](docs/T080/plan_summary.csv) · verified　Mean and worst regret by plan
-- [EV-0221](docs/T080/verdicts.csv) · verified　D5 verdicts
+- [EV-0226](docs/T081/replay.csv) · verified　File-by-file replay result for 38 v3 runs
+- [EV-0225](docs/T081_reproduction.md) · verified　Clean replay, independent check and claim audit
+- [EV-0224](docs/T080_robustness.md) · verified　Robustness and equity interpretation, corrected wording
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016、R017
 <!-- urbanaccess:auto:end -->
