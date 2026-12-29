@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T12:54:39Z
+Generated: 2026-12-29T12:56:48Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,7 +8,7 @@ Generated: 2026-12-29T12:54:39Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 284
+- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 285
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
@@ -58,7 +58,6 @@ Generated: 2026-12-29T12:54:39Z
 - T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
 - T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
 - T034: 面試演練 (recommended)
-- T090: English reader guide and GitHub Pages (recommended)
 
 ## Blockers
 - None recorded.

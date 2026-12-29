@@ -335,3 +335,5 @@ EVT-000333,2026-12-29T12:09:28Z,Supervisor (self-review),task,T089,not_started,i
 EVT-000334,2026-12-29T12:11:50Z,Supervisor (self-review),task,T089,in_progress,in_review,"Self-review. Package checks, full tests, audit and provenance pass. Verify GitHub main before acceptance.",EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
 EVT-000335,2026-12-29T12:12:27Z,Supervisor (self-review),task,T089,in_review,accepted,Self-review. GitHub main 254ec09 confirmed by ls-remote. Nine release hashes verified. No change to study or G12.,EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
 EVT-000336,2026-12-29T12:54:33Z,Supervisor (self-review),task,T090,not_started,in_progress,Iris requested English reader guide and Pages deployment.,
+EVT-000337,2026-12-29T12:56:22Z,Supervisor (self-review),task,T090,in_progress,in_review,"Live Edge HTTP 200, language, navigation and model switch passed. 54 tests OK.",EV-0287
+EVT-000338,2026-12-29T12:56:28Z,Supervisor (self-review),task,T090,in_review,accepted,"Self-review. Verified main 2e9546e, Pages 18b2b63 built and 300 records loaded.",EV-0287
