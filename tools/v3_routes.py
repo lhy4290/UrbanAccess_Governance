@@ -132,7 +132,7 @@ def form(walk,xy,edges,ways,clinics,geo):
     end=f'<p><b>終點</b>　{e(c[0])}，{e(c[1])}</p>' if c else ''
     fields_=['日期、開始與結束時間','天氣與光線','長度測量方式（工具與型號）','實測長度（m）','實測減模型（m、%）','照片編號','整體判定（相符／部分不符／不通）','最大的不確定性']
     return f'''<section><h2>走測 {walk["id"]}　{e(walk["title"])}</h2><p>{e(walk["why"])}</p>{end}
-<p><b>模型路網長度 {length:.0f} m</b>，只算步行路，從檢查點 1 到檢查點 {len(walk["points"])}。{"" if not walk.get("links") else e(walk["links"])}</p>
+<p><b>模型路網長度 {length:.0f} m</b>，只算步行路，從檢查點 1 到檢查點 {len(walk["points"])}。5% 以內是 {math.ceil(length*.95)}–{math.floor(length*1.05)} m。{"" if not walk.get("links") else e(walk["links"])}</p>
 {svg(walk,xy,edges,ways,[])}
 <table><tr><th>點</th><th>累計</th><th>座標（可點開）</th><th>要看什麼</th><th>實際情形</th></tr>{row}</table>
 <h3 class="rec">走測 {walk["id"]}　整體紀錄</h3><table class="blank">{"".join(f"<tr><th style='width:34%'>{x}</th><td></td></tr>" for x in fields_)}</table>
@@ -148,7 +148,7 @@ INTRO='''<h1>T070 走測記錄表</h1><p>UrbanAccess v3.0，由 Iris Liu 本人�
 <li>從檢查點 1 才開始記錄軌跡，不要從住家開始。</li><li>步行時間只作自己的紀錄，不能代表高齡者速度，也不會用來修改模型速度。</li></ul>
 <h3>判定標準（走之前先定好）</h3><table><tr><th>結果</th><th>條件</th></tr>
 <tr><td>相符</td><td>全程走得通，實測與模型路網長度相差 5% 以內</td></tr><tr><td>部分不符</td><td>走得通，但相差超過 5%，或需要繞行、違規穿越、經過有時段限制的通道</td></tr><tr><td>不通</td><td>任一段無法通行，且附近沒有替代路</td></tr></table>
-<p>5% 是建議值，請在出發前確認或修改：________　確認日期：________</p>'''
+<p><b>5% 標準已由 Iris Liu 於 2026-12-29 走測前確認採用（DEC-010）。</b>差距 =（實測長度 − 模型路網長度）÷ 模型路網長度。看到結果後不再修改標準。</p>'''
 
 def main(out):
     import networkx as nx,pyproj
