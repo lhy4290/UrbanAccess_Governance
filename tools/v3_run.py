@@ -4,7 +4,7 @@ python -X utf8 tools/v3_run.py RUN-ID JOB VERSION [DEMAND_DATASET]
 JOB      coords (R only, builds the demand file), access, first (P only), sets, or a scenario ID from configs/V3.json
 VERSION  P (village points, demand defaults to DS-20261227-019) or R (residential buildings, demand required)
 """
-import csv,datetime,hashlib,json,platform,shutil,subprocess,sys
+import contextlib,csv,datetime,hashlib,json,os,platform,shutil,subprocess,sys,time
 from pathlib import Path
 CONFIG='configs/V3.json'
 FROZEN='configs/V3_frozen.json'  # written in T077: {plans:[{id,path,sha256}], sets:[{version,model,path,sha256}]}
@@ -65,7 +65,22 @@ def usable(ds,exp):
     """Only data preparation may read a raw snapshot, which is registered rather than QA-passed."""
     return ds['status']=='qa_passed' or (exp=='E0-R' and ds['kind']=='raw' and ds['status']=='registered')
 
+@contextlib.contextmanager
+def single(path='control/runs.lock',wait=60):
+    """One writer at a time, so independent runs can go side by side."""
+    end=time.monotonic()+wait
+    while True:
+        try:handle=os.open(path,os.O_CREAT|os.O_EXCL);break
+        except (FileExistsError,PermissionError):
+            if time.monotonic()>end:raise TimeoutError(path+' is held by another run')
+            time.sleep(.1)
+    try:yield
+    finally:os.close(handle);os.remove(path)
+
 def store(r):
+    with single():write(r)
+
+def write(r):
     p=Path('control/runs.csv')
     with p.open(encoding='utf8',newline='') as f:reader=csv.DictReader(f);fields=reader.fieldnames;data=[x for x in reader if x['run_id']!=r['run_id']]
     tmp=p.with_suffix('.tmp')

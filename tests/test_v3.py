@@ -213,6 +213,14 @@ class GateTests(unittest.TestCase):
     def test_raw_snapshot_only_for_data_preparation(self):
         raw=dict(kind='raw',status='registered')
         self.assertTrue(v3_run.usable(raw,'E0-R'));self.assertFalse(v3_run.usable(raw,'E2-A'));self.assertFalse(v3_run.usable(dict(raw,status='qa_failed'),'E0-R'))
+    def test_parallel_writers_keep_every_row(self):
+        import os
+        from concurrent.futures import ThreadPoolExecutor
+        write(self.d/'control/runs.csv',[dict(run_id='R0',status='old')]);here=os.getcwd();os.chdir(self.d)
+        try:
+            with ThreadPoolExecutor(8) as pool:list(pool.map(lambda i:v3_run.store(dict(run_id=f'R{i}',status='new')),range(1,25)))
+        finally:os.chdir(here)
+        self.assertEqual({r['run_id'] for r in table(self.d/'control/runs.csv')},{f'R{i}' for i in range(25)});self.assertFalse((self.d/'control/runs.lock').exists())
     def test_unknown_job(self):
         with self.assertRaises(ValueError):self.why('H99')
     def test_scenarios_match_protocol(self):
