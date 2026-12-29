@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T10:16:57Z
+Generated: 2026-12-29T10:19:28Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,12 +8,12 @@ Generated: 2026-12-29T10:16:57Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 242
+- Source candidates: 0; dataset snapshots: 65; runs: 93; verified evidence: 245
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 19/23 accepted · weighted 87.1%
+- Required v3 WBS: 20/23 accepted · weighted 91.1%
 - Mandatory v3 deliverables: 0/5 accepted
 - v3 gates: 4/6 accepted
 
@@ -51,7 +51,7 @@ Generated: 2026-12-29T10:16:57Z
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T084: English brief and literature update (required)
+- T085: Release QA and reproducibility (required)
 - T086: Iris self-directed journal and demo (required)
 - T027: 固定 A2 下 B1/B2/B4/P1 比較模型、30 seeds for random、same K/constraints (recommended)
 - T030: 英文 8–12 頁 technical report (recommended)

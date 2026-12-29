@@ -313,3 +313,6 @@ EVT-000311,2026-12-29T10:07:49Z,Supervisor (self-review),task,T082,in_review,acc
 EVT-000312,2026-12-29T10:16:43Z,Supervisor,task,T083,not_started,in_progress,Build the v3 platform,
 EVT-000313,2026-12-29T10:16:47Z,Supervisor,task,T083,in_progress,in_review,"Platform built, 17 browser checks passed",EV-0238;EV-0239;EV-0240;EV-0241;EV-0242;EV-0243;EV-0244
 EVT-000314,2026-12-29T10:16:50Z,Supervisor (self-review),task,T083,in_review,accepted,Self-review. All labs respond to controls; Policy Lab shows verified trade-offs and marks E4/E5 as not run; plan hash and sites stay the same in 15 scenarios; page values equal the registered tables,EV-0238;EV-0239;EV-0240;EV-0241;EV-0242;EV-0243;EV-0244
+EVT-000315,2026-12-29T10:19:14Z,Supervisor,task,T084,not_started,in_progress,Write the v3 brief and update the literature matrix,
+EVT-000316,2026-12-29T10:19:17Z,Supervisor,task,T084,in_progress,in_review,Brief and matrix complete,EV-0245;EV-0246;EV-0247
+EVT-000317,2026-12-29T10:19:21Z,Supervisor (self-review),task,T084,in_review,accepted,Self-review. Three pages; numbers filled from registered tables; claims carry CL or EV tags; methods stated as not new; limits and AI role stated; journal and own rerun stated as open,EV-0245;EV-0246;EV-0247
