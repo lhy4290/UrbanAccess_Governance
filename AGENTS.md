@@ -46,7 +46,7 @@
 
 ## 5. 每次迭代結束（必做）
 
-- 交接規則（依 Iris 要求）：開工閱讀根目錄 handoff.md。每次任務完成、阻塞、重開或迭代結束時更新交接，包含未設研究工單的維護工作。工具 transition 與 report --write 會刷新自動區。另在標記外補記日期、成果與版本、特殊限制及下一步，保留既有人工紀錄。收工核對 handoff.md 與 STATUS.md、control 一致，將交接檔隨本輪變更保存。
+- 交接規則（依 Iris 要求）：開工閱讀根目錄 HANDOFF.md。每次任務完成、阻塞、重開或迭代結束時更新交接，包含未設研究工單的維護工作。工具 transition 與 report --write 會刷新自動區。**每項任務完成都要在標記外寫一份任務交接**，含日期、工單、成果與證據、檢查結果、特殊限制、待決事項及下一步。新一輪的交接直接覆蓋舊版，不累積歷史（Iris，2026-12-29）。覆蓋前先確認舊版已在 Git 提交，未提交則先告知 Iris。同一輪完成多項時，各寫一份。收工核對 HANDOFF.md 與 STATUS.md、control 一致，將交接檔隨本輪變更保存。
 
 - 更新實際有變動的 registries，追加 events，記錄 blocker、scope change、QA、失敗與下一步；如果無新 evidence，不提升完成度。
 - 跑 validate 和 tests；產生 STATUS.md（工具 report --write）。記錄 gate pass/hold（gate 與 task 若被 reopened，所有依賴 gate/作品集重新檢視）。
@@ -62,7 +62,7 @@
 ## 7. v3.0 升級（CR-021，2026-12-29 Iris 批准）
 
 - 現行研究定位、題目與 RQ 以 updates/urbanaccess_v3.0/RESEARCH_PLAN_v3.0.md 為準。第 1 節為 v2 定位，保留作歷史基準。範圍、K=3、15 分鐘與 A0/A1/A2 參數不變。
-- 開工另讀該目錄的 EXPERIMENT_PROTOCOL、MIGRATION_AND_GOVERNANCE、PORTFOLIO_ACCEPTANCE，以及 docs/PROTOCOL_LOCK_v3.0_DRAFT.md。
+- 開工另讀該目錄的 EXPERIMENT_PROTOCOL、MIGRATION_AND_GOVERNANCE、PORTFOLIO_ACCEPTANCE，以及 docs/V3_RESEARCH_ARCHITECTURE.md（研究邏輯、主指標、執行順序）與 docs/PROTOCOL_LOCK_v3.0_DRAFT.md（參數，G8 前為未批准草案）。
 - v3 工單 T065–T087、gate G7–G12、作品 D01-V3–D05-V3 登錄於同一套 control/*.csv。control/v3_crosswalk.csv 對應計畫中的 U3/VG 編號。STATUS.md 分列 v2 與 v3，兩者進度不得相加。
 - v2 的 run、evidence、claim、圖與驗收保持原樣。v2 成果須經 v3 工單重新驗證才計入 v3。
 - VG1（G8）前不執行新的正式跑次。VG2（G9）經 Iris 批准前，不計算任何保留情境，試跑也不行。舊六情境只稱 historical。
@@ -85,9 +85,11 @@ python -X utf8 -m unittest tests.test_e2                          # one module
 python -X utf8 -m unittest tests.test_project_control.ControlTests.test_initial   # one test
 
 python -X utf8 tools/project_control.py validate                  # registry structure, hashes, provenance
-python -X utf8 tools/project_control.py report --write            # regenerates STATUS.md and the auto block of handoff.md
+python -X utf8 tools/project_control.py report --write            # regenerates STATUS.md and the auto block of HANDOFF.md
 python -X utf8 tools/project_control.py transition task T067 in_progress --actor "NAME" --reason "..."   # also: gate, portfolio; --evidence "EV-1;EV-2"
 python -X utf8 tools/audit.py                                     # recomputes published E1-E3 numbers from run CSVs
+python -X utf8 tools/v3_reconcile.py                              # rebuilds v2 inputs from raw data in a temp folder and checks legacy figure values; needs data/raw
+python -X utf8 tools/v3_routes.py                                 # T070 route facts and blank walk forms into docs/T070 (overwrites them; save filled forms under another name); needs data/raw
 ```
 
 Website (also needs Playwright and installed Microsoft Edge). Build into a fresh directory next to `portfolio/boards`; the accepted `portfolio/decision` is hash-locked:
@@ -118,6 +120,10 @@ There is no linter configured.
 4. E3 stress: `stress.py` scores the frozen plans; the oracle re-solves only as a comparison bound
 
 Reachability is distance ≤ speed × threshold with no fixed time added, so scenarios with the same product are the same test for that age group.
+
+At 15 minutes the optimal sets are nested (A2 inside A1 inside A0). The order of their minimum and maximum regret therefore holds in every scenario by construction and is never a finding. Existing run outputs store only how many plans tie, not which ones.
+
+Demand is one interior point per village polygon, not where people live. Eight Wanhua points fall outside the levee or in the river, and two villages have no route in A1/A2 (R015, R016; `docs/T070_route_audit.md`). Do not attribute coverage gaps to detours or walking speed alone.
 
 `tools/replay.py` reruns registered runs and compares bytes, but it **appends** to the registries: use it only in a separate clone. Raw data is excluded from Git, so `validate` fails in a clone until the snapshots are restored (see `docs/T025_repository.md`).
 

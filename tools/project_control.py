@@ -373,11 +373,11 @@ START='<!-- urbanaccess:auto:start -->'
 END='<!-- urbanaccess:auto:end -->'
 
 def update_handoff(root,tables,errors,invalid,stamp,rq,dp,gs,ready,nexts,accepted,gates,g2,v3s=None):
-    path=root/'handoff.md'
+    path=root/'HANDOFF.md'
     old=path.read_bytes().decode('utf-8') if path.exists() else (
         '# UrbanAccess｜研究交接\n\n'+START+'\n'+END+'\n\n## 接手備註\n')
     if old.count(START)!=1 or old.count(END)!=1 or old.index(START)>old.index(END):
-        raise ValueError('handoff.md markers missing or ambiguous. File preserved. Restore markers and run report --write.')
+        raise ValueError('HANDOFF.md markers missing or ambiguous. File preserved. Restore markers and run report --write.')
     before,body=old.split(START)
     after=body.split(END)[1]
     lines=['',stamp.replace('Generated:','更新時間（UTC）'), '',

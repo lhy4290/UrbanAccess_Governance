@@ -71,7 +71,7 @@ class ControlTests(unittest.TestCase):
         self.assertIn('Required v3 WBS: 0/1 accepted',r)
         self.assertIn('**v3.0 portfolio readiness:** NOT READY',r)
         self.assertNotIn('- T001:',r)  # held until G9
-        self.assertIn('必要工單 0/1',(self.root/'handoff.md').read_text(encoding='utf8'))
+        self.assertIn('必要工單 0/1',(self.root/'HANDOFF.md').read_text(encoding='utf8'))
     def test_v3_crosswalk_unknown_id(self):
         self.v3(gate='G99')
         self.assertIn('unknown control record G99',self.cli('validate',ok=False))
@@ -81,7 +81,7 @@ class ControlTests(unittest.TestCase):
         self.append('runs',run)
         self.assertIn('before plan freeze gate',self.cli('validate',ok=False))
     def test_handoff(self):
-        p=self.root/'handoff.md'
+        p=self.root/'HANDOFF.md'
         self.cli('report','--write')
         with p.open('a',encoding='utf8') as f:
             f.write('人工交接保留\n')
@@ -98,7 +98,7 @@ class ControlTests(unittest.TestCase):
         self.assertIn('T001 · blocked',text)
         self.assertEqual(text.count('人工交接保留'),1)
     def test_handoff_missing_markers(self):
-        p=self.root/'handoff.md'
+        p=self.root/'HANDOFF.md'
         p.write_text('original',encoding='utf8')
         self.cli('report','--write',ok=False)
         self.assertEqual(p.read_text(encoding='utf8'),'original')

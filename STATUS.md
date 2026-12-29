@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T08:14:20Z
+Generated: 2026-12-29T08:49:53Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,12 +8,12 @@ Generated: 2026-12-29T08:14:20Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 166
+- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 169
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 3/23 accepted · weighted 9.9%
+- Required v3 WBS: 5/23 accepted · weighted 18.8%
 - Mandatory v3 deliverables: 0/5 accepted
 - v3 gates: 1/6 accepted
 
@@ -51,8 +51,7 @@ Generated: 2026-12-29T08:14:20Z
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T067: Literature and policy overlap (required)
-- T069: Data QA and original baseline reconciliation (required)
+- T070: Route audit (required)
 - T034: 面試演練 (recommended)
 
 ## Blockers
