@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T12:08:52Z
+更新時間（UTC） 2026-12-29T12:11:56Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -25,26 +25,28 @@ v3.0　**NOT READY** · 必要工單 21/23（加權 94.1%） · 必要作品 3/5
 
 ## 進行中、阻塞與待處理審核
 
+- T089 · in_review　Publish selected website and remove superseded web editions
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
+- CR-026 · approved　Retain T088 only and publish project to GitHub main
 
 ## 最近異動
 
+- EVT-000334 · T089 · in_review · Supervisor (self-review)　Self-review. Package checks, full tests, audit and provenance pass. Verify GitHub main before acceptance.　EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
+- EVT-000333 · T089 · in_progress · Supervisor (self-review)　Iris approved CR-026. Retire prior web editions and publish selected T088 to GitHub main.
 - EVT-000332 · T088 · accepted · Supervisor (self-review)　Self-review of local supplement. Four labs, six layouts, 300 scores and 53400 group values passed. Owner visual review pending. D05-V3 unchanged.　EV-0256;EV-0257;EV-0258;EV-0259;EV-0260;EV-0261;EV-0262;EV-0263;EV-0264;EV-0265;EV-0266;EV-0267;EV-0268;EV-0269;EV-0270;EV-0271;EV-0272;EV-0273;EV-0274;EV-0275;EV-0276;EV-0277
 - EVT-000331 · T088 · in_review · Supervisor (self-review)　Offline Edge checks on working tree and extracted package. QA and previews registered.　EV-0256;EV-0257;EV-0258;EV-0259;EV-0260;EV-0261;EV-0262;EV-0263;EV-0264;EV-0265;EV-0266;EV-0267;EV-0268;EV-0269;EV-0270;EV-0271;EV-0272;EV-0273;EV-0274;EV-0275;EV-0276;EV-0277
 - EVT-000330 · T088 · in_progress · Supervisor (self-review)　Review brief and registered data. Build independent offline exhibition only.
-- EVT-000329 · D05-V3 · accepted · Supervisor (self-review)　Self-review. Labs interactive; Policy Lab descriptive with E4/E5 marked as not run; values equal registered tables; run and site trace; v2 and v3 figures shown; browser QA, screenshots and recording　EV-0238;EV-0239;EV-0240;EV-0241;EV-0242;EV-0243;EV-0244;EV-0248;EV-0249;EV-0250;EV-0251;EV-0252;EV-0253;EV-0254;EV-0255
-- EVT-000328 · D05-V3 · in_review · Supervisor　Check against acceptance criteria　EV-0238;EV-0239;EV-0240;EV-0241;EV-0242;EV-0243;EV-0244;EV-0248;EV-0249;EV-0250;EV-0251;EV-0252;EV-0253;EV-0254;EV-0255
 
 ## 最新跑次與證據
 
 - RUN-20261229-040 · E3-R · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
 - RUN-20261229-039 · E3-R · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
 - RUN-20261229-038 · E3-H · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
-- [EV-0277](docs/T088/zh-390.png) · verified　T088 local exhibition / zh-390.png
-- [EV-0276](docs/T088/zh-1440.png) · verified　T088 local exhibition / zh-1440.png
-- [EV-0275](docs/T088/zh-1024.png) · verified　T088 local exhibition / zh-1024.png
+- [EV-0286](tools/v3_brief.py) · draft　CR-026 T089 GitHub release tools/v3_brief.py
+- [EV-0285](tools/history_blob.py) · draft　CR-026 T089 GitHub release tools/history_blob.py
+- [EV-0284](docs/T088/REVIEW.md) · draft　CR-026 T089 GitHub release docs/T088/REVIEW.md
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016、R017
 <!-- urbanaccess:auto:end -->

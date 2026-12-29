@@ -23,8 +23,15 @@ def main(folder):
     fill.update(old_new=f"{100*float(new['older']):.1f}",gap_old=f"{float(old['age_gap_pp']):.1f}",gap_new=f"{float(new['age_gap_pp']):.1f}")
     out=Path(folder)
     with sync_playwright() as pw:
-        b=pw.chromium.launch(channel='msedge');p=b.new_page(offline=True);p.goto(Path('portfolio/v3/index.html').resolve().as_uri())
-        for v in 'PR':fill['map_'+v]=re.sub(r' data-tip="[^"]*"','',p.evaluate("v=>map(score(v,'NOM_A2',[]),'older',[]).split('<div')[0]",v))
+        b=pw.chromium.launch(channel='msedge');p=b.new_page(offline=True)
+        # CR-026: preserve the signed map artwork when rebuilding the same study.
+        import hashlib
+        original=Path('portfolio/v3/Brief-v3.html')
+        record=one(rows('control/evidence.csv'),evidence_id='EV-0246')
+        assert hashlib.sha256(original.read_bytes()).hexdigest()==record['sha256']
+        maps=re.findall(r'adults not covered</h3>(<svg.*?</svg>)',original.read_text('utf8'),re.S)
+        assert len(maps)==2
+        fill.update(map_P=maps[0],map_R=maps[1])
         html=Path('dashboard/v3/brief.html').read_text('utf8');keys=set(re.findall(r'{{(\w+)}}',html));assert keys==set(fill),keys^set(fill)
         for k,x in fill.items():html=html.replace('{{'+k+'}}',x)
         (out/'Brief-v3.html').write_text(html,encoding='utf8',newline='\n');p.goto((out/'Brief-v3.html').resolve().as_uri())
