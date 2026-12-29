@@ -45,7 +45,7 @@ def decide(scores,bounds):
 def main(out):
     out=Path(out);out.mkdir(parents=True,exist_ok=True);runs=read(ROOT/'control/runs.csv');found={};scores={};bounds={};flat=[];wide=[]
     for r in runs:
-        if r['experiment_id'] not in ('E3-R','E3-H') or r['status']!='succeeded':continue
+        if r['experiment_id'] not in ('E3-R','E3-H') or r['status']!='succeeded' or r['scenario_ids']=='villages':continue
         d=ROOT/Path(r['manifest_path']).parent;x=read(d/'scores.csv');v,s=x[0]['version'],x[0]['scenario'];assert (v,s) not in found;found[v,s]=r['run_id']
         for y in x:scores[v,s,y['plan']]=y;flat.append(dict(run_id=r['run_id'],**y))
         for y in read(d/'bounds.csv'):bounds[v,s,y['set']]=y;wide.append(dict(run_id=r['run_id'],**y))
