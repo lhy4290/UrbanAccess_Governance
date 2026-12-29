@@ -3,35 +3,36 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:41:58Z
+更新時間（UTC） 2026-12-29T09:42:42Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 6/23（加權 22.8%） · 必要作品 0/5 · 關卡 1/6
+v3.0　**NOT READY** · 必要工單 7/23（加權 26.7%） · 必要作品 0/5 · 關卡 2/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071
 
-已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7
+已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8
 
 ## 接續工作
 
-- **T071 · in_progress · RQ1 · E0-R · D03-V3;D04-V3**　Iris 核准名義、cardinality、precision、tie、未暴露場景與 QA protocol；保存 commit/hash。
+- **T072 · in_progress · RQ1 · E1-R · D04-V3**　A0/A1/A2 未四捨五入分母分子、15min 與指定 threshold，原圖對帳或差異說明。
+- **T074 · not_started · RQ2 · E2-A · D03-V3;D04-V3**　手算測試、同分集合、oracle、unreachable、固定 K；計算 feasibility 報告。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T071 · in_progress　Design and scenario protocol lock
+- T072 · in_progress　Accessibility replay and saturation
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
-- EVT-000261 · T071 · in_progress · Supervisor　Protocol and config locked on Iris's approval. Commit pending
-- EVT-000260 · T070 · accepted · Supervisor (self-review)　Desk audit of all 20 OD pairs. Iris: 同意 20 組判定. Field visits omitted by owner (CR-024, DEC-012), the alternative the criterion allows. Six pairs stay unconfirmed and are disclosed (R017)　EV-0171;EV-0172
-- EVT-000259 · T070 · in_review · Supervisor (self-review)　Desk audit of all 20 OD pairs. Iris: 同意 20 組判定. Field visits omitted by owner (CR-024, DEC-012), the alternative the criterion allows. Six pairs stay unconfirmed and are disclosed (R017)　EV-0171;EV-0172
-- EVT-000258 · T070 · in_progress · Supervisor　Iris requested desk audit and walk forms. Desk audit drafted; four owner walks pending
-- EVT-000257 · T069 · accepted · Supervisor (self-review)　Self-review. 45 checks pass, 12 legacy figure values match, raw inputs rebuilt byte-identical. One area check was replaced and is disclosed. Wanhua area gap and Qunying snapping remain open for G8. No registered run　EV-0169;EV-0170
+- EVT-000267 · T072 · in_progress · Supervisor　G8 accepted. Residential coordinates, then coverage for both versions
+- EVT-000266 · G8 · accepted · Iris　Iris replied 同意 20 組判定，簽核 G8，commit 到本機 Git，不要推送. Protocol locked in commit dfca613. G9, G12, push and publication not approved　EV-0168;EV-0169;EV-0170;EV-0171;EV-0172;EV-0173;EV-0174
+- EVT-000265 · G8 · in_review · Supervisor (self-review)　Iris replied 同意 20 組判定，簽核 G8，commit 到本機 Git，不要推送. Protocol locked in commit dfca613. G9, G12, push and publication not approved　EV-0168;EV-0169;EV-0170;EV-0171;EV-0172;EV-0173;EV-0174
+- EVT-000264 · G8 · in_progress · Supervisor (self-review)　Iris replied 同意 20 組判定，簽核 G8，commit 到本機 Git，不要推送. Protocol locked in commit dfca613. G9, G12, push and publication not approved
+- EVT-000263 · T071 · accepted · Supervisor (self-review)　Iris: 簽核 G8. Locked protocol and config in commit dfca613. Covers nominal models, exactly K=3, integer precision, T1 tie rule, delta, H1-H7 and QA. Full texts of Church and Baez 2020 and Wang 2026 not obtained, disclosed as a limit (D8)　EV-0173;EV-0174
 
 ## 最新跑次與證據
 

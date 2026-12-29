@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T09:41:58Z
+Generated: 2026-12-29T09:42:42Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -13,9 +13,9 @@ Generated: 2026-12-29T09:41:58Z
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 6/23 accepted · weighted 22.8%
+- Required v3 WBS: 7/23 accepted · weighted 26.7%
 - Mandatory v3 deliverables: 0/5 accepted
-- v3 gates: 1/6 accepted
+- v3 gates: 2/6 accepted
 
 ## Portfolio checklist
 | ID | Deliverable | Priority | State | Verified evidence |
@@ -44,14 +44,15 @@ Generated: 2026-12-29T09:41:58Z
 - G5: Reproducibility and portfolio — accepted
 - G6: Portfolio release — accepted
 - G7: v3 Audit & change approval — accepted
-- G8: v3 Data / design lock — not_started
+- G8: v3 Data / design lock — accepted
 - G9: v3 Set analysis and frozen-plan lock — not_started
 - G10: v3 Core research QA — not_started
 - G11: v3 Versioned portfolio acceptance — not_started
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T071: Design and scenario protocol lock (required)
+- T072: Accessibility replay and saturation (required)
+- T074: Toy tests and feasible set benchmark (required)
 - T034: 面試演練 (recommended)
 
 ## Blockers
