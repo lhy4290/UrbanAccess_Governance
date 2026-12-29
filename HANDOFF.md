@@ -3,34 +3,37 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:48:22Z
+更新時間（UTC） 2026-12-29T09:54:45Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 12/23（加權 54.5%） · 必要作品 0/5 · 關卡 2/6
+v3.0　**NOT READY** · 必要工單 13/23（加權 57.4%） · 必要作品 0/5 · 關卡 3/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075、T076
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075、T076、T077
 
-已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8
+已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8、G9
 
 ## 接續工作
 
+- **T078 · in_progress · RQ3;RQ4 · E3-R · D04-V3**　原六場景 historical、各名義交叉矩陣，固定方案/同 oracle、差異留存。
+- **T079 · in_progress · RQ3;RQ4 · E3-H · D04-V3**　真正未用於選解的新場景，時間/版本證據、oracle vs fixed、失敗記錄、逐情境。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T077 · in_review　Freeze new plans before reserved tests
+- T078 · in_progress　Historical stress replay and nominal matrix
+- T079 · in_progress　New reserved stress tests
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
-- EVT-000283 · T077 · in_review · Supervisor (self-review)　Hashes recorded and no reserved scenario run found. Waiting for Iris to approve the freeze　EV-0185;EV-0186
-- EVT-000282 · T077 · in_progress · Supervisor　Freeze nine plans and six sets
-- EVT-000281 · T076 · accepted · Supervisor (self-review)　T1 fixed before results. Exact regret bounds under each nominal model at 10, 15 and 20 min. Common optima at 15 min in both versions, none at 10 min. In R the A1 and A2 plans are 200 m apart on average　EV-0182;EV-0183;EV-0184
-- EVT-000280 · T076 · in_review · Supervisor (self-review)　T1 fixed before results. Exact regret bounds under each nominal model at 10, 15 and 20 min. Common optima at 15 min in both versions, none at 10 min. In R the A1 and A2 plans are 200 m apart on average　EV-0182;EV-0183;EV-0184
-- EVT-000279 · T076 · in_progress · Supervisor　Tie rule and threshold sensitivity on nominal models only
+- EVT-000289 · T079 · in_progress · Supervisor　Reserved scenarios H1-H7, both versions
+- EVT-000288 · T078 · in_progress · Supervisor　Nominal matrix and historical scenarios, both versions
+- EVT-000287 · G9 · accepted · Iris　Iris replied 批准凍結 9 個方案，簽核 G9，commit 到本機 Git，不要推送. Frozen files committed in 9097d2c. G12, push and publication not approved　EV-0176;EV-0177;EV-0178;EV-0179;EV-0180;EV-0181;EV-0182;EV-0183;EV-0184;EV-0185;EV-0186
+- EVT-000286 · G9 · in_review · Supervisor (self-review)　Iris replied 批准凍結 9 個方案，簽核 G9，commit 到本機 Git，不要推送. Frozen files committed in 9097d2c. G12, push and publication not approved　EV-0176;EV-0177;EV-0178;EV-0179;EV-0180;EV-0181;EV-0182;EV-0183;EV-0184;EV-0185;EV-0186
+- EVT-000285 · G9 · in_progress · Supervisor (self-review)　Iris replied 批准凍結 9 個方案，簽核 G9，commit 到本機 Git，不要推送. Frozen files committed in 9097d2c. G12, push and publication not approved
 
 ## 最新跑次與證據
 
