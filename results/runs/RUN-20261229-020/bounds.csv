@@ -1,0 +1,4 @@
+scenario,role,version,set,members,min_regret_pp,max_regret_pp,within_0.5,within_1.0
+SLOW_2_4,historical,R,A0,3697960,0.0,2.163382590053892,64012,227049
+SLOW_2_4,historical,R,A1,345,0.3321640795709299,1.8023332877571079,30,90
+SLOW_2_4,historical,R,A2,2,0.3321640795709299,0.5234884644853713,1,2

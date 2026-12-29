@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "id": "NOM_A2",
+    "role": "nominal",
+    "speeds_kmh": [
+      4.8,
+      3.0
+    ],
+    "minutes": 15
+  },
+  "version": "P",
+  "oracle": 369389.0,
+  "solver": {
+    "status": 0,
+    "gap": 0.0,
+    "bound": 16524.0,
+    "value": 16524.0,
+    "seconds": 0.01453620009124279,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "origins_losing_every_route": []
+}

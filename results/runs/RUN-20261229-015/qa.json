@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "id": "THRESHOLD_20",
+    "role": "historical",
+    "speeds_kmh": [
+      4.8,
+      3.0
+    ],
+    "minutes": 20
+  },
+  "version": "P",
+  "oracle": 376597.0,
+  "solver": {
+    "status": 0,
+    "gap": 0.0,
+    "bound": 11811.0,
+    "value": 11811.0,
+    "seconds": 0.015043299878016114,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "origins_losing_every_route": []
+}

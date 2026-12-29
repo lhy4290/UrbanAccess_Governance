@@ -1,0 +1,37 @@
+{
+  "status": "approved",
+  "note": "Locked for G8. Any change needs a CR, a new evidence ID and reopening of T071 and G8. Frozen plans go in configs/V3_frozen.json.",
+  "protocol": "docs/PROTOCOL_LOCK_v3.0.md",
+  "approval": "DEC-011;DEC-012;CR-022;CR-023;CR-024;G8",
+  "pending": [],
+  "population": [271482, 116147],
+  "candidates": 282,
+  "primary_minutes": 15,
+  "design_minutes": [10, 15, 20],
+  "access_minutes": [5, 10, 15, 20, 30],
+  "delta_pp": ["0.1", "0.5", "1.0"],
+  "regret_limits_pp": ["0.5", "1.0"],
+  "models": {
+    "A0": {"distance": "straight", "speeds_kmh": [4.8, 4.8]},
+    "A1": {"distance": "network", "speeds_kmh": [4.8, 4.8]},
+    "A2": {"distance": "network", "speeds_kmh": [4.8, 3.0]}
+  },
+  "solver": {"time_limit": 300, "threads": 1, "random_seed": 42, "mip_rel_gap": 0, "mip_abs_gap": 0},
+  "scenarios": [
+    {"id": "NOM_A0", "role": "nominal", "speeds_kmh": [4.8, 4.8], "minutes": 15, "distance": "straight"},
+    {"id": "NOM_A1", "role": "nominal", "speeds_kmh": [4.8, 4.8], "minutes": 15},
+    {"id": "NOM_A2", "role": "nominal", "speeds_kmh": [4.8, 3.0], "minutes": 15},
+    {"id": "SLOW_2_4", "role": "historical", "speeds_kmh": [4.8, 2.4], "minutes": 15},
+    {"id": "OLDER_3_6", "role": "historical", "speeds_kmh": [4.8, 3.6], "minutes": 15},
+    {"id": "THRESHOLD_10", "role": "historical", "speeds_kmh": [4.8, 3.0], "minutes": 10},
+    {"id": "THRESHOLD_20", "role": "historical", "speeds_kmh": [4.8, 3.0], "minutes": 20},
+    {"id": "CROSS_BOUNDARY", "role": "historical", "speeds_kmh": [4.8, 3.0], "minutes": 15, "existing_sites": "pilot_only"},
+    {"id": "H1", "role": "reserved", "speeds_kmh": [4.8, 2.7], "minutes": 15},
+    {"id": "H2", "role": "reserved", "speeds_kmh": [4.8, 3.3], "minutes": 15},
+    {"id": "H3", "role": "reserved", "speeds_kmh": [4.8, 3.0], "minutes": 13},
+    {"id": "H4", "role": "reserved", "speeds_kmh": [4.8, 3.0], "minutes": 17},
+    {"id": "H5", "role": "reserved", "speeds_kmh": [4.8, 2.7], "minutes": 13},
+    {"id": "H6", "role": "reserved", "speeds_kmh": [4.8, 3.3], "minutes": 17},
+    {"id": "H7", "role": "reserved", "speeds_kmh": [4.8, 3.0], "minutes": 15, "older_drop": ["steps"]}
+  ]
+}

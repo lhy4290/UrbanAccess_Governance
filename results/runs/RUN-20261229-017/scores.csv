@@ -1,0 +1,11 @@
+scenario,role,version,plan,covered,ratio,adult,older,age_gap_pp,worst_district_older,regret_people,regret_pp
+NOM_A0,nominal,R,B0,387629.0,1.0,1.0,1.0,0.0,1.0,,
+NOM_A0,nominal,R,V2-A0,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,V2-A1,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,V2-A2,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,T1-P-A0,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,T1-P-A1,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,T1-P-A2,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,T1-R-A0,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,T1-R-A1,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0
+NOM_A0,nominal,R,T1-R-A2,387629.0,1.0,1.0,1.0,0.0,1.0,0.0,0.0

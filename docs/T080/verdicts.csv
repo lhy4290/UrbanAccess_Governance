@@ -1,0 +1,10 @@
+version,rule,hits,of,verdict
+P,RQ3-a sets,6,6,supported
+P,RQ3-b T1 plans,6,6,supported
+P,RQ4 trade-off,5,7,supported
+R,RQ3-a sets,6,6,supported
+R,RQ3-b T1 plans,0,6,not supported
+R,RQ4 trade-off,0,7,not supported
+both,RQ3-a sets,,,supported
+both,RQ3-b T1 plans,,,depends on demand location
+both,RQ4 trade-off,,,depends on demand location

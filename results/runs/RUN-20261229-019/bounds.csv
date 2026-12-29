@@ -1,0 +1,4 @@
+scenario,role,version,set,members,min_regret_pp,max_regret_pp,within_0.5,within_1.0
+NOM_A2,nominal,R,A0,3697960,0.0,1.6410147073619363,277607,521789
+NOM_A2,nominal,R,A1,345,0.0,1.2255303653751397,120,255
+NOM_A2,nominal,R,A2,2,0.0,0.0,2,2

@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "id": "H6",
+    "role": "reserved",
+    "speeds_kmh": [
+      4.8,
+      3.3
+    ],
+    "minutes": 17
+  },
+  "version": "R",
+  "oracle": 385721.766,
+  "solver": {
+    "status": 0,
+    "gap": 0.0,
+    "bound": 29650727.0,
+    "value": 29650727.0,
+    "seconds": 0.01942989998497069,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "origins_losing_every_route": []
+}

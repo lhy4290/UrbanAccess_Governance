@@ -3,46 +3,44 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:54:45Z
+更新時間（UTC） 2026-12-29T09:59:36Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 13/23（加權 57.4%） · 必要作品 0/5 · 關卡 3/6
+v3.0　**NOT READY** · 必要工單 16/23（加權 74.3%） · 必要作品 0/5 · 關卡 3/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075、T076、T077
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075、T076、T077、T078、T079、T080
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8、G9
 
 ## 接續工作
 
-- **T078 · in_progress · RQ3;RQ4 · E3-R · D04-V3**　原六場景 historical、各名義交叉矩陣，固定方案/同 oracle、差異留存。
-- **T079 · in_progress · RQ3;RQ4 · E3-H · D04-V3**　真正未用於選解的新場景，時間/版本證據、oracle vs fixed、失敗記錄、逐情境。
+- **T081 · in_progress · RQ1;RQ2;RQ3;RQ4 · E0-R;E2-A;E3-H · D03-V3;D04-V3**　clean-run、回溯 hashes、code/env、claim evidence，失敗與修正留存。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T078 · in_progress　Historical stress replay and nominal matrix
-- T079 · in_progress　New reserved stress tests
+- T081 · in_progress　Independent reproduction and claim audit
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
-- EVT-000289 · T079 · in_progress · Supervisor　Reserved scenarios H1-H7, both versions
-- EVT-000288 · T078 · in_progress · Supervisor　Nominal matrix and historical scenarios, both versions
-- EVT-000287 · G9 · accepted · Iris　Iris replied 批准凍結 9 個方案，簽核 G9，commit 到本機 Git，不要推送. Frozen files committed in 9097d2c. G12, push and publication not approved　EV-0176;EV-0177;EV-0178;EV-0179;EV-0180;EV-0181;EV-0182;EV-0183;EV-0184;EV-0185;EV-0186
-- EVT-000286 · G9 · in_review · Supervisor (self-review)　Iris replied 批准凍結 9 個方案，簽核 G9，commit 到本機 Git，不要推送. Frozen files committed in 9097d2c. G12, push and publication not approved　EV-0176;EV-0177;EV-0178;EV-0179;EV-0180;EV-0181;EV-0182;EV-0183;EV-0184;EV-0185;EV-0186
-- EVT-000285 · G9 · in_progress · Supervisor (self-review)　Iris replied 批准凍結 9 個方案，簽核 G9，commit 到本機 Git，不要推送. Frozen files committed in 9097d2c. G12, push and publication not approved
+- EVT-000297 · T081 · in_progress · Supervisor　Clean-clone replay and claim audit
+- EVT-000296 · T080 · accepted · Supervisor (self-review)　D5 applied as locked. RQ3-a supported in both versions, RQ3-b and RQ4 depend on demand location. The scenario scope of RQ4 was not stated in D5 and is disclosed　EV-0217;EV-0218;EV-0219;EV-0220;EV-0221;EV-0222;EV-0223
+- EVT-000295 · T080 · in_review · Supervisor (self-review)　D5 applied as locked. RQ3-a supported in both versions, RQ3-b and RQ4 depend on demand location. The scenario scope of RQ4 was not stated in D5 and is disclosed　EV-0217;EV-0218;EV-0219;EV-0220;EV-0221;EV-0222;EV-0223
+- EVT-000294 · T080 · in_progress · Supervisor　Apply D5 rules
+- EVT-000293 · T079 · accepted · Supervisor (self-review)　H1-H7 in both versions, 14 runs, all succeeded and started after G9. No plan or rule changed after results. 280 coverage values match an independent networkx calculation　EV-0203;EV-0204;EV-0205;EV-0206;EV-0207;EV-0208;EV-0209;EV-0210;EV-0211;EV-0212;EV-0213;EV-0214;EV-0215;EV-0216;EV-0217;EV-0218
 
 ## 最新跑次與證據
 
-- RUN-20261229-007 · E2-A · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
-- RUN-20261229-008 · E2-A · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
-- RUN-20261229-006 · E2-A · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
-- [EV-0186](docs/T077_freeze.md) · verified　Freeze record and reserved-scenario exposure audit
-- [EV-0185](configs/V3_frozen.json) · verified　Nine frozen plans and six complete sets with hashes
-- [EV-0184](docs/T076_set_analysis.md) · verified　Coverage and tied-optimum analysis for both demand versions
+- RUN-20261229-038 · E3-H · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
+- RUN-20261229-037 · E3-H · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
+- RUN-20261229-031 · E3-H · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
+- [EV-0223](docs/T080_robustness.md) · verified　Robustness and equity interpretation
+- [EV-0222](docs/T080/plan_summary.csv) · verified　Mean and worst regret by plan
+- [EV-0221](docs/T080/verdicts.csv) · verified　D5 verdicts
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016、R017
 <!-- urbanaccess:auto:end -->

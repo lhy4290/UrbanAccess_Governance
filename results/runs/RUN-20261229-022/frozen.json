@@ -1,0 +1,115 @@
+{
+  "note": "T077. Plans and complete 15-minute sets fixed before any historical replay or reserved scenario in v3.",
+  "plans": [
+    {
+      "id": "V2-A0",
+      "rule": "T0",
+      "version": "P",
+      "model": "A0",
+      "path": "results/runs/RUN-20261227-017/plan.json",
+      "sha256": "5b054fcfd9cf72f9d7226246171c99e272aa1b0b3f7baf43c2ffb297b32807b9"
+    },
+    {
+      "id": "V2-A1",
+      "rule": "T0",
+      "version": "P",
+      "model": "A1",
+      "path": "results/runs/RUN-20261227-018/plan.json",
+      "sha256": "f7b095ae1a02c02a04dcecbd33fb302001685b527a08d167f2c4a3ab28b4e266"
+    },
+    {
+      "id": "V2-A2",
+      "rule": "T0",
+      "version": "P",
+      "model": "A2",
+      "path": "results/runs/RUN-20261227-019/plan.json",
+      "sha256": "14390fed8a74670639833715d408c2b27568393c76ec353bfdaa75337613cc57"
+    },
+    {
+      "id": "T1-P-A0",
+      "rule": "T1",
+      "version": "P",
+      "model": "A0",
+      "path": "results/runs/RUN-20261229-005/plan_A0.json",
+      "sha256": "0d0b03e0ccf02ae391a7225e15f589b0a85f39ee3dbbe50b68d942d21cc4c20b"
+    },
+    {
+      "id": "T1-P-A1",
+      "rule": "T1",
+      "version": "P",
+      "model": "A1",
+      "path": "results/runs/RUN-20261229-005/plan_A1.json",
+      "sha256": "1767637e1151bce1495ca2d778131d517cc639b1ab1edf0fb10f4ea0515148d3"
+    },
+    {
+      "id": "T1-P-A2",
+      "rule": "T1",
+      "version": "P",
+      "model": "A2",
+      "path": "results/runs/RUN-20261229-005/plan_A2.json",
+      "sha256": "e801e3ba9065ff41eeb1dd164d1f2ed00908babde88b7ea165ff6c96813da8b7"
+    },
+    {
+      "id": "T1-R-A0",
+      "rule": "T1",
+      "version": "R",
+      "model": "A0",
+      "path": "results/runs/RUN-20261229-006/plan_A0.json",
+      "sha256": "a24bb3c1cc87a01021ca9a7bc14d914ed5a7bb6e72ed1986c8698fbca86c0275"
+    },
+    {
+      "id": "T1-R-A1",
+      "rule": "T1",
+      "version": "R",
+      "model": "A1",
+      "path": "results/runs/RUN-20261229-006/plan_A1.json",
+      "sha256": "ee2b2c6dc9b6c189f499922b7897d01a8301299c32aea0c4391bbce6f9a2d28e"
+    },
+    {
+      "id": "T1-R-A2",
+      "rule": "T1",
+      "version": "R",
+      "model": "A2",
+      "path": "results/runs/RUN-20261229-006/plan_A2.json",
+      "sha256": "301e24ef9b4d1be7cc10d2e562bb729b4d90adcbe3ad93f2e340a0cbbd0d10fa"
+    }
+  ],
+  "sets": [
+    {
+      "version": "P",
+      "model": "A0",
+      "path": "results/runs/RUN-20261229-005/members_A0_15.npy",
+      "sha256": "4ed24d81857ab4d785089dce61ccb2dce43d0dfa056e2e6bde57e46df9aab50d"
+    },
+    {
+      "version": "P",
+      "model": "A1",
+      "path": "results/runs/RUN-20261229-005/members_A1_15.npy",
+      "sha256": "e8aecc4a57fa83e60ab3ead7888ae8d29b017342765e3930d2d436e02443f8a2"
+    },
+    {
+      "version": "P",
+      "model": "A2",
+      "path": "results/runs/RUN-20261229-005/members_A2_15.npy",
+      "sha256": "1bfcda2ca7724d7e6826abdfd01014c810a6a425a435b4d1da13980ff1ebc276"
+    },
+    {
+      "version": "R",
+      "model": "A0",
+      "path": "results/runs/RUN-20261229-006/members_A0_15.npy",
+      "sha256": "4ed24d81857ab4d785089dce61ccb2dce43d0dfa056e2e6bde57e46df9aab50d"
+    },
+    {
+      "version": "R",
+      "model": "A1",
+      "path": "results/runs/RUN-20261229-006/members_A1_15.npy",
+      "sha256": "8d51dea6cdad4542b7381ff71db06327e024372fa31e1759e5d1b5df84e8fc97"
+    },
+    {
+      "version": "R",
+      "model": "A2",
+      "path": "results/runs/RUN-20261229-006/members_A2_15.npy",
+      "sha256": "7d8d60c9829a5b71f661acfa0179c36dd4d49b13fc79035e58913b9c46fb007f"
+    }
+  ]
+}

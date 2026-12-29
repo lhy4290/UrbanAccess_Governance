@@ -1,0 +1,4 @@
+scenario,role,version,set,members,min_regret_pp,max_regret_pp,within_0.5,within_1.0
+H2,reserved,R,A0,3697960,0.0,1.5516140691227953,307768,688334
+H2,reserved,R,A1,345,0.0,1.10809307353165,154,293
+H2,reserved,R,A2,2,0.0,0.0,2,2

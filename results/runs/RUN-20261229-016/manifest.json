@@ -1,0 +1,32 @@
+{
+  "run_id": "RUN-20261229-016",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261229-016/bounds.csv",
+      "sha256": "2fd3c06cc844094e21683f12d7bba5b60bae66837925cb668048ae09e8af9f3d"
+    },
+    {
+      "path": "results/runs/RUN-20261229-016/frozen.json",
+      "sha256": "787e242bfc2288dab5e6eabb9254cc5e88d36bb3e561c679293c5d06219618e3"
+    },
+    {
+      "path": "results/runs/RUN-20261229-016/groups.csv",
+      "sha256": "2431ab91cbf74f8890cd706ece2e718efa80c8255aa6f24d829eb83229775c76"
+    },
+    {
+      "path": "results/runs/RUN-20261229-016/qa.json",
+      "sha256": "a9dcb5da5af816ded334356747125d912a86995768ade2bd6516cb9ce3ad50da"
+    },
+    {
+      "path": "results/runs/RUN-20261229-016/scores.csv",
+      "sha256": "2a999f0b0e43f2d086047e2297776d51207e707a8e4077c3acf797832550ef38"
+    }
+  ]
+}

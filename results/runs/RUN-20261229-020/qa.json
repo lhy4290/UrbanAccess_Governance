@@ -1,0 +1,22 @@
+{
+  "scenario": {
+    "id": "SLOW_2_4",
+    "role": "historical",
+    "speeds_kmh": [
+      4.8,
+      2.4
+    ],
+    "minutes": 15
+  },
+  "version": "R",
+  "oracle": 382288.8537,
+  "solver": {
+    "status": 0,
+    "gap": 0.0,
+    "bound": 83858983.0,
+    "value": 83858983.0,
+    "seconds": 0.033461600076407194,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+  },
+  "origins_losing_every_route": []
+}

@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T09:54:45Z
+Generated: 2026-12-29T09:59:36Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,12 +8,12 @@ Generated: 2026-12-29T09:54:45Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 63; runs: 61; verified evidence: 185
+- Source candidates: 0; dataset snapshots: 63; runs: 91; verified evidence: 222
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 13/23 accepted · weighted 57.4%
+- Required v3 WBS: 16/23 accepted · weighted 74.3%
 - Mandatory v3 deliverables: 0/5 accepted
 - v3 gates: 3/6 accepted
 
@@ -51,8 +51,7 @@ Generated: 2026-12-29T09:54:45Z
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T078: Historical stress replay and nominal matrix (required)
-- T079: New reserved stress tests (required)
+- T081: Independent reproduction and claim audit (required)
 - T034: 面試演練 (recommended)
 
 ## Blockers

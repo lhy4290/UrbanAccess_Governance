@@ -5,7 +5,7 @@ import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'src'),str(ROOT/'tools')]
 import shapely
-import access,ambiguity,first,holdout,residential,sets,v3_run
+import access,ambiguity,first,holdout,residential,sets,v3_run,v3_summary
 from mclp import solve
 OPT=dict(time_limit=60,threads=1,random_seed=42,mip_rel_gap=0,mip_abs_gap=0)
 
@@ -186,6 +186,22 @@ class FirstPlanTests(unittest.TestCase):
                 self.assertEqual([r['same_sites_as_v2'] for r in table(d/'replay.csv')],['1','1','0'])
                 self.assertEqual([float(r['regret_pp_under_A2']) for r in table(d/'replay.csv')],[0,0,0])
         finally:first.inputs=keep
+
+class RuleTests(unittest.TestCase):
+    def test_verdict_limits(self):
+        self.assertEqual([v3_summary.verdict(x) for x in (0,1,3,4,6)],['not supported','mixed','mixed','supported','supported'])
+    def test_trade_off_needs_both_leads(self):
+        p=lambda n,r,o:dict(plan=n,ratio=r,older=o)
+        self.assertEqual(len(v3_summary.tradeoffs([p('a',.96,.90),p('b',.95,.91)])),1)
+        self.assertEqual(v3_summary.tradeoffs([p('a',.96,.90),p('b',.95,.90)])+v3_summary.tradeoffs([p('a',.96,.92),p('b',.95,.91)]),[])
+    def test_versions_must_agree(self):
+        scores={};bounds={}
+        for v in 'PR':
+            for s in v3_summary.RESERVED:
+                for m,t in (('A0',3),('A1',2),('A2',0)):
+                    bounds[v,s,m]=dict(max_regret_pp=t,min_regret_pp=0);k=f'T1-{v}-{m}';scores[v,s,k]=dict(plan=k,regret_pp=t if v=='P' else 0,ratio=.9,older=.9)
+        rows,end=v3_summary.decide(scores,bounds);both={x['rule']:x['verdict'] for x in end if x['version']=='both'}
+        self.assertEqual(len(rows),14);self.assertEqual(both,{'RQ3-a sets':'supported','RQ3-b T1 plans':'depends on demand location','RQ4 trade-off':'not supported'})
 
 class GateTests(unittest.TestCase):
     def setUp(self):

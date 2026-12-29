@@ -1,0 +1,4 @@
+scenario,role,version,set,members,min_regret_pp,max_regret_pp,within_0.5,within_1.0
+THRESHOLD_10,historical,R,A0,3697960,0.0,5.2868962332539615,1009,35033
+THRESHOLD_10,historical,R,A1,345,0.9565105293979552,5.03653854587763,0,4
+THRESHOLD_10,historical,R,A2,2,0.9565105293979552,1.054212275139373,0,1
