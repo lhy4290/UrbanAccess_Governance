@@ -1,7 +1,7 @@
 """Register and execute one v3 run. Refuses before the design lock (G8), and before G9 for reserved scenarios.
 
 python -X utf8 tools/v3_run.py RUN-ID JOB VERSION [DEMAND_DATASET]
-JOB      coords (R only, builds the demand file), access, first (P only), sets, ambiguity, or a scenario ID from configs/V3.json
+JOB      coords (R only, builds the demand file), access, first (P only), sets, ambiguity, villages, or a scenario ID from configs/V3.json
 VERSION  P (village points, demand defaults to DS-20261227-019) or R (residential buildings, demand required)
 """
 import contextlib,csv,datetime,hashlib,json,os,platform,shutil,subprocess,sys,time
@@ -13,7 +13,8 @@ SHARED=[D+'022',D+'020',D+'011',D+'012']  # candidates, existing, nodes, edges
 # job: script, task, experiment, needs G9
 JOBS={'coords':('src/residential.py','T072','E0-R',False),'access':('src/access.py','T072','E1-R',False),
       'first':('src/first.py','T073','E2-R',False),'sets':('src/sets.py','T075','E2-A',False),
-      'ambiguity':('src/ambiguity.py','T076','E2-A',False)}
+      'ambiguity':('src/ambiguity.py','T076','E2-A',False),
+      'villages':('src/villages.py','T082','E3-R',True)}
 V2_FIRST=['RUN-20261227-017','RUN-20261227-018','RUN-20261227-019']
 CODE=['src','tools/v3_run.py',CONFIG,FROZEN]
 

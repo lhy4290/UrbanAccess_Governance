@@ -5,7 +5,7 @@ import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'src'),str(ROOT/'tools')]
 import shapely
-import access,ambiguity,first,holdout,residential,sets,v3_run,v3_summary
+import access,ambiguity,first,holdout,residential,sets,v3_run,v3_summary,villages
 from mclp import solve
 OPT=dict(time_limit=60,threads=1,random_seed=42,mip_rel_gap=0,mip_abs_gap=0)
 
@@ -121,6 +121,9 @@ class FileTests(unittest.TestCase):
             self.assertLessEqual(float(b[m]['min_regret_pp']),float(s['T1-P-'+m]['regret_pp']));self.assertGreaterEqual(float(b[m]['max_regret_pp']),float(s['T1-P-'+m]['regret_pp']))
         # The isolated village is never dropped from the denominator.
         g=next(r for r in table(run/'groups.csv') if (r['plan'],r['area'],r['group'])==('B0','all','older'));self.assertEqual((float(g['denominator']),float(g['unreachable'])),(170,170))
+        villages.main(run,'villages','P',*files);v=table(run/'villages.csv');self.assertEqual(len(v),15*4*3*2)
+        for g in table(run/'groups.csv'):
+            if g['area']=='all' and g['group']!='all':self.assertAlmostEqual(sum(float(x['covered']) for x in v if (x['scenario'],x['plan'],x['group'])==('H7',g['plan'],g['group'])),float(g['covered']))
         (out/'plan_A2.json').write_text('{}')
         with self.assertRaisesRegex(ValueError,'frozen file changed'):holdout.main(run,'H7','P',*files)
 
