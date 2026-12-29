@@ -1,27 +1,42 @@
-# UrbanAccess ｜ 診所該設在哪裡？
+# UrbanAccess
 
-[下載中英文互動網站](https://github.com/lhy4290/UrbanAccess_Governance/raw/refs/heads/main/portfolio/UrbanAccess-Exhibition.zip) · [英文摘要](portfolio/v3/Brief-v3.pdf) · [手機預覽](docs/T088/zh-390.png) · [English](#english)
+**Where would you put three new clinics in Taipei?**
 
-**如果台北市大安、萬華只能新增三個服務點，換一種估計步行時間的方法，會改變選址嗎？** Iris Liu 的 UrbanAccess 研究比較直線距離、步行路網與分齡步速，在相同的 282 個候選點中選出三點，再固定位置，檢驗不同情境下誰能走到。
+[Open the interactive map](https://lhy4290.github.io/UrbanAccess_Governance/) · [Read the research brief](portfolio/v3/Brief-v3.pdf) · [Download the offline site](https://github.com/lhy4290/UrbanAccess_Governance/raw/refs/heads/main/portfolio/UrbanAccess-Exhibition.zip)
 
-![UrbanAccess 首頁](docs/T088/overview.png)
+A clinic across a busy road can look close on a map. If the nearest crossing is two blocks away, the walk may take longer than you expect. Would you still choose the same three sites if you had to account for that detour?
 
-下載 ZIP 並完整解壓，開啟 `portfolio/redesign/index.html`。可切換語言、人口位置及模型，自選三點，再查看壓力測試。GitHub 檔案預覽只能閱讀原始碼。
+UrbanAccess is an interactive study by Iris Liu covering Taipei’s Da’an and Wanhua districts. You can choose three of 282 possible locations and see how many adults could reach a clinic within 15 minutes on foot.
 
-## 三個值得試的問題
+[![Map of estimated walking access for older adults in Da’an and Wanhua](docs/T088/overview.png)](https://lhy4290.github.io/UrbanAccess_Governance/)
 
-- **人口放在哪裡？** 在分齡步行模型下，把各里人口由單一代表點分配到住宅建築，15 分鐘內無法到達現有診所的估計成年人數由 34,764 變為 8,313。兩者都是模擬值。
-- **最佳方案只有一組嗎？** 15 分鐘時，三模型共同最佳配置在里代表點版有 8 組，住宅版有 2 組。10 分鐘時兩版都沒有。
-- **模型更細就會選得更好嗎？** 固定同分選擇規則後，分齡模型相較一般路網模型，遺憾降低至少 0.5 個百分點的情境在兩版分別為 6/6 和 0/6。人口位置足以改變判定。
+## Try it on the map
 
-[核對主張與證據](docs/T088/REVIEW.md) · [研究方法](docs/V3_RESEARCH_ARCHITECTURE.md) · [原始碼](portfolio/redesign/) · [研究進度](STATUS.md) · [來源與授權](PUBLICATION.md)
+Select **EN** at the top of the page for English. Scroll to the experiments.
 
-## English
+1. **Pick a neighborhood.** Compare straight-line distance with a walk along the street network. Then see what changes when people aged 65 and over walk more slowly.
+2. **Choose three sites.** Compare your choices with a plan that puts as many adults as possible within walking distance of a clinic.
+3. **Keep the sites fixed.** Shorten the walk to 13 minutes. Check the figures for all adults and for people aged 65 and over. Does the same plan work well for both groups?
 
-**Where should three additional healthcare sites go?** UrbanAccess tests how walking assumptions and the placement of residential demand change decisions in Da’an and Wanhua, Taipei. Extract the [offline exhibition](portfolio/UrbanAccess-Exhibition.zip), open `portfolio/redesign/index.html` and select EN. [Desktop preview](docs/T088/en-1440.png).
+## Why the starting point matters
 
-At 15 minutes, eight triples were optimal under all three models with village points, compared with two using residential buildings. With a fixed tie-breaking rule, the age-specific plan reduced regret by at least 0.5 percentage points in six of six comparisons using village points and none using residential buildings. These are modeled access estimates. Routes were checked on maps only. Speeds are assumptions, and results cannot establish actual use or health effects.
+Consider the clinics already open in the study area. Where should each walk begin? The study tried two ways of placing residents on the map.
 
-## Verification
+| Starting points | Adults estimated to be more than 15 minutes from a clinic |
+| --- | ---: |
+| One point for everyone in each neighborhood | 34,764 |
+| Residents spread across residential buildings | 8,313 |
 
-Run `python portfolio/redesign/check.py portfolio/redesign` with Playwright, Pillow and Edge. Full provenance checks require Git history and restored raw snapshots. See [reproduction](docs/V3_REPOSITORY.md) for the original study, and [CR-026](PUBLICATION.md) for the current release. Legacy website build commands apply only at commit `40fa787`.
+The clinics and walking speeds stayed the same. **Changing where the walks began accounted for the entire difference between these estimates.** Neither map tells us exactly where each person lives.
+
+That choice also changed the answer to the siting question. At 15 minutes, eight sets of three sites tied for best under all three walking models when each neighborhood had one starting point. With residential buildings, just two sets did. At 10 minutes, the models shared no winning set in either version.
+
+The study uses registered adult population counts and assumed walking speeds. Routes were checked on maps only. The estimates say nothing about appointment availability, clinic capacity or who actually received care.
+
+[Study methods](docs/V3_RESEARCH_ARCHITECTURE.md) · [Results](docs/T080_robustness.md) · [Data sources](control/sources.csv) · [Map credits and licensing](PUBLICATION.md)
+
+## 中文簡介
+
+如果只能在臺北市大安區和萬華區增設三個診療點，你會選在哪裡？[打開互動地圖](https://lhy4290.github.io/UrbanAccess_Governance/)，試著選三個位置，再把步行時間從 15 分鐘縮短到 13 分鐘，看看全體成年人和 65 歲以上居民的步行可及性如何改變。
+
+若要離線使用，請完整解壓下載檔，再開啟 `portfolio/redesign/index.html`。

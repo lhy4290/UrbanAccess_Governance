@@ -334,3 +334,4 @@ EVT-000332,2026-12-29T12:03:37Z,Supervisor (self-review),task,T088,in_review,acc
 EVT-000333,2026-12-29T12:09:28Z,Supervisor (self-review),task,T089,not_started,in_progress,Iris approved CR-026. Retire prior web editions and publish selected T088 to GitHub main.,
 EVT-000334,2026-12-29T12:11:50Z,Supervisor (self-review),task,T089,in_progress,in_review,"Self-review. Package checks, full tests, audit and provenance pass. Verify GitHub main before acceptance.",EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
 EVT-000335,2026-12-29T12:12:27Z,Supervisor (self-review),task,T089,in_review,accepted,Self-review. GitHub main 254ec09 confirmed by ls-remote. Nine release hashes verified. No change to study or G12.,EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
+EVT-000336,2026-12-29T12:54:33Z,Supervisor (self-review),task,T090,not_started,in_progress,Iris requested English reader guide and Pages deployment.,

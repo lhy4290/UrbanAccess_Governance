@@ -3,7 +3,7 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T12:12:49Z
+更新時間（UTC） 2026-12-29T12:54:39Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
@@ -22,20 +22,23 @@ v3.0　**NOT READY** · 必要工單 21/23（加權 94.1%） · 必要作品 3/5
 - **T032 · not_started · D08**　2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。
 - **T033 · not_started · D09**　1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步，不假稱合作。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
+- **T090 · in_progress · RQ1;RQ2;RQ3;RQ4 · E1-R;E2-A;E3-H · D05-V3**　Live bilingual site and reader-facing README on main
 
 ## 進行中、阻塞與待處理審核
 
+- T090 · in_progress　English reader guide and GitHub Pages
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
+- CR-027 · approved　English README and GitHub Pages
 
 ## 最近異動
 
+- EVT-000336 · T090 · in_progress · Supervisor (self-review)　Iris requested English reader guide and Pages deployment.
 - EVT-000335 · T089 · accepted · Supervisor (self-review)　Self-review. GitHub main 254ec09 confirmed by ls-remote. Nine release hashes verified. No change to study or G12.　EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
 - EVT-000334 · T089 · in_review · Supervisor (self-review)　Self-review. Package checks, full tests, audit and provenance pass. Verify GitHub main before acceptance.　EV-0278;EV-0279;EV-0280;EV-0281;EV-0282;EV-0283;EV-0284;EV-0285;EV-0286
 - EVT-000333 · T089 · in_progress · Supervisor (self-review)　Iris approved CR-026. Retire prior web editions and publish selected T088 to GitHub main.
 - EVT-000332 · T088 · accepted · Supervisor (self-review)　Self-review of local supplement. Four labs, six layouts, 300 scores and 53400 group values passed. Owner visual review pending. D05-V3 unchanged.　EV-0256;EV-0257;EV-0258;EV-0259;EV-0260;EV-0261;EV-0262;EV-0263;EV-0264;EV-0265;EV-0266;EV-0267;EV-0268;EV-0269;EV-0270;EV-0271;EV-0272;EV-0273;EV-0274;EV-0275;EV-0276;EV-0277
-- EVT-000331 · T088 · in_review · Supervisor (self-review)　Offline Edge checks on working tree and extracted package. QA and previews registered.　EV-0256;EV-0257;EV-0258;EV-0259;EV-0260;EV-0261;EV-0262;EV-0263;EV-0264;EV-0265;EV-0266;EV-0267;EV-0268;EV-0269;EV-0270;EV-0271;EV-0272;EV-0273;EV-0274;EV-0275;EV-0276;EV-0277
 
 ## 最新跑次與證據
 

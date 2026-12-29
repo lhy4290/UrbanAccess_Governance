@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T12:12:49Z
+Generated: 2026-12-29T12:54:39Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -58,6 +58,7 @@ Generated: 2026-12-29T12:12:49Z
 - T032: 2–3 分鐘英文 demo、系統操作、真實結果和限制；review 音畫與授權。 (recommended)
 - T033: 1頁 future research proposal、與 CSL 的互補、資料與方法限制及下一步 (recommended)
 - T034: 面試演練 (recommended)
+- T090: English reader guide and GitHub Pages (recommended)
 
 ## Blockers
 - None recorded.
