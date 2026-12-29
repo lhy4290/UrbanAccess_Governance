@@ -1,0 +1,123 @@
+{
+  "version": "R",
+  "origins": 8117,
+  "scale": 10000,
+  "solver": {
+    "A0-10": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 66338161.0,
+      "value": 66338161.0,
+      "seconds": 0.009961100062355399,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A1-10": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 170033307.0,
+      "value": 170033307.0,
+      "seconds": 0.01901479996740818,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A2-10": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 204935430.0,
+      "value": 204935430.0,
+      "seconds": 0.026821500156074762,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A0-15": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": -0.0,
+      "value": 0.0,
+      "seconds": 0.0032709999941289425,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A1-15": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 18601818.0,
+      "value": 18601818.0,
+      "seconds": 0.006640699924901128,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A2-15": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 63610489.0,
+      "value": 63610489.0,
+      "seconds": 0.014242199948057532,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A0-20": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": -0.0,
+      "value": 0.0,
+      "seconds": 0.0034060999751091003,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A1-20": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 1785061.0,
+      "value": 1785061.0,
+      "seconds": 0.007857599994167686,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    "A2-20": {
+      "status": 0,
+      "gap": 0.0,
+      "bound": 20910408.0,
+      "value": 20910408.0,
+      "seconds": 0.00781550002284348,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    }
+  },
+  "plans": [
+    {
+      "id": "T1-R-A0",
+      "rule": "T1",
+      "version": "R",
+      "model": "A0",
+      "sites": [
+        "317420096",
+        "319441868",
+        "618649343"
+      ],
+      "covered": 387629.0,
+      "set_size": 3697960,
+      "config_sha256": "ec222bf1184d72c8c059a705779e1db6a382618fee8d30b7e255a101c078bc4a"
+    },
+    {
+      "id": "T1-R-A1",
+      "rule": "T1",
+      "version": "R",
+      "model": "A1",
+      "sites": [
+        "669795938",
+        "2031839570",
+        "7205002568"
+      ],
+      "covered": 385722.0082,
+      "set_size": 345,
+      "config_sha256": "ec222bf1184d72c8c059a705779e1db6a382618fee8d30b7e255a101c078bc4a"
+    },
+    {
+      "id": "T1-R-A2",
+      "rule": "T1",
+      "version": "R",
+      "model": "A2",
+      "sites": [
+        "761128920",
+        "6761329956",
+        "7205002568"
+      ],
+      "covered": 385677.3112,
+      "set_size": 2,
+      "config_sha256": "ec222bf1184d72c8c059a705779e1db6a382618fee8d30b7e255a101c078bc4a"
+    }
+  ]
+}

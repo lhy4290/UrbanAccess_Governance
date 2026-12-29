@@ -3,44 +3,44 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:45:29Z
+更新時間（UTC） 2026-12-29T09:46:28Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 10/23（加權 41.6%） · 必要作品 0/5 · 關卡 2/6
+v3.0　**NOT READY** · 必要工單 11/23（加權 49.5%） · 必要作品 0/5 · 關卡 2/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074、T075
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8
 
 ## 接續工作
 
-- **T075 · in_progress · RQ2 · E2-A · D04-V3**　exact/bound/sample 區分，名義最佳值、交集存在性/可證計數、8 組舊主張對帳。
+- **T076 · in_progress · RQ2 · E2-A · D04-V3**　事前 ID tie rule、threshold 比較、地理替代性、regret bounds 或樣本標註。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T075 · in_progress　Optimal sets and common optima
+- T076 · in_progress　Tie-choice and regime sensitivity
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
+- EVT-000279 · T076 · in_progress · Supervisor　Tie rule and threshold sensitivity on nominal models only
+- EVT-000278 · T075 · accepted · Supervisor (self-review)　Exact, complete enumeration of 3697960 triples, each optimum confirmed by HiGHS. Version P: 39249 for A1 and 8 for A2, equal to v2. Version R: 345 and 2. Common optima at 15 min: 8 and 2. Nested in both　EV-0180;EV-0181
+- EVT-000277 · T075 · in_review · Supervisor (self-review)　Exact, complete enumeration of 3697960 triples, each optimum confirmed by HiGHS. Version P: 39249 for A1 and 8 for A2, equal to v2. Version R: 345 and 2. Common optima at 15 min: 8 and 2. Nested in both　EV-0180;EV-0181
 - EVT-000276 · T075 · in_progress · Supervisor　Complete enumeration for versions P and R
 - EVT-000275 · T074 · accepted · Supervisor (self-review)　Hand cases, ties, solver oracle, unreachable, exact K and size benchmark pass on synthetic data. All 3697960 triples are feasible and enumerated　EV-0179
-- EVT-000274 · T073 · accepted · Supervisor (self-review)　Same sites, coverage and existing service as v2 for A0, A1 and A2, solver gap 0. Jaccard 0, 0 and 0.2. Reference regret 3.766, 1.177 and 0 pp　EV-0178
-- EVT-000273 · T074 · in_review · Supervisor (self-review)　Hand cases, ties, solver oracle, unreachable, exact K and size benchmark pass on synthetic data. All 3697960 triples are feasible and enumerated　EV-0179
-- EVT-000272 · T073 · in_review · Supervisor (self-review)　Same sites, coverage and existing service as v2 for A0, A1 and A2, solver gap 0. Jaccard 0, 0 and 0.2. Reference regret 3.766, 1.177 and 0 pp　EV-0178
 
 ## 最新跑次與證據
 
+- RUN-20261229-006 · E2-A · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
+- RUN-20261229-005 · E2-A · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
 - RUN-20261229-004 · E2-R · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025;DS-20261227-026;DS-20261227-027
-- RUN-20261229-003 · E1-R · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
-- RUN-20261229-002 · E1-R · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-028
+- [EV-0181](results/runs/RUN-20261229-006/qa.json) · verified　E2-A complete optimal sets, residential points
+- [EV-0180](results/runs/RUN-20261229-005/qa.json) · verified　E2-A complete optimal sets, village points
 - [EV-0179](docs/T074_method_tests.md) · verified　Enumeration method tests and feasibility benchmark, synthetic data
-- [EV-0178](results/runs/RUN-20261229-004/replay.csv) · verified　E2-R replay: all three v2 first plans reproduced with proven optimality
-- [EV-0177](results/runs/RUN-20261229-003/qa.json) · verified　E1-R coverage, residential points
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016、R017
 <!-- urbanaccess:auto:end -->

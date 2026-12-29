@@ -1,0 +1,84 @@
+{
+  "run_id": "RUN-20261229-005",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261229-005/distance.csv",
+      "sha256": "15ab01615da0a99c7a98f5f0c6acd8f31515e2929cf9bf13922de0f3ba7726b5"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A0_10.npy",
+      "sha256": "c0fbd5057957496993dd4c4d5189dc0a14f79e33d7d21ee9faf00f454f84be46"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A0_15.npy",
+      "sha256": "4ed24d81857ab4d785089dce61ccb2dce43d0dfa056e2e6bde57e46df9aab50d"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A0_20.npy",
+      "sha256": "4ed24d81857ab4d785089dce61ccb2dce43d0dfa056e2e6bde57e46df9aab50d"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A1.csv",
+      "sha256": "780c4f59166fc7a9efa149cc614b30dacc2a129f9d74cdca366b565518923e24"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A1_10.npy",
+      "sha256": "9a18bcdf3e820bc5d8de3a1d5168158257fb7566313ae89536eb84e390c2f0e2"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A1_15.npy",
+      "sha256": "e8aecc4a57fa83e60ab3ead7888ae8d29b017342765e3930d2d436e02443f8a2"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A1_20.npy",
+      "sha256": "cabe901d3e23b43ae8410046dc761566b57f69b4821c0196f2c2b671d004e2ab"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A2.csv",
+      "sha256": "1211936d149b8327543bb2d8e3a0699cfb6aeb2b0545ebb83ddfa03c8ef93ba2"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A2_10.npy",
+      "sha256": "217b7396b14784d7b39435725c5fd85d485fa6ad67c00d4cb5e942a0e66c5805"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A2_15.npy",
+      "sha256": "1bfcda2ca7724d7e6826abdfd01014c810a6a425a435b4d1da13980ff1ebc276"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/members_A2_20.npy",
+      "sha256": "bc0797129e7964ad6247cf875a4debaa0e31aa416563d4b7fcaaa8ffe3fc50d0"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/plan_A0.json",
+      "sha256": "0d0b03e0ccf02ae391a7225e15f589b0a85f39ee3dbbe50b68d942d21cc4c20b"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/plan_A1.json",
+      "sha256": "1767637e1151bce1495ca2d778131d517cc639b1ab1edf0fb10f4ea0515148d3"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/plan_A2.json",
+      "sha256": "e801e3ba9065ff41eeb1dd164d1f2ed00908babde88b7ea165ff6c96813da8b7"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/qa.json",
+      "sha256": "b691876d51bb1b5d6daa328ec24189cf61d6cc78e3644e2d7161d28eaf27224e"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/relations.csv",
+      "sha256": "971c6a28a8eccb7f620ec42104185a1aae9b7c805761b6d380c4455e89483802"
+    },
+    {
+      "path": "results/runs/RUN-20261229-005/sets.csv",
+      "sha256": "2935e526da2aa742e769a789329c011874fac4f86dfd785865e630adde1b90ec"
+    }
+  ]
+}

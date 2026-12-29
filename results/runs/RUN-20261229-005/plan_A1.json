@@ -1,0 +1,14 @@
+{
+  "id": "T1-P-A1",
+  "rule": "T1",
+  "version": "P",
+  "model": "A1",
+  "sites": [
+    "317420096",
+    "638299218",
+    "669795938"
+  ],
+  "covered": 373870.0,
+  "set_size": 39249,
+  "config_sha256": "ec222bf1184d72c8c059a705779e1db6a382618fee8d30b7e255a101c078bc4a"
+}

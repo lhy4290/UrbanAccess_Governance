@@ -1,0 +1,13 @@
+version,minutes,model1,model2,common,second_inside_first,first_inside_second
+P,10,A0,A1,30,0,0
+P,10,A0,A2,0,0,0
+P,10,A1,A2,1,1,0
+P,10,all,all,0,,
+P,15,A0,A1,39249,1,0
+P,15,A0,A2,8,1,0
+P,15,A1,A2,8,1,0
+P,15,all,all,8,,
+P,20,A0,A1,19005,1,0
+P,20,A0,A2,2358,1,0
+P,20,A1,A2,2358,1,0
+P,20,all,all,2358,,

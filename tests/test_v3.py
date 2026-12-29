@@ -5,7 +5,7 @@ import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'src'),str(ROOT/'tools')]
 import shapely
-import access,first,holdout,residential,sets,v3_run
+import access,ambiguity,first,holdout,residential,sets,v3_run
 from mclp import solve
 OPT=dict(time_limit=60,threads=1,random_seed=42,mip_rel_gap=0,mip_abs_gap=0)
 
@@ -137,6 +137,17 @@ class FileTests(unittest.TestCase):
         old[0]['covered']+=1;write(self.d/'old.csv',old[:-1]);access.main(out,'P',*files,self.d/'old.csv')
         self.assertEqual(json.loads((out/'qa.json').read_text())['differences'],2)
 
+    def test_ambiguity_matches_sets(self):
+        files=self.inputs('demand','candidates','existing','nodes','edges');out=[self.d/'s',self.d/'t']
+        for o in out:o.mkdir();(o/'config.json').write_text(json.dumps(self.config()))
+        sets.main(out[0],'P',*files);ambiguity.main(out[1],'P',*files)
+        size={(r['minutes'],r['model']):r['optimal_sets'] for r in table(out[0]/'sets.csv')};rows=table(out[1]/'bounds.csv');self.assertEqual(len(rows),27)
+        for r in rows:
+            self.assertEqual(r['members'],size[r['minutes'],r['set']]);self.assertTrue(float(r['min_regret_pp'])<=float(r['t1_regret_pp'])<=float(r['max_regret_pp']))
+            if r['set']==r['judged_by']:self.assertEqual(float(r['max_regret_pp']),0)
+        t1=json.loads((out[1]/'qa.json').read_text())['t1']
+        for m in t1:self.assertEqual(t1[m],json.loads((out[0]/f'plan_{m}.json').read_text())['sites'])
+
 class ResidentialTests(unittest.TestCase):
     def test_points_are_added_only_when_v2_geometry_matches(self):
         village={'v':shapely.box(0,0,10,10)};house={5:shapely.box(8,2,14,6)};part=house[5].intersection(village['v']);p=part.representative_point()
@@ -189,7 +200,7 @@ class GateTests(unittest.TestCase):
         if freeze:(self.d/v3_run.FROZEN).write_text(json.dumps(self.lock));paths.append(v3_run.FROZEN)
         write(self.d/'control/evidence.csv',[dict(path=p,status='verified',sha256=v3_run.sha(self.d/p)) for p in paths])
         write(self.d/'control/gates.csv',[dict(gate_id='G8',status=g8),dict(gate_id='G9',status=g9)])
-        write(self.d/'control/tasks.csv',[dict(task_id=t,status=task) for t in ('T072','T073','T075','T078','T079')])
+        write(self.d/'control/tasks.csv',[dict(task_id=t,status=task) for t in ('T072','T073','T075','T076','T078','T079')])
         return v3_run.blocks(self.d,what)
     def test_open_when_everything_is_approved(self):
         for x in ('coords','access','first','sets','SLOW_2_4','H1','H7'):self.assertEqual(self.why(x),[])
