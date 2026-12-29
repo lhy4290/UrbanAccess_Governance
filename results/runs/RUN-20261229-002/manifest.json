@@ -1,0 +1,29 @@
+{
+  "run_id": "RUN-20261229-002",
+  "inputs": {
+    "DS-20261227-019": "da7aeb6953232d055baef4f15bae4b00b40a09202d1bfc03a1954525ca84bb5a",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11",
+    "DS-20261227-028": "a60c2ac800e3dfb844d31da1c52adec19ca96a1396db4d8807b255c6058befa6"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261229-002/coverage.csv",
+      "sha256": "ef2d6730218a7a31c537f7e06bd02b93e5aa7fa65433f957012cd115fc6bc718"
+    },
+    {
+      "path": "results/runs/RUN-20261229-002/qa.json",
+      "sha256": "1e1593970d7bfe0639601863cd50d4041f18c2e5081b158c041387e40622f4b9"
+    },
+    {
+      "path": "results/runs/RUN-20261229-002/reconcile.csv",
+      "sha256": "36b926dc0568b4ed8e7e906f81c8f387ea32cfcdf89946382a34f4c2fe5a6af6"
+    },
+    {
+      "path": "results/runs/RUN-20261229-002/saturation.csv",
+      "sha256": "422235043ea0c87100b30e390d947b964b9367535bc247602dc7802c4c3f8691"
+    }
+  ]
+}

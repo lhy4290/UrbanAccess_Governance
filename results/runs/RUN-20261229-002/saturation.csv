@@ -1,0 +1,16 @@
+version,model,minutes,everyone_covered
+P,A0,5,0
+P,A0,10,0
+P,A0,15,1
+P,A0,20,1
+P,A0,30,1
+P,A1,5,0
+P,A1,10,0
+P,A1,15,0
+P,A1,20,0
+P,A1,30,0
+P,A2,5,0
+P,A2,10,0
+P,A2,15,0
+P,A2,20,0
+P,A2,30,0

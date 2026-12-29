@@ -1,0 +1,24 @@
+{
+  "run_id": "RUN-20261229-003",
+  "inputs": {
+    "DS-20261229-001": "05de63f5b985e16617eb0c30e536a95646a37dfdafd3d1998405502b2dd5ef95",
+    "DS-20261227-022": "6cfda0206a9c56480adcfdd66de3e5476f36414d5e191ea54a6387b4df2ba5be",
+    "DS-20261227-020": "ff9533bf46c2f2ce903fb31d54986769be9a53ba4590c9df389353fa00d5973f",
+    "DS-20261227-011": "4f6f3402a3a1d8d631438b616137262ea13ddca5809e6a3bc6752c2bcdf94888",
+    "DS-20261227-012": "614aa023e7fab44a7d4764bc7b3be13235b6d6b96c05ff52c7896857e5f86a11"
+  },
+  "outputs": [
+    {
+      "path": "results/runs/RUN-20261229-003/coverage.csv",
+      "sha256": "c7f9f869c1a8931cd19ba91bcee6a8187bbaf66f8720a30800739dd7b0bf6a3d"
+    },
+    {
+      "path": "results/runs/RUN-20261229-003/qa.json",
+      "sha256": "aaeb291fb82d8b26e3025b2d46207aead06e6a317460e3a929c1cb9238f7abd7"
+    },
+    {
+      "path": "results/runs/RUN-20261229-003/saturation.csv",
+      "sha256": "0c5a1a2ec46b39a149cc94ac47c43d059553aee4b772ea5412e5f4db6468824a"
+    }
+  ]
+}

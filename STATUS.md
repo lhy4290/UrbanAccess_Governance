@@ -1,5 +1,5 @@
 # UrbanAccess status (generated; do not edit)
-Generated: 2026-12-29T09:42:42Z
+Generated: 2026-12-29T09:44:23Z
 
 **v2.0 portfolio readiness:** READY (internal only) · **Integrity:** PASS
 
@@ -8,12 +8,12 @@ Generated: 2026-12-29T09:42:42Z
 - Mandatory deliverables: 5/5 accepted
 - Recommended deliverables: 0/4 accepted
 - Gates: 7/7 accepted
-- Source candidates: 0; dataset snapshots: 50; runs: 53; verified evidence: 173
+- Source candidates: 0; dataset snapshots: 53; runs: 56; verified evidence: 176
 
 ## v3.0 upgrade (separate progress; v2 results do not count until re-validated)
 **v3.0 portfolio readiness:** NOT READY
 
-- Required v3 WBS: 7/23 accepted · weighted 26.7%
+- Required v3 WBS: 8/23 accepted · weighted 31.7%
 - Mandatory v3 deliverables: 0/5 accepted
 - v3 gates: 2/6 accepted
 
@@ -51,7 +51,7 @@ Generated: 2026-12-29T09:42:42Z
 - G12: v3 Final release — not_started
 
 ## Next eligible tasks
-- T072: Accessibility replay and saturation (required)
+- T073: First plan replay (required)
 - T074: Toy tests and feasible set benchmark (required)
 - T034: 面試演練 (recommended)
 

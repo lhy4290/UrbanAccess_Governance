@@ -1,0 +1,4 @@
+model1,model2,shared,jaccard
+A0,A1,0,0.0
+A0,A2,0,0.0
+A1,A2,1,0.2
