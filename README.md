@@ -34,9 +34,3 @@ That choice also changed the answer to the siting question. At 15 minutes, eight
 The study uses registered adult population counts and assumed walking speeds. Routes were checked on maps only. The estimates say nothing about appointment availability, clinic capacity or who actually received care.
 
 [Study methods](docs/V3_RESEARCH_ARCHITECTURE.md) · [Results](docs/T080_robustness.md) · [Data sources](control/sources.csv) · [Map credits and licensing](PUBLICATION.md)
-
-## 中文簡介
-
-如果只能在臺北市大安區和萬華區增設三個診療點，你會選在哪裡？[打開互動地圖](https://lhy4290.github.io/UrbanAccess_Governance/)，試著選三個位置，再把步行時間從 15 分鐘縮短到 13 分鐘，看看全體成年人和 65 歲以上居民的步行可及性如何改變。
-
-若要離線使用，請完整解壓下載檔，再開啟 `portfolio/redesign/index.html`。
