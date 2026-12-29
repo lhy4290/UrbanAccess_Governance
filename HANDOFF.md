@@ -3,46 +3,44 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:44:23Z
+更新時間（UTC） 2026-12-29T09:45:29Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 8/23（加權 31.7%） · 必要作品 0/5 · 關卡 2/6
+v3.0　**NOT READY** · 必要工單 10/23（加權 41.6%） · 必要作品 0/5 · 關卡 2/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070、T071、T072、T073、T074
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7、G8
 
 ## 接續工作
 
-- **T073 · in_progress · RQ2 · E2-R · D04-V3**　三原 plan、lock/hash、原有資源/目標；solver gap，Jaccard 及 reference check。
-- **T074 · in_progress · RQ2 · E2-A · D03-V3;D04-V3**　手算測試、同分集合、oracle、unreachable、固定 K；計算 feasibility 報告。
+- **T075 · in_progress · RQ2 · E2-A · D04-V3**　exact/bound/sample 區分，名義最佳值、交集存在性/可證計數、8 組舊主張對帳。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T073 · in_progress　First plan replay
-- T074 · in_progress　Toy tests and feasible set benchmark
+- T075 · in_progress　Optimal sets and common optima
 - CR-022 · approved　v3 研究架構與保留情境方向
 - CR-023 · approved　v3 需求點增加住宅位置平行版本
 - CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
-- EVT-000271 · T074 · in_progress · Supervisor　Synthetic tests and size benchmark of the enumeration
-- EVT-000270 · T073 · in_progress · Supervisor　Replay of the three v2 first plans
-- EVT-000269 · T072 · accepted · Supervisor (self-review)　Unrounded counts for A0, A1 and A2 at 5 to 30 min in both versions. Version P equals v2 in all 135 cells, and figure values were reconciled in T069. At 15 min uncovered people fall from 24748 to 3767 in A1 and from 34764 to 8313 in A2 when residential points replace village points　EV-0175;EV-0176;EV-0177
-- EVT-000268 · T072 · in_review · Supervisor (self-review)　Unrounded counts for A0, A1 and A2 at 5 to 30 min in both versions. Version P equals v2 in all 135 cells, and figure values were reconciled in T069. At 15 min uncovered people fall from 24748 to 3767 in A1 and from 34764 to 8313 in A2 when residential points replace village points　EV-0175;EV-0176;EV-0177
-- EVT-000267 · T072 · in_progress · Supervisor　G8 accepted. Residential coordinates, then coverage for both versions
+- EVT-000276 · T075 · in_progress · Supervisor　Complete enumeration for versions P and R
+- EVT-000275 · T074 · accepted · Supervisor (self-review)　Hand cases, ties, solver oracle, unreachable, exact K and size benchmark pass on synthetic data. All 3697960 triples are feasible and enumerated　EV-0179
+- EVT-000274 · T073 · accepted · Supervisor (self-review)　Same sites, coverage and existing service as v2 for A0, A1 and A2, solver gap 0. Jaccard 0, 0 and 0.2. Reference regret 3.766, 1.177 and 0 pp　EV-0178
+- EVT-000273 · T074 · in_review · Supervisor (self-review)　Hand cases, ties, solver oracle, unreachable, exact K and size benchmark pass on synthetic data. All 3697960 triples are feasible and enumerated　EV-0179
+- EVT-000272 · T073 · in_review · Supervisor (self-review)　Same sites, coverage and existing service as v2 for A0, A1 and A2, solver gap 0. Jaccard 0, 0 and 0.2. Reference regret 3.766, 1.177 and 0 pp　EV-0178
 
 ## 最新跑次與證據
 
+- RUN-20261229-004 · E2-R · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-025;DS-20261227-026;DS-20261227-027
 - RUN-20261229-003 · E1-R · real_modeled · succeeded　DS-20261229-001;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012
 - RUN-20261229-002 · E1-R · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-028
-- RUN-20261229-001 · E0-R · real_modeled · succeeded　DS-20261227-005;DS-20261227-006;DS-20261227-011;DS-20261227-035
+- [EV-0179](docs/T074_method_tests.md) · verified　Enumeration method tests and feasibility benchmark, synthetic data
+- [EV-0178](results/runs/RUN-20261229-004/replay.csv) · verified　E2-R replay: all three v2 first plans reproduced with proven optimality
 - [EV-0177](results/runs/RUN-20261229-003/qa.json) · verified　E1-R coverage, residential points
-- [EV-0176](results/runs/RUN-20261229-002/qa.json) · verified　E1-R coverage, village points. 135 cells equal to v2 RUN-015, 0 differences
-- [EV-0175](results/runs/RUN-20261229-001/qa.json) · verified　E0-R residential points with coordinates, identical to DS-20261227-035 otherwise
 
 [開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016、R017
 <!-- urbanaccess:auto:end -->
