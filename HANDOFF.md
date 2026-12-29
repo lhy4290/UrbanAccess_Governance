@@ -3,59 +3,69 @@
 Iris Liu 為研究負責人。接手先讀 [AGENTS.md](AGENTS.md)、[研究執行計畫](docs/RESEARCH_EXECUTION_PLAN.md) 與治理文件。以 [control](control/) 的註冊表及事件紀錄為準。以下兩個標記之間由工具更新。標記之後是最近一輪完成任務的交接，每項任務一份，新版覆蓋舊版。舊版用 `git log --follow -- HANDOFF.md` 查閱，2026-12-29 以前的完整紀錄在 `git show 21b3b7a:handoff.md`。
 
 <!-- urbanaccess:auto:start -->
-更新時間（UTC） 2026-12-29T09:18:01Z
+更新時間（UTC） 2026-12-29T09:41:58Z
 
 v2.0　**READY（內部）** · 完整性 PASS · 必要工單 26/26（加權 100.0%） · 必要作品 5/5 · 關卡 7/7
 
-v3.0　**NOT READY** · 必要工單 5/23（加權 18.8%） · 必要作品 0/5 · 關卡 1/6
+v3.0　**NOT READY** · 必要工單 6/23（加權 22.8%） · 必要作品 0/5 · 關卡 1/6
 
-已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069
+已驗收工單　T001、T002、T003、T004、T005、T006、T007、T008、T009、T010、T011、T012、T013、T014、T015、T016、T017、T018、T019、T020、T021、T022、T023、T024、T025、T026、T035、T036、T037、T038、T039、T040、T041、T042、T043、T044、T045、T046、T047、T048、T049、T050、T051、T052、T053、T054、T055、T056、T057、T058、T059、T060、T061、T062、T063、T064、T065、T066、T067、T068、T069、T070
 
 已通過關卡　G0、G1、G2、G3、G4、G5、G6、G7
 
 ## 接續工作
 
-- **T070 · in_progress · RQ1 · E0-R · D04-V3**　20 組 OD 人工查核；本人可行走測、限制與記錄，無法現地則 owner 同意替代方案。
+- **T071 · in_progress · RQ1 · E0-R · D03-V3;D04-V3**　Iris 核准名義、cardinality、precision、tie、未暴露場景與 QA protocol；保存 commit/hash。
 - **T034 · not_started · D09**　面試演練：研究問題、控制條件、真實與假設、負結果及自己能解釋的工作，筆記。
 
 ## 進行中、阻塞與待處理審核
 
-- T070 · in_progress　Route audit
+- T071 · in_progress　Design and scenario protocol lock
 - CR-022 · approved　v3 研究架構與保留情境方向
+- CR-023 · approved　v3 需求點增加住宅位置平行版本
+- CR-024 · approved　v3 省略所有實地訪查
 
 ## 最近異動
 
+- EVT-000261 · T071 · in_progress · Supervisor　Protocol and config locked on Iris's approval. Commit pending
+- EVT-000260 · T070 · accepted · Supervisor (self-review)　Desk audit of all 20 OD pairs. Iris: 同意 20 組判定. Field visits omitted by owner (CR-024, DEC-012), the alternative the criterion allows. Six pairs stay unconfirmed and are disclosed (R017)　EV-0171;EV-0172
+- EVT-000259 · T070 · in_review · Supervisor (self-review)　Desk audit of all 20 OD pairs. Iris: 同意 20 組判定. Field visits omitted by owner (CR-024, DEC-012), the alternative the criterion allows. Six pairs stay unconfirmed and are disclosed (R017)　EV-0171;EV-0172
 - EVT-000258 · T070 · in_progress · Supervisor　Iris requested desk audit and walk forms. Desk audit drafted; four owner walks pending
 - EVT-000257 · T069 · accepted · Supervisor (self-review)　Self-review. 45 checks pass, 12 legacy figure values match, raw inputs rebuilt byte-identical. One area check was replaced and is disclosed. Wanhua area gap and Qunying snapping remain open for G8. No registered run　EV-0169;EV-0170
-- EVT-000256 · T069 · in_review · Supervisor (self-review)　Self-review. 45 checks pass, 12 legacy figure values match, raw inputs rebuilt byte-identical. One area check was replaced and is disclosed. Wanhua area gap and Qunying snapping remain open for G8. No registered run　EV-0169;EV-0170
-- EVT-000255 · T067 · accepted · Supervisor (self-review)　Self-review. 11 closest works with DOI or source, reading level and overlap matrix, search log and policy context. No novelty claim. Full texts of Church and Baez 2020 and Wang 2026 still needed before T071. NHI policy page unverified　EV-0168
-- EVT-000254 · T067 · in_review · Supervisor (self-review)　Self-review. 11 closest works with DOI or source, reading level and overlap matrix, search log and policy context. No novelty claim. Full texts of Church and Baez 2020 and Wang 2026 still needed before T071. NHI policy page unverified　EV-0168
 
 ## 最新跑次與證據
 
 - RUN-20261228-002 · E0 · real_modeled · succeeded　DS-20261228-001;DS-20261227-006;DS-20261227-011;DS-20261227-012;DS-20261227-019;DS-20261227-020;DS-20261227-022;DS-20261227-028;DS-20261227-029;DS-20261227-030;DS-20261227-032;DS-20261227-034;DS-20261227-048;DS-20261227-049
 - RUN-20261228-001 · E0 · real · succeeded　DS-20261227-005
 - RUN-20261227-051 · E3 · real_modeled · succeeded　DS-20261227-019;DS-20261227-022;DS-20261227-027;DS-20261227-020;DS-20261227-011;DS-20261227-012;DS-20261227-035
-- [EV-0170](tools/v3_reconcile.py) · verified　Read-only reconciliation script, 45 checks
-- [EV-0169](docs/T069_reconciliation.md) · verified　v2 baseline reconciliation, 12 legacy figure values and network diagnosis
-- [EV-0168](docs/T067_literature.md) · verified　v3 literature overlap matrix, search log and policy context
+- [EV-0174](configs/V3.json) · verified　v3 locked configuration
+- [EV-0173](docs/PROTOCOL_LOCK_v3.0.md) · verified　v3 locked protocol: data versions, tie rule, delta, thresholds, scenarios and input hashes
+- [EV-0172](docs/T070/route_facts.csv) · verified　Route facts from the raw OSM snapshot for the 20 OD pairs
 
-[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016
+[開放風險](control/risks.csv)　R001、R002、R003、R004、R005、R006、R007、R008、R009、R010、R011、R012、R013、R014、R015、R016、R017
 <!-- urbanaccess:auto:end -->
 
-## 先處理
+## 分工
 
-**CSL 申請期限（R014）**　2026 春季梯次的報名在 2025-12-31 中午截止。2027 春季公告尚未查到，若期限相同就是 2026-12-31 中午。Iris 選擇「等 v3 完成再申請」時還不知道這件事，須由 Iris 向 CSL 確認並重新決定。AGENT 不得代為聯絡或送件。
+**CSL 申請由 Iris 自行處理**（2026-12-29：「你只要負責把這個專案製作完成其餘不用擔心」）。期限為 2027-01-03（R014）。AGENT 專注完成 v3，不再提醒，也不代為聯絡或送件。這句話沒有批准任何關卡或變更。
 
-## 任務交接：T070 路徑查核（進行中）
+## 任務交接：T070 路徑查核（待 Iris 覆核判定）
 
-- **進度**　2026-12-29，桌面查核與走測表已備妥。工單為 in_progress，**尚未驗收**，沒有登錄證據。
-- **成果**　[桌面查核報告](docs/T070_route_audit.md)、[走測記錄表](docs/T070/walk_forms.html)、[路段事實](docs/T070/route_facts.csv)、[產生工具](tools/v3_routes.py)。
-- **主要發現（R016）**　萬華 8 里的代表點落在河堤外或河面，涉及 37,262 名成人，占 A2 未覆蓋 65+ 的 54.8%。A2 的優勢是否依賴代表點位置，是待檢驗的假設。
-- **限制**　判定由 AGENT 看圖完成，待 Iris 覆核。6 組長路線沒有全程放大檢視。沒有計算新的覆蓋率或保留情境。
-- **待決**　代表點處理方式（需 CR）、同意以桌面查核代替其餘實地查核。
-- **已決**　走測「相符」採長度差 5% 以內，Iris 於 2026-12-29 走測前確認（DEC-010）。走測表已更新。
-- **下一步**　Iris 走測 4 條並填表，AGENT 再整理結果、登錄證據、送審。填寫後的表請另存新檔，重跑工具會覆蓋空白表。
+- **進度**　2026-12-29，桌面查核完成。**v3 不做實地訪查**，留給未來研究（CR-024、DEC-012）。
+- **成果**　[桌面查核報告](docs/T070_route_audit.md)、[路段事實](docs/T070/route_facts.csv)、[產生工具](tools/v3_routes.py)。空白[走測表](docs/T070/walk_forms.html)與 5% 標準（DEC-010）保留給未來研究。
+- **判定**　20 組中相符 6、待確認 6、僅概覽 5、起點不適合 3。
+- **主要發現（R016）**　萬華 8 里的代表點落在河堤外或河面，涉及 37,262 名成人，其中 65+ 有 10,211 人。A2 未覆蓋的 65+ 有 54.8% 在這 8 里。A2 的優勢是否依賴代表點位置，是待檢驗的假設。
+- **限制（R017）**　判定由 AGENT 看圖完成，沒有現場驗證。不得寫成實地查核。
+- **待決**　Iris 覆核判定（D8）。
+- **下一步**　覆核後登錄證據並驗收，再進 T071。
+
+## 任務交接：D1–D8 批准與 v3 程式準備（CR-023、DEC-011，未設工單）
+
+- **完成**　2026-12-29。Iris 批准[鎖定協定](docs/PROTOCOL_LOCK_v3.0.md) D1–D8 與 CR-023。**這不是 G8 簽核。**
+- **程式**　住宅座標 [residential.py](src/residential.py)、覆蓋率 [access.py](src/access.py)、首解重現 [first.py](src/first.py)、最佳解集合 [sets.py](src/sets.py)、情境評估 [holdout.py](src/holdout.py)、執行工具 [v3_run.py](tools/v3_run.py)、[設定](configs/V3.json)、[測試](tests/test_v3.py)。涵蓋 T072、T073、T075、T077–T079 的計算。
+- **界線**　只用合成資料測試，**沒有用真實資料執行**，沒有新的研究結果，也沒有登錄證據。設定維持 draft，G8 前工具會拒絕執行。
+- **下一步**　Iris 覆核桌面判定 → T070 驗收 → T071 鎖定設定與雜湊 → Iris 簽核 G8 → 依序執行 `coords`、`access`、`first`、`sets`。
+- **尚缺**　T076 的彙整、D5 判定表與圖，等有結果後再寫。
 
 ## 任務交接：T067 文獻與政策重疊
 
@@ -72,20 +82,20 @@ v3.0　**NOT READY** · 必要工單 5/23（加權 18.8%） · 必要作品 0/5 
 - **重跑**　`python -X utf8 tools/v3_reconcile.py`，約 5 秒，需要原始資料快照。
 - **限制**　一項面積檢查因門檻沒有來源而更換，萬華面積差距未解，已在報告揭露。
 - **正式跑次**　本輪沒有登錄 E0-R 跑次。D04-V3 驗收需要 E0-R 證據，G8 後須補。
-- **待決**　群英里 5,788 人因吸附到孤立路段被列為不可達（R015），G8 前決定是否加敏感度版本。
+- **待決**　群英里 5,788 人因吸附到孤立路段被列為不可達（R015），處理方式見鎖定協定 D7。
 - **下一步**　T070 路徑查核。
 
 ## 任務交接：研究架構與協定草案（CR-022、DEC-009，未設工單）
 
-- **完成**　2026-12-29。[研究架構](docs/V3_RESEARCH_ARCHITECTURE.md)、[協定草案](docs/PROTOCOL_LOCK_v3.0_DRAFT.md)。
+- **完成**　2026-12-29。[研究架構](docs/V3_RESEARCH_ARCHITECTURE.md)、[鎖定協定](docs/PROTOCOL_LOCK_v3.0.md)。
 - **重點**　三個最佳解集合是巢狀的，遺憾上下限的排序必然成立，所以改用四項有資訊的指標。保留情境改為 H1–H6 加上 H7（65+ 避開階梯）。
-- **限制**　草案未批准。G8 前不執行正式跑次，G9 前不計算 H1–H7，試跑也不行。
-- **待決**　群英里處理方式、H7 斷路規則、0.5 百分點的描述門檻，另需確認 T1、δ 與主指標。
+- **限制**　G8 前不執行正式跑次，G9 前不計算 H1–H7，試跑也不行。
+- **已決**　D1–D8 已批准（DEC-011）。已於 G8 鎖定。
 
 ## 接手須知
 
-- **目前工單 T070**　20 組及群英里、柳鄉里的桌面查核已完成，等 Iris 走測 4 條。完成後才進 T071 與 G8。
-- **AGENTS.md**　2026-12-29 `/init` 補充三處：v3 必讀文件、對帳工具指令、最佳解集合巢狀說明。同日再次 `/init`，補上走測表工具指令與代表點限制。
+- **目前工單 T070**　20 組及群英里、柳鄉里的桌面查核已完成，不做走測。Iris 覆核判定後進 T071 與 G8。
+- **AGENTS.md**　2026-12-29 `/init` 補充三處：v3 必讀文件、對帳工具指令、最佳解集合巢狀說明。同日再次 `/init`，補上走測表工具指令與代表點限制。第四次 `/init`，補上 Git 提交身分。
 - **環境**　專案 .venv 缺 scipy，測試須用 `requirements-core.txt` 的 Python 3.12.10 環境。
 - **Git**　分支 `v3.0-upgrade`，本輪變更（T067、T069、T070 準備工作、研究架構）已於 2026-12-29 提交到本機，未推送。兩份 v3 原始計畫檔由 Iris 保管，未納入版本。
 - **已知限制**　未授權公開、推送、送件或對外聯絡。

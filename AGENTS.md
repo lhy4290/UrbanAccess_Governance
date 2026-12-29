@@ -62,7 +62,7 @@
 ## 7. v3.0 升級（CR-021，2026-12-29 Iris 批准）
 
 - 現行研究定位、題目與 RQ 以 updates/urbanaccess_v3.0/RESEARCH_PLAN_v3.0.md 為準。第 1 節為 v2 定位，保留作歷史基準。範圍、K=3、15 分鐘與 A0/A1/A2 參數不變。
-- 開工另讀該目錄的 EXPERIMENT_PROTOCOL、MIGRATION_AND_GOVERNANCE、PORTFOLIO_ACCEPTANCE，以及 docs/V3_RESEARCH_ARCHITECTURE.md（研究邏輯、主指標、執行順序）與 docs/PROTOCOL_LOCK_v3.0_DRAFT.md（參數，G8 前為未批准草案）。
+- 開工另讀該目錄的 EXPERIMENT_PROTOCOL、MIGRATION_AND_GOVERNANCE、PORTFOLIO_ACCEPTANCE，以及 docs/V3_RESEARCH_ARCHITECTURE.md（研究邏輯、主指標、執行順序）與 docs/PROTOCOL_LOCK_v3.0.md（G8 鎖定的參數與判斷規則，不得直接修改）。
 - v3 工單 T065–T087、gate G7–G12、作品 D01-V3–D05-V3 登錄於同一套 control/*.csv。control/v3_crosswalk.csv 對應計畫中的 U3/VG 編號。STATUS.md 分列 v2 與 v3，兩者進度不得相加。
 - v2 的 run、evidence、claim、圖與驗收保持原樣。v2 成果須經 v3 工單重新驗證才計入 v3。
 - VG1（G8）前不執行新的正式跑次。VG2（G9）經 Iris 批准前，不計算任何保留情境，試跑也不行。舊六情境只稱 historical。
@@ -89,7 +89,7 @@ python -X utf8 tools/project_control.py report --write            # regenerates 
 python -X utf8 tools/project_control.py transition task T067 in_progress --actor "NAME" --reason "..."   # also: gate, portfolio; --evidence "EV-1;EV-2"
 python -X utf8 tools/audit.py                                     # recomputes published E1-E3 numbers from run CSVs
 python -X utf8 tools/v3_reconcile.py                              # rebuilds v2 inputs from raw data in a temp folder and checks legacy figure values; needs data/raw
-python -X utf8 tools/v3_routes.py                                 # T070 route facts and blank walk forms into docs/T070 (overwrites them; save filled forms under another name); needs data/raw
+python -X utf8 tools/v3_routes.py                                 # T070 route facts and blank walk forms into docs/T070 (forms are kept for future research); overwrites both; needs data/raw
 ```
 
 Website (also needs Playwright and installed Microsoft Edge). Build into a fresh directory next to `portfolio/boards`; the accepted `portfolio/decision` is hash-locked:
@@ -102,6 +102,8 @@ python -m dashboard.check_languages portfolio/decision-review
 
 There is no linter configured.
 
+Git has no author identity on this machine, so a plain `git commit` fails. Agent commits in this repository use `git -c user.name=Supervisor -c user.email=supervisor@localhost commit ...`; do not change the Git config. Commit only when Iris asks, and never push without permission.
+
 ### Architecture
 
 **Registries drive everything.** `control/*.csv` is a small relational database linked by IDs: source → dataset → run → evidence → claim, with tasks, gates and deliverables on top. `tools/project_control.py` checks it: file hashes, legal status history against the append-only `events.csv`, and recursive invalidation, so one changed file can invalidate every task, deliverable and gate that depends on it.
@@ -112,7 +114,7 @@ There is no linter configured.
 
 **v2 and v3 share the registries.** `control/v3_crosswalk.csv` marks which records are v3 (T065–T087, G7–G12, D01-V3–D05-V3) and maps them to plan IDs (U3-xxx, VGx). Progress is reported separately. Without that file the tool behaves as v2 only, which the test fixture `tests/T001-initial.zip` relies on.
 
-**Research pipeline.** `src/` holds pure computation scripts that take an output directory and input paths. `tools/*_run.py` wrap them: check gate, task status, input hashes and a clean Git tree for the relevant code, then write `results/runs/<RUN-ID>/` (config, env, log, manifest, outputs) and update `runs.csv`. Do not call `src/` scripts directly for formal results. The v2 wrappers hardcode task, dataset and config IDs, so v3 runs need new wrappers.
+**Research pipeline.** `src/` holds pure computation scripts that take an output directory and input paths. `tools/*_run.py` wrap them: check gate, task status, input hashes and a clean Git tree for the relevant code, then write `results/runs/<RUN-ID>/` (config, env, log, manifest, outputs) and update `runs.csv`. Do not call `src/` scripts directly for formal results. The v2 wrappers hardcode task, dataset and config IDs, so v3 runs use `tools/v3_run.py` with `src/residential.py` (building coordinates), `src/access.py` (coverage), `src/first.py` (v2 plan replay), `src/sets.py` (complete optimal sets, T1 plans) and `src/holdout.py` (scores frozen plans, never selects). Results are computed for two demand versions, P (village points) and R (residential buildings), and count as findings only when both agree (CR-023). It refuses to start until `configs/V3.json` is approved and G8 is accepted; scenario runs also need G9. Until G8, test this code with synthetic data only (`tests/test_v3.py`): running it on project data would reveal results before the rules are locked.
 
 1. E0 data: `population.py`, `clinics.py`, `network.py` (own OSM PBF parser), `sites.py`, `routes.py`
 2. E1 access: `travel.py` (times per model), `measure.py` (coverage)
@@ -128,3 +130,5 @@ Demand is one interior point per village polygon, not where people live. Eight W
 `tools/replay.py` reruns registered runs and compares bytes, but it **appends** to the registries: use it only in a separate clone. Raw data is excluded from Git, so `validate` fails in a clone until the snapshots are restored (see `docs/T025_repository.md`).
 
 **Website.** `portfolio/decision/` is generated, static and offline; it displays precomputed results only. `dashboard/build.py` combines hash-locked v1 assets from Git history (originally `research_web/`), the registries, and the `dashboard/` sources. Edit `dashboard/`, not the generated files. Chinese strings are in `dashboard/zh.tsv`. Figures come from `visualization/`.
+
+**No field visits in v3 (CR-024).** Routes were desk-checked against maps only; never describe them as field-verified. The blank walk forms in `docs/T070/` (generated by `tools/v3_routes.py`) and the 5% length criterion (DEC-010) are kept for future research.
