@@ -1,0 +1,41 @@
+claim_id,claim_text,claim_type,evidence_ids,run_ids,limitations,status,reviewer,reviewed_at
+CL-001,Tang 2017 臺北高齡醫療，F2SFCA 以流量補充供需互動,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-002,Bruno 2024 跨城市服務可達時間差異與人口密度,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-003,Deng 2025 上海高齡與較年輕人口的設施可及性及多樣性,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-004,Lei 2026 香港出行調查分四個年齡層檢視步行及時間門檻,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-005,Wang 2026 比較平均時間最小化與多門檻人口覆蓋最大化對空間公平的影響,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-006,Wan 2024 成都綜合醫院配置，等時圈、效率與公平,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-007,MMCLPSU 以情境最佳與方案覆蓋人口之差衡量遺憾,literature,EV-0004;EV-0050,,摘要或正文片段，未完成全文驗證,verified,Supervisor (self-review),2026-12-27T14:11:46+00:00
+CL-008,89 里對應，18–64 歲 271482，65+ 116147，合計 387629,quantitative,EV-0011,RUN-20261227-001,2025-06 戶籍，2026 里界,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
+CL-009,試點初次名稱地址匹配 48/95,quantitative,EV-0012,RUN-20261227-002,未解不排除,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
+CL-010,正規化後試點 62/95,quantitative,EV-0013,RUN-20261227-003,非服務可用性,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
+CL-011,路網 156913 節點、191334 邊、406 弱連通分量，柳鄉里代表點最近節點 142.13 m,quantitative,EV-0015,RUN-20261227-005,OSM 代理，未作路徑抽查,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
+CL-012,補核試點 90/95 有區內座標，兩筆分歧約 2210 m 及 482 m,quantitative,EV-0017,RUN-20261227-007,區內位置覆蓋上限，未通過 QA,verified,Supervisor (self-review),2026-12-27T09:24:42+00:00
+CL-013,試點 93/95 筆有區內門牌或院所座標,quantitative,EV-0018,RUN-20261227-008,未實勘，跨區資料不完整,verified,Supervisor (self-review),2026-12-27T09:28:50+00:00
+CL-014,89 需求點，282 候選，試點 93 與區外 167 既有位置可吸附,quantitative,EV-0019,RUN-20261227-009,新北市服務缺失，未計算覆蓋,verified,Supervisor (self-review),2026-12-27T09:29:30+00:00
+CL-015,20 組目的抽樣路徑在同一張圖上兩種算法長度一致，包含一組橋段,quantitative,EV-0021,RUN-20261227-011,非實地驗證，無法排除圖資誤差,verified,Supervisor (self-review),2026-12-27T09:31:41+00:00
+CL-016,A1 48327 對中 1434 對不可達，含候選位置,quantitative,EV-0024,RUN-20261227-013,兩區試點，混合時點及情境推估,verified,Supervisor (self-review),2026-12-27T09:39:18+00:00
+CL-017,15 分鐘現況 A0/A1/A2 覆蓋 387629、362881、352865 人，65+ 116147、109017、99001，路網不可達 9983 人,quantitative,EV-0026,RUN-20261227-015,兩區試點，混合時點及情境推估,verified,Supervisor (self-review),2026-12-27T09:40:30+00:00
+CL-018,15 分鐘 A1 至 A2 高齡覆蓋減少 10016 人，8.62 個百分點,quantitative,EV-0026,RUN-20261227-015,情境差異，非因果,verified,Supervisor (self-review),2026-12-27T09:42:11+00:00
+CL-019,三模型首解與排除首解後的替代解均為零 gap，各模型內覆蓋人數相同。,quantitative,EV-0029;EV-0030;EV-0031;EV-0032;EV-0033;EV-0034,RUN-20261227-017;RUN-20261227-018;RUN-20261227-019;RUN-20261227-020;RUN-20261227-021;RUN-20261227-022,名義目標，同分不保證跨情境等效,verified,Supervisor (self-review),2026-12-27T09:45:19+00:00
+CL-020,REF_A2 首解覆蓋為 354792、364827、369389，A1 差 4562 人均屬 65+。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
+CL-021,A0、A1、A2 各有 3697960、39249、8 組名義最優解，8 組共通。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
+CL-022,A1/A2 首解 Jaccard 0.2，匹配平均 927 m。A1 替代解總覆蓋增加 359 人但萬華 65+ 降至 76.31%。,quantitative,EV-0035;EV-0036,RUN-20261227-024,A2 為參考情境，兩區同分解比較,verified,Supervisor (self-review),2026-12-27T09:48:01+00:00
+CL-023,住宅代理 8117 個里內片段，89 里兩組總數守恆，無回退。,quantitative,EV-0039,RUN-20261227-025,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-024,六情境平均遺憾百分點 A0 3.514、A1 1.572、A2 0.317。最差分別 5.442、4.018、1.065。,quantitative,EV-0046,RUN-20261227-032,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-025,10 分鐘下 A2 高齡覆蓋 78.60%，兩齡差 13.62 百分點。,quantitative,EV-0042,RUN-20261227-028,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-026,住宅情境 A1 與 A2 皆覆蓋約 98.43%，遺憾 1.065 百分點。,quantitative,EV-0045,RUN-20261227-031,固定首解及情境假設，無機率權重或健康因果,verified,Supervisor (self-review),2026-12-27T09:54:05+00:00
+CL-027,六情境中 A2 凍結首解總覆蓋五次高於 A1，一次相同。,quantitative,EV-0046;EV-0047,RUN-20261227-032;RUN-20261227-033,同分解可能改變排序，無機率推論,verified,Supervisor (self-review),2026-12-27T09:56:21+00:00
+CL-028,初選 A0/A1 與 A0/A2 各無共同點，A1/A2 共一點，九個名額共八個不同位置。,quantitative,EV-0105,RUN-20261227-024,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-029,15 分鐘兩齡差距（18–64 減 65+，百分點）依 A0、A1、A2 為 0、−0.35、8.27。,quantitative,EV-0101,RUN-20261227-015,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-030,10 分鐘下三個固定方案年齡差距依次為 11.80、10.90、13.62 百分點。,quantitative,EV-0101,RUN-20261227-028,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-031,首解在 A2 參考的遺憾依次為 3.766、1.177、0 百分點。,quantitative,EV-0105,RUN-20261227-024,兩區假設情境，無因果推論,verified,Supervisor (self-review),2026-12-27T17:31:53+00:00
+CL-032,"15 分鐘既有診所未覆蓋人口，需求點由里代表點改為住宅建物位置後，A1 由 24,748 降到 3,767，A2 由 34,764 降到 8,313。",quantitative,EV-0176;EV-0177,RUN-20261229-002;RUN-20261229-003,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。住宅版依占地面積分配人口，也是估計。差距不只來自河堤外 8 里,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-033,15 分鐘 A0→A1 覆蓋率差在代表點版與住宅版為 6.38 與 0.97 百分點，A1→A2 為 2.58 與 1.17 百分點。,quantitative,EV-0176;EV-0177,RUN-20261229-002;RUN-20261229-003,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。代表點版屬於重現,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-034,"15 分鐘恰選 3 點的最佳解組數，代表點版 A0、A1、A2 為 3,697,960、39,249、8，住宅版為 3,697,960、345、2。",quantitative,EV-0180;EV-0181,RUN-20261229-005;RUN-20261229-006,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。組數不是機率,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-035,三模型共同最佳解在 15 分鐘為代表點版 8 組、住宅版 2 組，在 10 分鐘兩版都沒有。,quantitative,EV-0180;EV-0181,RUN-20261229-005;RUN-20261229-006,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。共同解存在不表示單一模型能找到它,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-036,H1 至 H6 中，A2 最佳集合的最大遺憾比 A1 集合低至少 0.5 百分點，兩版都是 6/6。,quantitative,EV-0220;EV-0221,RUN-20261229-025;RUN-20261229-026;RUN-20261229-027;RUN-20261229-028;RUN-20261229-029;RUN-20261229-030;RUN-20261229-031;RUN-20261229-032;RUN-20261229-033;RUN-20261229-034;RUN-20261229-035;RUN-20261229-036;RUN-20261229-037;RUN-20261229-038,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。情境都屬 A2 型。集合巢狀使方向必然，只有幅度有意義。住宅版 H6 為 0.504，貼近門檻,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-037,A2 的 T1 方案遺憾比 A1 低至少 0.5 百分點的情境，代表點版 6/6，住宅版 0/6。,quantitative,EV-0220;EV-0221,RUN-20261229-025;RUN-20261229-026;RUN-20261229-027;RUN-20261229-028;RUN-20261229-029;RUN-20261229-030;RUN-20261229-031;RUN-20261229-032;RUN-20261229-033;RUN-20261229-034;RUN-20261229-035;RUN-20261229-036;RUN-20261229-037;RUN-20261229-038,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。T1 只依編號選取。住宅版 A1 的 T1 屬於較好的一群,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-038,兩方案在全體與 65+ 覆蓋互有 0.5 百分點以上勝負的保留情境，代表點版 5/7，住宅版 0/7。,quantitative,EV-0220;EV-0221,RUN-20261229-025;RUN-20261229-026;RUN-20261229-027;RUN-20261229-028;RUN-20261229-029;RUN-20261229-030;RUN-20261229-031;RUN-20261229-032;RUN-20261229-033;RUN-20261229-034;RUN-20261229-035;RUN-20261229-036;RUN-20261229-037;RUN-20261229-038,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。協定未寫明情境範圍。取捨都牽涉 A0 或跨版本方案,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-039,"移除 OSM 階梯後失去所有路線的 65+，代表點版 1,955 人，住宅版約 1,316 人。",quantitative,EV-0209;EV-0216,RUN-20261229-031;RUN-20261229-038,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。只依 OSM 階梯標記，不是無障礙路網,verified,Supervisor (self-review),2026-12-29T10:03:12Z
+CL-040,H1 代表點版中，A1 的 T1 方案使 65+ 覆蓋率維持 80.25%，與不新增相同，年齡差距由 13.26 增為 16.22 百分點。,quantitative,EV-0217,RUN-20261229-025,兩區、OSM 與假設速度，潛在可及，路線未經實地驗證。單一情境與單一方案，住宅版沒有出現,verified,Supervisor (self-review),2026-12-29T10:19:12Z
